@@ -1,0 +1,66 @@
+/* Source: GothamChess, "INTERCONTINENTAL BALLISTIC MISSILE GAMBIT" (yc91zIltxIo).
+   The video has no move list: every line is built from moves spoken in it. In the 3...Bf5 4.g4 line, Black's
+   5...Nf6 is my choice (the video only says Black defends the pawn). Notes: my own words. */
+const T = "Nf3 d5 e4 dxe4 Ng5";
+const I = T + " Nf6 d3 exd3 Bxd3";
+module.exports = {
+  id: "icbm",
+  title: "The Tennison Gambit and the ICBM",
+  catalog: "The ICBM Gambit",
+  side: "white",
+  art: "1.Nf3 2.e4!?",
+  blurb: "1.Nf3 d5 2.e4: the Tennison Gambit. Learn the 'Intercontinental Ballistic Missile' queen win, the safer Bc4 plan and what to do against ...Bf5.",
+  videos: [{ id: "yc91zIltxIo", title: "INTERCONTINENTAL BALLISTIC MISSILE GAMBIT" }],
+  pgn: `1. Nf3 d5 (1... e6 2. e4 d5 3. Nc3 Nf6 4. e5 Nfd7 5. d4 c5 6. dxc5 Bxc5 7. Bd3) (1... c6 2. e4 d5 3. e5) 2. e4 dxe4 (2... d4 3. c3) 3. Ng5 Nf6 (3... Bf5 4. Nc3 (4. g4 Bg6 5. Bg2 Nf6 6. Nc3) 4... Nf6 5. d3 exd3 6. Qf3 Bc8 (6... Qc8 7. Bxd3 Bxd3 8. Qxd3) 7. Bxd3) 4. d3 (4. Bc4 e6 5. Nc3 Qd4 6. Qe2) 4... exd3 (4... h6 5. Nxe4 Nxe4 6. dxe4 Qxd1+ 7. Kxd1) 5. Bxd3 h6 6. Nxf7 Kxf7 7. Bg6+ Kxg6 8. Qxd8 e5 9. Qxc7 *`,
+  intro: "The Tennison Gambit: 1.Nf3 d5 2.e4. Start with Nf3 so you only get it against ...d5; against anything else play your normal openings. After ...dxe4 the knight jumps to g5, and if Black is careless the queen flies across the board.",
+  chapterRoots: [T + " Nf6", T + " Bf5"],
+  otherTitle: "French, Caro-Kann and 2...d4",
+  names: {
+    [T + " Nf6"]: "3...Nf6",
+    [I + " h6"]: "The ICBM: 5...h6??",
+    [T + " Nf6 d3 h6"]: "4...h6: the queen trade",
+    [T + " Nf6 Bc4"]: "4.Bc4: the safer plan",
+    [T + " Bf5"]: "3...Bf5",
+    [T + " Bf5 g4"]: "4.g4: the wild option",
+    [T + " Bf5 Nc3"]: "4.Nc3 and Qf3",
+    ["Nf3 e6"]: "The Two Knights French",
+    ["Nf3 c6"]: "Against the Caro-Kann",
+    ["Nf3 d5 e4 d4"]: "2...d4"
+  },
+  notes: {
+    "Nf3": "Start with Nf3. If Black does not play ...d5, play a London, a reverse Stafford or whatever you like.",
+    "Nf3 d5 e4": "2.e4!? The Tennison Gambit.",
+    [T]: "Most players take. The knight jumps to g5 and hits e4 and f7.",
+    [T + " Nf6 d3"]: "Gambit another pawn with d3.",
+    [I]: "Take back with the bishop.",
+    [I + " h6 Nxf7"]: "Black wants the annoying knight gone with ...h6. But Nxf7! forks the queen and rook.",
+    [I + " h6 Nxf7 Kxf7 Bg6+"]: "Bg6+! A discovered attack on the queen.",
+    [I + " h6 Nxf7 Kxf7 Bg6+ Kxg6 Qxd8"]: "The intercontinental ballistic missile: your queen flies down the board and takes the queen on d8.",
+    [I + " h6 Nxf7 Kxf7 Bg6+ Kxg6 Qxd8 e5 Qxc7"]: "Don't take the bishop on c8: ...Bb4+ would cost your queen. Just take a pawn. You are a queen up.",
+    [T + " Nf6 d3 h6 Nxe4"]: "The drawback: Black can play ...h6 before taking on d3. Take back the pawn.",
+    [T + " Nf6 d3 h6 Nxe4 Nxe4 dxe4 Qxd1+ Kxd1"]: "Completely fine, but a boring queen trade. If this keeps happening, use the Bc4 plan.",
+    [T + " Nf6 Bc4"]: "Bc4: the knight and bishop team up against f7.",
+    [T + " Nf6 Bc4 e6 Nc3"]: "...e6 blocks in Black's bishop. Nc3 makes two knights attack e4; you will win it back.",
+    [T + " Nf6 Bc4 e6 Nc3 Qd4 Qe2"]: "If the queen defends from d4, Qe2 guards c4 and hits e4 again. Then d4, castle and attack with h4 and g4.",
+    [T + " Bf5"]: "...Bf5 defends the pawn.",
+    [T + " Bf5 g4"]: "The wild option: g4!",
+    [T + " Bf5 g4 Bg6 Bg2"]: "Attack e4 again.",
+    [T + " Bf5 g4 Bg6 Bg2 Nf6 Nc3"]: "Nc3 surrounds the pawn. h4 is tempting, but against ...h6 it can be met by ...h5.",
+    [T + " Bf5 Nc3"]: "Or the steadier Nc3.",
+    [T + " Bf5 Nc3 Nf6 d3"]: "d3 offers another pawn.",
+    [T + " Bf5 Nc3 Nf6 d3 exd3 Qf3"]: "Qf3 hits the bishop on f5 and the pawn on b7.",
+    [T + " Bf5 Nc3 Nf6 d3 exd3 Qf3 Bc8 Bxd3"]: "If the bishop goes home, take back. A pawn down, but you castle and develop and you are fine.",
+    [T + " Bf5 Nc3 Nf6 d3 exd3 Qf3 Qc8 Bxd3"]: "Against ...Qc8, take on d3...",
+    [T + " Bf5 Nc3 Nf6 d3 exd3 Qf3 Qc8 Bxd3 Bxd3 Qxd3"]: "...and recapture with the queen along the third rank. Quick development: Bf4, long castling, h4.",
+    "Nf3 d5 e4 d4": "...d4 is a bad move.",
+    "Nf3 d5 e4 d4 c3": "c3 hits the pawn at once.",
+    "Nf3 e6 e4": "If Black heads for a French, play e4.",
+    "Nf3 e6 e4 d5 Nc3": "The Two Knights French.",
+    "Nf3 e6 e4 d5 Nc3 Nf6 e5": "Kick the knight.",
+    "Nf3 e6 e4 d5 Nc3 Nf6 e5 Nfd7 d4": "d4 is the main line.",
+    "Nf3 e6 e4 d5 Nc3 Nf6 e5 Nfd7 d4 c5 dxc5": "Take.",
+    "Nf3 e6 e4 d5 Nc3 Nf6 e5 Nfd7 d4 c5 dxc5 Bxc5 Bd3": "Bd3. If Black castles, watch for the Greek gift: Bxh7+, Ng5+ and Qh5.",
+    "Nf3 c6 e4": "Against the Caro-Kann, e4.",
+    "Nf3 c6 e4 d5 e5": "The Advance gives annoying pressure. If Black takes on e4 instead, you get your ICBM chances."
+  }
+};

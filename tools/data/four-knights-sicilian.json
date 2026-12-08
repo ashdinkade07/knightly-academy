@@ -1,0 +1,35 @@
+{
+ "source": "Lichess masters database and public Chess.com games, 1000-2200 (api.chess.com)",
+ "fetched": "2026-12-08",
+ "lines": [
+  "e4 c5 Nf3 e6 d4 cxd4 Nxd4 Nf6 Nc3 Nc6 Ndb5 Bb4 a3 Bxc3+ Nxc3 d5 exd5 exd5 Bd3 O-O O-O d4 Ne2 Bg4 Bg5 Qd6 Qd2 Bxe2 Qxe2 Rfe8",
+  "e4 c5 Nf3 e6 d4 cxd4 Nxd4 Nf6 Nc3 Nc6 Ndb5 Bb4 a3 Bxc3+ Nxc3 d5 Bd3 dxe4 Nxe4 Nxe4 Bxe4 Qxd1+ Kxd1 Bd7 Be3 f5 Bf3 e5",
+  "e4 c5 Nf3 e6 d4 cxd4 Nxd4 Nf6 Nc3 Nc6 Nxc6 bxc6 e5 Nd5 Ne4 Qc7 f4 Qb6 c4 Bb4+ Ke2 f5 exf6 Nxf6 Be3 Qd8 Nd6+ Bxd6 Qxd6 Bb7",
+  "e4 c5 Nf3 e6 d4 cxd4 Nxd4 Nf6 Nc3 Nc6 Be3 Bb4 Bd3 d5 exd5 Nxd5 Nxc6 bxc6"
+ ],
+ "notes": {
+  "e4 c5 Nf3 e6 d4 cxd4 Nxd4 Nf6 Nc3 Nc6 Ndb5 Bb4 a3 Bxc3 Nxc3 d5 exd5 exd5 Bd3 O-O O-O d4 Ne2 Bg4 Bg5": "White most often answers 13.Bg5 (44% of 522 master games).",
+  "e4 c5 Nf3 e6 d4 cxd4 Nxd4 Nf6 Nc3 Nc6 Ndb5 Bb4 a3 Bxc3 Nxc3 d5 exd5 exd5 Bd3 O-O O-O d4 Ne2 Bg4 Bg5 Qd6": "Bring the queen to d6. Masters choose 13...Qd6 here in 59% of 228 master games, and it scores 37% for Black.",
+  "e4 c5 Nf3 e6 d4 cxd4 Nxd4 Nf6 Nc3 Nc6 Ndb5 Bb4 a3 Bxc3 Nxc3 d5 exd5 exd5 Bd3 O-O O-O d4 Ne2 Bg4 Bg5 Qd6 Qd2": "White most often answers 14.Qd2 (53% of 134 master games).",
+  "e4 c5 Nf3 e6 d4 cxd4 Nxd4 Nf6 Nc3 Nc6 Ndb5 Bb4 a3 Bxc3 Nxc3 d5 exd5 exd5 Bd3 O-O O-O d4 Ne2 Bg4 Bg5 Qd6 Qd2 Bxe2": "Capture on e2 with the bishop. Masters choose 14...Bxe2 here in 71% of 70 master games, and it scores 38% for Black.",
+  "e4 c5 Nf3 e6 d4 cxd4 Nxd4 Nf6 Nc3 Nc6 Ndb5 Bb4 a3 Bxc3 Nxc3 d5 exd5 exd5 Bd3 O-O O-O d4 Ne2 Bg4 Bg5 Qd6 Qd2 Bxe2 Qxe2": "White most often answers 15.Qxe2 (56% of 50 master games).",
+  "e4 c5 Nf3 e6 d4 cxd4 Nxd4 Nf6 Nc3 Nc6 Ndb5 Bb4 a3 Bxc3 Nxc3 d5 exd5 exd5 Bd3 O-O O-O d4 Ne2 Bg4 Bg5 Qd6 Qd2 Bxe2 Qxe2 Rfe8": "Bring the rook to e8. Masters choose 15...Rfe8 here in 93% of 28 master games, and it scores 38% for Black.",
+  "e4 c5 Nf3 e6 d4 cxd4 Nxd4 Nf6 Nc3 Nc6 Ndb5 Bb4 a3 Bxc3 Nxc3 d5 Bd3 dxe4 Nxe4 Nxe4 Bxe4 Qxd1 Kxd1 Bd7 Be3": "White most often answers 13.Be3 (64% of 127 master games).",
+  "e4 c5 Nf3 e6 d4 cxd4 Nxd4 Nf6 Nc3 Nc6 Ndb5 Bb4 a3 Bxc3 Nxc3 d5 Bd3 dxe4 Nxe4 Nxe4 Bxe4 Qxd1 Kxd1 Bd7 Be3 f5": "Push the f-pawn to f5. Masters choose 13...f5 here in 71% of 80 master games, and it scores 40% for Black.",
+  "e4 c5 Nf3 e6 d4 cxd4 Nxd4 Nf6 Nc3 Nc6 Ndb5 Bb4 a3 Bxc3 Nxc3 d5 Bd3 dxe4 Nxe4 Nxe4 Bxe4 Qxd1 Kxd1 Bd7 Be3 f5 Bf3": "White most often answers 14.Bf3 (61% of 56 master games).",
+  "e4 c5 Nf3 e6 d4 cxd4 Nxd4 Nf6 Nc3 Nc6 Ndb5 Bb4 a3 Bxc3 Nxc3 d5 Bd3 dxe4 Nxe4 Nxe4 Bxe4 Qxd1 Kxd1 Bd7 Be3 f5 Bf3 e5": "Push the e-pawn to e5. Masters choose 14...e5 here in 74% of 34 master games, and it scores 42% for Black.",
+  "e4 c5 Nf3 e6 d4 cxd4 Nxd4 Nf6 Nc3 Nc6 Nxc6 bxc6 e5 Nd5 Ne4 Qc7 f4 Qb6 c4 Bb4 Ke2 f5 exf6 Nxf6 Be3": "White most often answers 13.Be3 (97% of 377 master games).",
+  "e4 c5 Nf3 e6 d4 cxd4 Nxd4 Nf6 Nc3 Nc6 Nxc6 bxc6 e5 Nd5 Ne4 Qc7 f4 Qb6 c4 Bb4 Ke2 f5 exf6 Nxf6 Be3 Qd8": "Bring the queen to d8. Masters choose 13...Qd8 here in 79% of 365 master games, and it scores 46% for Black.",
+  "e4 c5 Nf3 e6 d4 cxd4 Nxd4 Nf6 Nc3 Nc6 Nxc6 bxc6 e5 Nd5 Ne4 Qc7 f4 Qb6 c4 Bb4 Ke2 f5 exf6 Nxf6 Be3 Qd8 Nd6": "White most often answers 14.Nd6+ (98% of 289 master games).",
+  "e4 c5 Nf3 e6 d4 cxd4 Nxd4 Nf6 Nc3 Nc6 Nxc6 bxc6 e5 Nd5 Ne4 Qc7 f4 Qb6 c4 Bb4 Ke2 f5 exf6 Nxf6 Be3 Qd8 Nd6 Bxd6": "Capture on d6 with the bishop. Masters choose 14...Bxd6 here in 100% of 284 master games, and it scores 45% for Black.",
+  "e4 c5 Nf3 e6 d4 cxd4 Nxd4 Nf6 Nc3 Nc6 Nxc6 bxc6 e5 Nd5 Ne4 Qc7 f4 Qb6 c4 Bb4 Ke2 f5 exf6 Nxf6 Be3 Qd8 Nd6 Bxd6 Qxd6": "White most often answers 15.Qxd6 (100% of 283 master games).",
+  "e4 c5 Nf3 e6 d4 cxd4 Nxd4 Nf6 Nc3 Nc6 Nxc6 bxc6 e5 Nd5 Ne4 Qc7 f4 Qb6 c4 Bb4 Ke2 f5 exf6 Nxf6 Be3 Qd8 Nd6 Bxd6 Qxd6 Bb7": "Bring the bishop to b7. Masters choose 15...Bb7 here in 93% of 283 master games, and it scores 46% for Black.",
+  "e4 c5 Nf3 e6 d4 cxd4 Nxd4 Nf6 Nc3 Nc6 Be3 Bb4 Bd3 d5 exd5": "White can also play 8.exd5, the choice in 44% of 154 master games here.",
+  "e4 c5 Nf3 e6 d4 cxd4 Nxd4 Nf6 Nc3 Nc6 Be3 Bb4 Bd3 d5 exd5 Nxd5": "Capture on d5 with the knight. Masters choose 8...Nxd5 here in 93% of 68 master games, and it scores 46% for Black.",
+  "e4 c5 Nf3 e6 d4 cxd4 Nxd4 Nf6 Nc3 Nc6 Be3 Bb4 Bd3 d5 exd5 Nxd5 Nxc6": "White most often answers 9.Nxc6 (98% of 63 master games).",
+  "e4 c5 Nf3 e6 d4 cxd4 Nxd4 Nf6 Nc3 Nc6 Be3 Bb4 Bd3 d5 exd5 Nxd5 Nxc6 bxc6": "Capture on c6 with the pawn. Masters choose 9...bxc6 here in 85% of 62 master games, and it scores 49% for Black."
+ },
+ "names": {
+  "e4 c5 Nf3 e6 d4 cxd4 Nxd4 Nf6 Nc3 Nc6 Be3 Bb4 Bd3 d5 exd5": "Against 8.exd5"
+ }
+}

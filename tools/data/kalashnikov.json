@@ -1,0 +1,26 @@
+{
+ "source": "Lichess masters database and public Chess.com games, 1000-2200 (api.chess.com)",
+ "fetched": "2026-12-08",
+ "lines": [
+  "e4 c5 Nf3 Nc6 d4 cxd4 Nxd4 e5 Nb5 d6 N1c3 a6 Na3 b5 Nd5 Nge7 c4 Nd4 Be3 Nxd5 cxd5 Be7 Bd3 O-O O-O Bd7",
+  "e4 c5 Nf3 Nc6 d4 cxd4 Nxd4 e5 Nb5 d6 N1c3 a6 Na3 b5 Nd5 Nge7 c4 Nd4 cxb5 Nxd5 exd5 Be7 Bd3 O-O O-O f5",
+  "e4 c5 Nf3 Nc6 d4 cxd4 Nxd4 e5 Nb5 d6 c4 Be7 N1c3 a6 Na3 Be6 Nc2 Bg5 Be2 Bxc1 Rxc1 Nf6 O-O O-O Qd2 Qb6 Rfd1 Rfd8",
+  "e4 c5 Nf3 Nc6 d4 cxd4 Nxd4 e5 Nb5 d6 c4 Be7 N1c3 a6 Na3 Be6 Be2 Bg5 O-O Bxc1 Rxc1 Nf6 Nc2 O-O Qd2 Qb6 Rfd1 Rfd8"
+ ],
+ "notes": {
+  "e4 c5 Nf3 Nc6 d4 cxd4 Nxd4 e5 Nb5 d6 N1c3 a6 Na3 b5 Nd5 Nge7 c4 Nd4 Be3 Nxd5 cxd5 Be7 Bd3 O-O O-O": "White most often answers 13.O-O (98% of 82 master games).",
+  "e4 c5 Nf3 Nc6 d4 cxd4 Nxd4 e5 Nb5 d6 N1c3 a6 Na3 b5 Nd5 Nge7 c4 Nd4 Be3 Nxd5 cxd5 Be7 Bd3 O-O O-O Bd7": "Bring the bishop to d7. Masters choose 13...Bd7 here in 41% of 102 master games, and it scores 46% for Black.",
+  "e4 c5 Nf3 Nc6 d4 cxd4 Nxd4 e5 Nb5 d6 N1c3 a6 Na3 b5 Nd5 Nge7 c4 Nd4 cxb5 Nxd5 exd5 Be7 Bd3 O-O O-O": "White most often answers 13.O-O (100% of 43 master games).",
+  "e4 c5 Nf3 Nc6 d4 cxd4 Nxd4 e5 Nb5 d6 N1c3 a6 Na3 b5 Nd5 Nge7 c4 Nd4 cxb5 Nxd5 exd5 Be7 Bd3 O-O O-O f5": "Push the f-pawn to f5. Masters choose 13...f5 here in 74% of 46 master games, and it scores 49% for Black.",
+  "e4 c5 Nf3 Nc6 d4 cxd4 Nxd4 e5 Nb5 d6 c4 Be7 N1c3 a6 Na3 Be6 Nc2 Bg5 Be2 Bxc1 Rxc1 Nf6 O-O O-O Qd2": "White most often answers 13.Qd2 (75% of 130 master games).",
+  "e4 c5 Nf3 Nc6 d4 cxd4 Nxd4 e5 Nb5 d6 c4 Be7 N1c3 a6 Na3 Be6 Nc2 Bg5 Be2 Bxc1 Rxc1 Nf6 O-O O-O Qd2 Qb6": "Bring the queen to b6. Masters choose 13...Qb6 here in 67% of 99 master games, and it scores 44% for Black.",
+  "e4 c5 Nf3 Nc6 d4 cxd4 Nxd4 e5 Nb5 d6 c4 Be7 N1c3 a6 Na3 Be6 Nc2 Bg5 Be2 Bxc1 Rxc1 Nf6 O-O O-O Qd2 Qb6 Rfd1": "White most often answers 14.Rfd1 (43% of 67 master games).",
+  "e4 c5 Nf3 Nc6 d4 cxd4 Nxd4 e5 Nb5 d6 c4 Be7 N1c3 a6 Na3 Be6 Nc2 Bg5 Be2 Bxc1 Rxc1 Nf6 O-O O-O Qd2 Qb6 Rfd1 Rfd8": "Bring the rook to d8. Masters choose 14...Rfd8 here in 85% of 33 master games, and it scores 46% for Black.",
+  "e4 c5 Nf3 Nc6 d4 cxd4 Nxd4 e5 Nb5 d6 c4 Be7 N1c3 a6 Na3 Be6 Be2 Bg5 O-O Bxc1 Rxc1 Nf6 Nc2 O-O": "Castle kingside to bring your king to safety. Masters choose 12...O-O here in 100% of 127 master games, and it scores 42% for Black.",
+  "e4 c5 Nf3 Nc6 d4 cxd4 Nxd4 e5 Nb5 d6 c4 Be7 N1c3 a6 Na3 Be6 Be2 Bg5 O-O Bxc1 Rxc1 Nf6 Nc2 O-O Qd2": "White most often answers 13.Qd2 (75% of 130 master games).",
+  "e4 c5 Nf3 Nc6 d4 cxd4 Nxd4 e5 Nb5 d6 c4 Be7 N1c3 a6 Na3 Be6 Be2 Bg5 O-O Bxc1 Rxc1 Nf6 Nc2 O-O Qd2 Qb6": "Bring the queen to b6. Masters choose 13...Qb6 here in 67% of 99 master games, and it scores 44% for Black.",
+  "e4 c5 Nf3 Nc6 d4 cxd4 Nxd4 e5 Nb5 d6 c4 Be7 N1c3 a6 Na3 Be6 Be2 Bg5 O-O Bxc1 Rxc1 Nf6 Nc2 O-O Qd2 Qb6 Rfd1": "White most often answers 14.Rfd1 (43% of 67 master games).",
+  "e4 c5 Nf3 Nc6 d4 cxd4 Nxd4 e5 Nb5 d6 c4 Be7 N1c3 a6 Na3 Be6 Be2 Bg5 O-O Bxc1 Rxc1 Nf6 Nc2 O-O Qd2 Qb6 Rfd1 Rfd8": "Bring the rook to d8. Masters choose 14...Rfd8 here in 85% of 33 master games, and it scores 46% for Black."
+ },
+ "names": {}
+}

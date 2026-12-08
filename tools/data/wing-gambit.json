@@ -1,0 +1,27 @@
+{
+ "source": "Lichess masters database and public Chess.com games, 1000-2200 (api.chess.com)",
+ "fetched": "2026-12-08",
+ "lines": [
+  "e4 c5 Nf3 e6 b4 cxb4 d4 d5 e5 Nc6 a3",
+  "e4 c5 Nf3 Nc6 d4 cxd4 Nxd4 Nf6 Nc3 e5 Ndb5"
+ ],
+ "notes": {
+  "e4 c5 Nf3 e6 b4 cxb4": "Black most often answers 3...cxb4 (82% of 178 master games).",
+  "e4 c5 Nf3 e6 b4 cxb4 d4": "Push the d-pawn to d4. Masters choose 4.d4 here in 70% of 150 master games, and it scores 42% for White.",
+  "e4 c5 Nf3 e6 b4 cxb4 d4 d5": "Black most often answers 4...d5 (48% of 106 master games).",
+  "e4 c5 Nf3 e6 b4 cxb4 d4 d5 e5": "Push the e-pawn to e5. Masters choose 5.e5 here in 100% of 51 master games, and it scores 51% for White.",
+  "e4 c5 Nf3 e6 b4 cxb4 d4 d5 e5 Nc6": "Black most often answers 5...Nc6 (58% of 146 master games).",
+  "e4 c5 Nf3 e6 b4 cxb4 d4 d5 e5 Nc6 a3": "Push the a-pawn to a3. Masters choose 6.a3 here in 83% of 84 master games, and it scores 43% for White.",
+  "e4 c5 Nf3 Nc6": "Black can also play 2...Nc6, the choice in 27% of 523,463 master games here (Old Sicilian). On Chess.com (1000-2200) it is 51% of 34,718 games.",
+  "e4 c5 Nf3 Nc6 d4": "Push the d-pawn to d4. Masters choose 3.d4 here in 58% of 141,364 master games, and it scores 53% for White. On Chess.com (1000-2200) it is 42% of 17,565 games.",
+  "e4 c5 Nf3 Nc6 d4 cxd4": "Black most often answers 3...cxd4 (100% of 82,623 master games). On Chess.com (1000-2200) it is 96% of 7,499 games.",
+  "e4 c5 Nf3 Nc6 d4 cxd4 Nxd4": "Capture on d4 with the knight. Masters choose 4.Nxd4 here in 100% of 82,745 master games, and it scores 53% for White. On Chess.com (1000-2200) it is 92% of 7,639 games.",
+  "e4 c5 Nf3 Nc6 d4 cxd4 Nxd4 Nf6": "Black most often answers 4...Nf6 (58% of 82,901 master games). On Chess.com (1000-2200) it is 16% of 7,057 games.",
+  "e4 c5 Nf3 Nc6 d4 cxd4 Nxd4 Nf6 Nc3": "Bring the knight to c3. Masters choose 5.Nc3 here in 100% of 48,411 master games, and it scores 53% for White. On Chess.com (1000-2200) it is 75% of 1,105 games.",
+  "e4 c5 Nf3 Nc6 d4 cxd4 Nxd4 Nf6 Nc3 e5": "Black most often answers 5...e5 (61% of 49,907 master games). On Chess.com (1000-2200) it is 44% of 892 games.",
+  "e4 c5 Nf3 Nc6 d4 cxd4 Nxd4 Nf6 Nc3 e5 Ndb5": "Bring the knight to b5. Masters choose 6.Ndb5 here in 98% of 30,508 master games, and it scores 53% for White. On Chess.com (1000-2200) it is 41% of 393 games."
+ },
+ "names": {
+  "e4 c5 Nf3 Nc6": "Old Sicilian"
+ }
+}

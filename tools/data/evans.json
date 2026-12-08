@@ -1,0 +1,53 @@
+{
+ "source": "Lichess masters database and public Chess.com games, 1000-2200 (api.chess.com)",
+ "fetched": "2026-12-08",
+ "lines": [
+  "e4 e5 Nf3 Nf6 d4 Nxe4 Bd3 d5 Nxe5 Nd7 Nxd7",
+  "e4 e5 Nf3 Nc6 Bc4 Bc5 b4 Bxb4 c3 Ba5 d4 d6 Qb3 Qd7 O-O Bb6 Nbd2 Na5 Qc2",
+  "e4 e5 Nf3 Nc6 Bc4 Bc5 b4 Bb6 a4 a6 Nc3 Nf6 Nd5 Nxd5 exd5",
+  "e4 e5 Nf3 Nc6 Bc4 Bc5 b4 Bxb4 c3 Ba5 d4 exd4 O-O Nge7 Ng5 d5 exd5 Ne5 Qxd4",
+  "e4 e5 Nf3 Nc6 Bc4 Bc5 b4 Bxb4 c3 Be7 d4 Na5 Be2 d6 Qa4+ c6 dxe5 dxe5 Nxe5 Nf6 O-O"
+ ],
+ "notes": {
+  "e4 e5 Nf3 Nf6 d4 Nxe4": "Black most often answers 3...Nxe4 (93% of 6,744 master games). On Chess.com (1000-2200) it is 42% of 609 games.",
+  "e4 e5 Nf3 Nf6 d4 Nxe4 Bd3": "Bring the bishop to d3. Masters choose 4.Bd3 here in 85% of 6,263 master games, and it scores 58% for White. On Chess.com (1000-2200) it is 17% of 256 games.",
+  "e4 e5 Nf3 Nf6 d4 Nxe4 Bd3 d5": "Black most often answers 4...d5 (91% of 5,338 master games).",
+  "e4 e5 Nf3 Nf6 d4 Nxe4 Bd3 d5 Nxe5": "Capture on e5 with the knight. Masters choose 5.Nxe5 here in 88% of 4,831 master games, and it scores 58% for White.",
+  "e4 e5 Nf3 Nf6 d4 Nxe4 Bd3 d5 Nxe5 Nd7": "Black most often answers 5...Nd7 (84% of 4,395 master games). On Chess.com (1000-2200) it is 9% of 75 games.",
+  "e4 e5 Nf3 Nf6 d4 Nxe4 Bd3 d5 Nxe5 Nd7 Nxd7": "Capture on d7 with the knight. Masters choose 6.Nxd7 here in 64% of 3,681 master games, and it scores 57% for White.",
+  "e4 e5 Nf3 Nc6 Bc4 Bc5 b4 Bxb4 c3 Ba5 d4 d6": "Black can also play 6...d6, the choice in 54% of 879 master games here (Evans Gambit, Bronstein Defense). On Chess.com (1000-2200) it is 16% of 116 games.",
+  "e4 e5 Nf3 Nc6 Bc4 Bc5 b4 Bxb4 c3 Ba5 d4 d6 Qb3": "Bring the queen to b3. Masters choose 7.Qb3 here in 93% of 477 master games, and it scores 49% for White.",
+  "e4 e5 Nf3 Nc6 Bc4 Bc5 b4 Bxb4 c3 Ba5 d4 d6 Qb3 Qd7": "Black most often answers 7...Qd7 (98% of 445 master games).",
+  "e4 e5 Nf3 Nc6 Bc4 Bc5 b4 Bxb4 c3 Ba5 d4 d6 Qb3 Qd7 O-O": "Castle kingside to bring your king to safety. Masters choose 8.O-O here in 47% of 435 master games, and it scores 45% for White.",
+  "e4 e5 Nf3 Nc6 Bc4 Bc5 b4 Bxb4 c3 Ba5 d4 d6 Qb3 Qd7 O-O Bb6": "Black most often answers 8...Bb6 (100% of 205 master games).",
+  "e4 e5 Nf3 Nc6 Bc4 Bc5 b4 Bxb4 c3 Ba5 d4 d6 Qb3 Qd7 O-O Bb6 Nbd2": "Bring the knight to d2. Masters choose 9.Nbd2 here in 78% of 205 master games, and it scores 48% for White.",
+  "e4 e5 Nf3 Nc6 Bc4 Bc5 b4 Bxb4 c3 Ba5 d4 d6 Qb3 Qd7 O-O Bb6 Nbd2 Na5": "Black most often answers 9...Na5 (97% of 191 master games).",
+  "e4 e5 Nf3 Nc6 Bc4 Bc5 b4 Bxb4 c3 Ba5 d4 d6 Qb3 Qd7 O-O Bb6 Nbd2 Na5 Qc2": "Bring the queen to c2. Masters choose 10.Qc2 here in 94% of 185 master games, and it scores 49% for White.",
+  "e4 e5 Nf3 Nc6 Bc4 Bc5 b4 Bb6 a4 a6": "Black can also play 5...a6, the choice in 89% of 178 master games here.",
+  "e4 e5 Nf3 Nc6 Bc4 Bc5 b4 Bb6 a4 a6 Nc3": "Bring the knight to c3. Masters choose 6.Nc3 here in 49% of 159 master games, and it scores 38% for White.",
+  "e4 e5 Nf3 Nc6 Bc4 Bc5 b4 Bb6 a4 a6 Nc3 Nf6": "Black most often answers 6...Nf6 (76% of 78 master games).",
+  "e4 e5 Nf3 Nc6 Bc4 Bc5 b4 Bb6 a4 a6 Nc3 Nf6 Nd5": "Bring the knight to d5. Masters choose 7.Nd5 here in 68% of 59 master games, and it scores 38% for White.",
+  "e4 e5 Nf3 Nc6 Bc4 Bc5 b4 Bb6 a4 a6 Nc3 Nf6 Nd5 Nxd5": "Black most often answers 7...Nxd5 (63% of 40 master games).",
+  "e4 e5 Nf3 Nc6 Bc4 Bc5 b4 Bb6 a4 a6 Nc3 Nf6 Nd5 Nxd5 exd5": "Capture on d5 with the pawn. Masters choose 8.exd5 here in 100% of 25 master games, and it scores 36% for White.",
+  "e4 e5 Nf3 Nc6 Bc4 Bc5 b4 Bxb4 c3 Ba5 d4 exd4 O-O Nge7": "Black can also play 7...Nge7, the choice in 54% of 212 master games here (Evans Gambit, Mieses Defense). On Chess.com (1000-2200) it is 14% of 63 games.",
+  "e4 e5 Nf3 Nc6 Bc4 Bc5 b4 Bxb4 c3 Ba5 d4 exd4 O-O Nge7 Ng5": "Bring the knight to g5. Masters choose 8.Ng5 here in 49% of 114 master games, and it scores 42% for White.",
+  "e4 e5 Nf3 Nc6 Bc4 Bc5 b4 Bxb4 c3 Ba5 d4 exd4 O-O Nge7 Ng5 d5": "Black most often answers 8...d5 (91% of 56 master games).",
+  "e4 e5 Nf3 Nc6 Bc4 Bc5 b4 Bxb4 c3 Ba5 d4 exd4 O-O Nge7 Ng5 d5 exd5": "Capture on d5 with the pawn. Masters choose 9.exd5 here in 86% of 51 master games, and it scores 36% for White.",
+  "e4 e5 Nf3 Nc6 Bc4 Bc5 b4 Bxb4 c3 Ba5 d4 exd4 O-O Nge7 Ng5 d5 exd5 Ne5": "Black most often answers 9...Ne5 (98% of 44 master games).",
+  "e4 e5 Nf3 Nc6 Bc4 Bc5 b4 Bxb4 c3 Ba5 d4 exd4 O-O Nge7 Ng5 d5 exd5 Ne5 Qxd4": "Capture on d4 with the queen. Masters choose 10.Qxd4 here in 70% of 43 master games, and it scores 40% for White.",
+  "e4 e5 Nf3 Nc6 Bc4 Bc5 b4 Bxb4 c3 Be7 d4 Na5 Be2 d6": "Black can also play 7...d6, the choice in 49% of 170 master games here.",
+  "e4 e5 Nf3 Nc6 Bc4 Bc5 b4 Bxb4 c3 Be7 d4 Na5 Be2 d6 Qa4": "Bring the queen to a4. It comes with check. Masters choose 8.Qa4+ here in 78% of 83 master games, and it scores 47% for White.",
+  "e4 e5 Nf3 Nc6 Bc4 Bc5 b4 Bxb4 c3 Be7 d4 Na5 Be2 d6 Qa4 c6": "Black most often answers 8...c6 (100% of 65 master games).",
+  "e4 e5 Nf3 Nc6 Bc4 Bc5 b4 Bxb4 c3 Be7 d4 Na5 Be2 d6 Qa4 c6 dxe5": "Capture on e5 with the pawn. Masters choose 9.dxe5 here in 97% of 65 master games, and it scores 48% for White.",
+  "e4 e5 Nf3 Nc6 Bc4 Bc5 b4 Bxb4 c3 Be7 d4 Na5 Be2 d6 Qa4 c6 dxe5 dxe5": "Black most often answers 9...dxe5 (97% of 63 master games).",
+  "e4 e5 Nf3 Nc6 Bc4 Bc5 b4 Bxb4 c3 Be7 d4 Na5 Be2 d6 Qa4 c6 dxe5 dxe5 Nxe5": "Capture on e5 with the knight. Masters choose 10.Nxe5 here in 99% of 73 master games, and it scores 50% for White.",
+  "e4 e5 Nf3 Nc6 Bc4 Bc5 b4 Bxb4 c3 Be7 d4 Na5 Be2 d6 Qa4 c6 dxe5 dxe5 Nxe5 Nf6": "Black most often answers 10...Nf6 (89% of 72 master games).",
+  "e4 e5 Nf3 Nc6 Bc4 Bc5 b4 Bxb4 c3 Be7 d4 Na5 Be2 d6 Qa4 c6 dxe5 dxe5 Nxe5 Nf6 O-O": "Castle kingside to bring your king to safety. Masters choose 11.O-O here in 95% of 64 master games, and it scores 48% for White."
+ },
+ "names": {
+  "e4 e5 Nf3 Nc6 Bc4 Bc5 b4 Bxb4 c3 Ba5 d4 d6": "Evans Gambit, Bronstein Defense",
+  "e4 e5 Nf3 Nc6 Bc4 Bc5 b4 Bb6 a4 a6": "Against 5...a6",
+  "e4 e5 Nf3 Nc6 Bc4 Bc5 b4 Bxb4 c3 Ba5 d4 exd4 O-O Nge7": "Evans Gambit, Mieses Defense",
+  "e4 e5 Nf3 Nc6 Bc4 Bc5 b4 Bxb4 c3 Be7 d4 Na5 Be2 d6": "Against 7...d6"
+ }
+}

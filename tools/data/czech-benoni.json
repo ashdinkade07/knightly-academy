@@ -1,0 +1,23 @@
+{
+ "source": "Lichess masters database and public Chess.com games, 1000-2200 (api.chess.com)",
+ "fetched": "2026-12-08",
+ "lines": [
+  "d4 Nf6 c4 c5 d5 e5 Nc3 d6 e4 Be7 g3 O-O Bg2 Nbd7 Nge2 Ne8 O-O g6 Bh6 Ng7 Qd2 Nf6 h3 Kh8",
+  "d4 Nf6 c4 c5 d5 e5 Nc3 d6 e4 Be7 Nf3 O-O Be2 Nbd7 O-O Ne8 a3 g6 Bh6 Ng7 Qd2 Nf6",
+  "d4 Nf6 c4 c5 d5 e5 Nc3 d6 e4 Be7 Be2 O-O Nf3 Ne8 O-O Nd7 a3 g6"
+ ],
+ "notes": {
+  "d4 Nf6 c4 c5 d5 e5 Nc3 d6 e4 Be7 g3 O-O Bg2 Nbd7 Nge2 Ne8 O-O g6 Bh6 Ng7 Qd2": "White most often answers 11.Qd2 (79% of 38 master games).",
+  "d4 Nf6 c4 c5 d5 e5 Nc3 d6 e4 Be7 g3 O-O Bg2 Nbd7 Nge2 Ne8 O-O g6 Bh6 Ng7 Qd2 Nf6": "Bring the knight to f6. Masters choose 11...Nf6 here in 76% of 41 master games, and it scores 15% for Black.",
+  "d4 Nf6 c4 c5 d5 e5 Nc3 d6 e4 Be7 g3 O-O Bg2 Nbd7 Nge2 Ne8 O-O g6 Bh6 Ng7 Qd2 Nf6 h3": "White most often answers 12.h3 (97% of 31 master games).",
+  "d4 Nf6 c4 c5 d5 e5 Nc3 d6 e4 Be7 g3 O-O Bg2 Nbd7 Nge2 Ne8 O-O g6 Bh6 Ng7 Qd2 Nf6 h3 Kh8": "Move the king to h8. Masters choose 12...Kh8 here in 100% of 30 master games, and it scores 15% for Black.",
+  "d4 Nf6 c4 c5 d5 e5 Nc3 d6 e4 Be7 Nf3 O-O Be2 Nbd7 O-O Ne8 a3 g6 Bh6 Ng7 Qd2": "White most often answers 11.Qd2 (93% of 42 master games).",
+  "d4 Nf6 c4 c5 d5 e5 Nc3 d6 e4 Be7 Nf3 O-O Be2 Nbd7 O-O Ne8 a3 g6 Bh6 Ng7 Qd2 Nf6": "Bring the knight to f6. Masters choose 11...Nf6 here in 90% of 41 master games, and it scores 38% for Black.",
+  "d4 Nf6 c4 c5 d5 e5 Nc3 d6 e4 Be7 Be2 O-O Nf3 Ne8": "Bring the knight to e8. Masters choose 7...Ne8 here in 46% of 202 master games, and it scores 41% for Black.",
+  "d4 Nf6 c4 c5 d5 e5 Nc3 d6 e4 Be7 Be2 O-O Nf3 Ne8 O-O": "White most often answers 8.O-O (76% of 92 master games).",
+  "d4 Nf6 c4 c5 d5 e5 Nc3 d6 e4 Be7 Be2 O-O Nf3 Ne8 O-O Nd7": "Bring the knight to d7. Masters choose 8...Nd7 here in 37% of 70 master games, and it scores 38% for Black.",
+  "d4 Nf6 c4 c5 d5 e5 Nc3 d6 e4 Be7 Be2 O-O Nf3 Ne8 O-O Nd7 a3": "White most often answers 9.a3 (48% of 141 master games).",
+  "d4 Nf6 c4 c5 d5 e5 Nc3 d6 e4 Be7 Be2 O-O Nf3 Ne8 O-O Nd7 a3 g6": "Push the g-pawn to g6. Masters choose 9...g6 here in 79% of 75 master games, and it scores 42% for Black."
+ },
+ "names": {}
+}

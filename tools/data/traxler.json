@@ -1,0 +1,22 @@
+{
+ "source": "Lichess masters database and public Chess.com games, 1000-2200 (api.chess.com)",
+ "fetched": "2026-12-08",
+ "lines": [
+  "e4 e5 Nf3 Nc6 Bc4 Nf6 Ng5 Bc5 Bxf7+ Ke7 Bd5 Rf8",
+  "e4 e5 Nf3 Nc6 Bc4 Nf6 d3 Bc5 c3 d6 O-O O-O Re1 a5"
+ ],
+ "notes": {
+  "e4 e5 Nf3 Nc6 Bc4 Nf6 Ng5 Bc5 Bxf7 Ke7 Bd5 Rf8": "Bring the rook to f8. Masters choose 6...Rf8 here in 75% of 48 master games, and it scores 40% for Black.",
+  "e4 e5 Nf3 Nc6 Bc4 Nf6 d3": "White can also play 4.d3, the choice in 74% of 22,458 master games here (Two Knights Defense, Modern Bishop's Opening). On Chess.com (1000-2200) it is 33% of 8,666 games.",
+  "e4 e5 Nf3 Nc6 Bc4 Nf6 d3 Bc5": "Bring the bishop to c5. Masters choose 4...Bc5 here in 44% of 18,574 master games, and it scores 46% for Black. On Chess.com (1000-2200) it is 53% of 2,988 games.",
+  "e4 e5 Nf3 Nc6 Bc4 Nf6 d3 Bc5 c3": "White most often answers 5.c3 (42% of 12,511 master games). On Chess.com (1000-2200) it is 21% of 2,329 games.",
+  "e4 e5 Nf3 Nc6 Bc4 Nf6 d3 Bc5 c3 d6": "Push the d-pawn to d6. Masters choose 5...d6 here in 52% of 16,003 master games, and it scores 47% for Black. On Chess.com (1000-2200) it is 37% of 883 games.",
+  "e4 e5 Nf3 Nc6 Bc4 Nf6 d3 Bc5 c3 d6 O-O": "White most often answers 6.O-O (56% of 8,585 master games). On Chess.com (1000-2200) it is 27% of 357 games.",
+  "e4 e5 Nf3 Nc6 Bc4 Nf6 d3 Bc5 c3 d6 O-O O-O": "Castle kingside to bring your king to safety. Masters choose 6...O-O here in 35% of 9,882 master games, and it scores 47% for Black. On Chess.com (1000-2200) it is 15% of 226 games.",
+  "e4 e5 Nf3 Nc6 Bc4 Nf6 d3 Bc5 c3 d6 O-O O-O Re1": "White most often answers 7.Re1 (26% of 4,693 master games). On Chess.com (1000-2200) it is 11% of 103 games.",
+  "e4 e5 Nf3 Nc6 Bc4 Nf6 d3 Bc5 c3 d6 O-O O-O Re1 a5": "Push the a-pawn to a5. Masters choose 7...a5 here in 41% of 1,372 master games, and it scores 48% for Black."
+ },
+ "names": {
+  "e4 e5 Nf3 Nc6 Bc4 Nf6 d3": "Two Knights Defense, Modern Bishop's Opening"
+ }
+}

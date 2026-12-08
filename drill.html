@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mixed drill - Knightly Academy</title>
+  <meta name="description" content="Drill random lines from several of your finished opening courses in one session.">
+  <link rel="stylesheet" href="styles.css?v=14">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Knightly Academy home">
+      <svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true"><path d="M7 28h18v-3H7zM9 24h14l-1-9h2V8h-3v3h-3V8h-4v3H11V8H8v7h2z" fill="currentColor"/></svg>
+      <span>Knightly Academy</span>
+    </a>
+    <nav aria-label="Main" class="tabs">
+      <a href="index.html#home">Home</a>
+      <a href="index.html#courses">Courses</a>
+      <a href="index.html#practice" aria-current="page">Practice</a>
+      <a href="index.html#puzzles">Puzzles</a>
+      <a href="index.html#progress">Leaderboard</a>
+    </nav>
+  </header>
+
+  <main class="course">
+    <div class="course-bar">
+      <p class="eyebrow"><a href="index.html#practice">Practice</a> / Mixed drill</p>
+      <div class="bar-chips"><div id="streak-chip" class="streak-chip" title="Daily practice streak: finish a drill, Skill step or chapter test each day"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2c1 3.5-1.5 5-1.5 7.5 0 1.4 1 2.5 2.3 2.5 1.5 0 2.4-1.2 2.2-3 2.3 1.6 4 4.3 4 7.2C19 20.3 15.9 23 12 23s-7-2.7-7-6.8c0-4.6 4.2-7.2 7-14.2z" fill="currentColor"/></svg><strong id="streak-count">0</strong><span>day streak</span></div>
+      <div class="xp"><span>XP</span><strong id="xp-count">0</strong></div></div>
+    </div>
+
+    <a class="btn btn-ghost btn-small back-link" href="index.html#practice">&larr; Back to practice</a>
+    <section class="stage" aria-labelledby="stage-title">
+      <header class="stage-head">
+        <span id="mode-pill" class="mode-pill quiz">Mixed drill</span>
+        <h2 id="stage-title">Mixed drill</h2>
+        <div id="stage-meta" class="stage-meta" aria-live="polite"></div>
+      </header>
+      <div id="line-info" class="mix-info" hidden>
+        <span id="line-side" class="mix-side"></span>
+        <span id="line-course" class="mix-course"></span>
+        <span id="line-title" class="mix-title"></span>
+      </div>
+      <div class="stage-body">
+        <div class="board-col"><div id="board" class="board" role="application" aria-label="Drill board"></div></div>
+        <div class="coach">
+          <div class="coach-bubble"><span class="coach-avatar" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M9 27h15v-3H9zM11 22h11l-1-7c2-1 3-3 3-5 0-3-3-6-7-6-2 0-3 1-4 2l-3 3 1 2 3-1-2 5z" fill="currentColor"/></svg></span><p id="coach-text" class="coach-text">Loading your courses…</p></div>
+          <p id="coach-sub" class="coach-sub" role="status" aria-live="polite"></p>
+          <div id="result" class="result" hidden>
+            <strong id="result-title"></strong>
+            <span id="result-text"></span>
+          </div>
+          <ul id="mix-list" class="mix-list" hidden></ul>
+          <p id="moves-line" class="moves-line"></p>
+          <div class="coach-actions">
+            <button id="btn-back" class="btn btn-ghost" hidden>Back</button>
+            <button id="btn-primary" class="btn" hidden>Start</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; <span id="year"></span> Knightly Academy. An original demo project.</p>
+  </footer>
+
+  <script src="pieces.js"></script>
+  <script src="board.js"></script>
+  <script src="progress.js?v=12"></script>
+  <script src="drill.js?v=12"></script>
+</body>
+</html>

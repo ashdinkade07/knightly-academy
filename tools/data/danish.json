@@ -1,0 +1,20 @@
+{
+ "source": "Lichess masters database and public Chess.com games, 1000-2200 (api.chess.com)",
+ "fetched": "2026-12-08",
+ "lines": [
+  "e4 e5 d4 exd4 c3 d5 exd5 Qxd5 cxd4 Nc6 Nf3 Bg4 Be2 Bb4+ Nc3 Bxf3 Bxf3 Qc4 Bxc6+ bxc6 Qe2+"
+ ],
+ "notes": {
+  "e4 e5 d4 exd4 c3 d5 exd5 Qxd5 cxd4 Nc6 Nf3 Bg4 Be2 Bb4": "Black can also play 7...Bb4+, the choice in 70% of 241 master games here.",
+  "e4 e5 d4 exd4 c3 d5 exd5 Qxd5 cxd4 Nc6 Nf3 Bg4 Be2 Bb4 Nc3": "Bring the knight to c3. Masters choose 8.Nc3 here in 100% of 169 master games, and it scores 49% for White.",
+  "e4 e5 d4 exd4 c3 d5 exd5 Qxd5 cxd4 Nc6 Nf3 Bg4 Be2 Bb4 Nc3 Bxf3": "Black most often answers 8...Bxf3 (88% of 230 master games).",
+  "e4 e5 d4 exd4 c3 d5 exd5 Qxd5 cxd4 Nc6 Nf3 Bg4 Be2 Bb4 Nc3 Bxf3 Bxf3": "Capture on f3 with the bishop. Masters choose 9.Bxf3 here in 100% of 202 master games, and it scores 44% for White.",
+  "e4 e5 d4 exd4 c3 d5 exd5 Qxd5 cxd4 Nc6 Nf3 Bg4 Be2 Bb4 Nc3 Bxf3 Bxf3 Qc4": "Black most often answers 9...Qc4 (100% of 203 master games).",
+  "e4 e5 d4 exd4 c3 d5 exd5 Qxd5 cxd4 Nc6 Nf3 Bg4 Be2 Bb4 Nc3 Bxf3 Bxf3 Qc4 Bxc6": "Capture on c6 with the bishop. It comes with check. Masters choose 10.Bxc6+ here in 49% of 202 master games, and it scores 44% for White.",
+  "e4 e5 d4 exd4 c3 d5 exd5 Qxd5 cxd4 Nc6 Nf3 Bg4 Be2 Bb4 Nc3 Bxf3 Bxf3 Qc4 Bxc6 bxc6": "Black most often answers 10...bxc6 (82% of 98 master games).",
+  "e4 e5 d4 exd4 c3 d5 exd5 Qxd5 cxd4 Nc6 Nf3 Bg4 Be2 Bb4 Nc3 Bxf3 Bxf3 Qc4 Bxc6 bxc6 Qe2": "Bring the queen to e2. It comes with check. Masters choose 11.Qe2+ here in 94% of 80 master games, and it scores 42% for White."
+ },
+ "names": {
+  "e4 e5 d4 exd4 c3 d5 exd5 Qxd5 cxd4 Nc6 Nf3 Bg4 Be2 Bb4": "Against 7...Bb4+"
+ }
+}

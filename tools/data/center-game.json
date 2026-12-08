@@ -1,0 +1,18 @@
+{
+ "source": "Lichess masters database and public Chess.com games, 1000-2200 (api.chess.com)",
+ "fetched": "2026-12-08",
+ "lines": [
+  "e4 e5 d4 exd4 Qxd4 Nc6 Qe3 Nf6 Nc3 Bb4 Bd2 O-O O-O-O Re8 Qg3 Rxe4 a3 Bd6 f4 Re8 Bd3",
+  "e4 e5 d4 exd4 Qxd4 Nc6 Qe3 Bb4+ Nc3 Nf6 Bd2 O-O O-O-O Re8 Qg3"
+ ],
+ "notes": {
+  "e4 e5 d4 exd4 Qxd4 Nc6 Qe3 Nf6 Nc3 Bb4 Bd2 O-O O-O-O Re8 Qg3 Rxe4 a3 Bd6 f4 Re8": "Black most often answers 10...Re8 (97% of 63 master games).",
+  "e4 e5 d4 exd4 Qxd4 Nc6 Qe3 Nf6 Nc3 Bb4 Bd2 O-O O-O-O Re8 Qg3 Rxe4 a3 Bd6 f4 Re8 Bd3": "Bring the bishop to d3. Masters choose 11.Bd3 here in 69% of 61 master games, and it scores 43% for White.",
+  "e4 e5 d4 exd4 Qxd4 Nc6 Qe3 Bb4 Nc3 Nf6 Bd2": "Bring the bishop to d2. Masters choose 6.Bd2 here in 100% of 440 master games, and it scores 47% for White.",
+  "e4 e5 d4 exd4 Qxd4 Nc6 Qe3 Bb4 Nc3 Nf6 Bd2 O-O": "Black most often answers 6...O-O (95% of 488 master games).",
+  "e4 e5 d4 exd4 Qxd4 Nc6 Qe3 Bb4 Nc3 Nf6 Bd2 O-O O-O-O": "Castle queenside. Your rook comes to the centre. Masters choose 7.O-O-O here in 99% of 463 master games, and it scores 46% for White.",
+  "e4 e5 d4 exd4 Qxd4 Nc6 Qe3 Bb4 Nc3 Nf6 Bd2 O-O O-O-O Re8": "Black most often answers 7...Re8 (96% of 460 master games).",
+  "e4 e5 d4 exd4 Qxd4 Nc6 Qe3 Bb4 Nc3 Nf6 Bd2 O-O O-O-O Re8 Qg3": "Bring the queen to g3. Masters choose 8.Qg3 here in 61% of 440 master games, and it scores 47% for White."
+ },
+ "names": {}
+}

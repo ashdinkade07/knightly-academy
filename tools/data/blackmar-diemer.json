@@ -1,0 +1,30 @@
+{
+ "source": "Lichess masters database and public Chess.com games, 1000-2200 (api.chess.com)",
+ "fetched": "2026-12-08",
+ "lines": [
+  "d4 d5 e4 e6 Nc3 Bb4 e5 c5 a3",
+  "d4 d5 e4 c6 e5 Bf5 Nf3 e6 Be2",
+  "d4 d5 e4 dxe4 Nc3 Nf6 f3 exf3 Nxf3 g6 Bc4 Bg7 O-O O-O Qe1"
+ ],
+ "notes": {
+  "d4 d5 e4 e6 Nc3": "Bring the knight to c3. Masters choose 3.Nc3 here in 50% of 144,716 master games, and it scores 57% for White. On Chess.com (1000-2200) it is 18% of 10,702 games.",
+  "d4 d5 e4 e6 Nc3 Bb4": "Black most often answers 3...Bb4 (44% of 73,664 master games). On Chess.com (1000-2200) it is 17% of 2,373 games.",
+  "d4 d5 e4 e6 Nc3 Bb4 e5": "Push the e-pawn to e5. Masters choose 4.e5 here in 77% of 32,696 master games, and it scores 58% for White. On Chess.com (1000-2200) it is 37% of 402 games.",
+  "d4 d5 e4 e6 Nc3 Bb4 e5 c5": "Black most often answers 4...c5 (69% of 25,333 master games). On Chess.com (1000-2200) it is 69% of 144 games.",
+  "d4 d5 e4 e6 Nc3 Bb4 e5 c5 a3": "Push the a-pawn to a3. Masters choose 5.a3 here in 88% of 17,506 master games, and it scores 58% for White. On Chess.com (1000-2200) it is 64% of 96 games.",
+  "d4 d5 e4 c6 e5": "Push the e-pawn to e5. Masters choose 3.e5 here in 40% of 88,187 master games, and it scores 56% for White. On Chess.com (1000-2200) it is 35% of 16,408 games.",
+  "d4 d5 e4 c6 e5 Bf5": "Black most often answers 3...Bf5 (77% of 34,941 master games). On Chess.com (1000-2200) it is 55% of 5,808 games.",
+  "d4 d5 e4 c6 e5 Bf5 Nf3": "Bring the knight to f3. Masters choose 4.Nf3 here in 50% of 27,017 master games, and it scores 57% for White. On Chess.com (1000-2200) it is 27% of 3,207 games.",
+  "d4 d5 e4 c6 e5 Bf5 Nf3 e6": "Black most often answers 4...e6 (100% of 13,424 master games). On Chess.com (1000-2200) it is 84% of 1,216 games.",
+  "d4 d5 e4 c6 e5 Bf5 Nf3 e6 Be2": "Bring the bishop to e2. Masters choose 5.Be2 here in 96% of 13,385 master games, and it scores 57% for White. On Chess.com (1000-2200) it is 11% of 1,031 games.",
+  "d4 d5 e4 dxe4 Nc3 Nf6 f3 exf3 Nxf3 g6": "Black can also play 5...g6, the choice in 34% of 245 master games here (Bogoljubow Defense). On Chess.com (1000-2200) it is 9% of 367 games.",
+  "d4 d5 e4 dxe4 Nc3 Nf6 f3 exf3 Nxf3 g6 Bc4": "Bring the bishop to c4. Masters choose 6.Bc4 here in 64% of 84 master games, and it scores 26% for White.",
+  "d4 d5 e4 dxe4 Nc3 Nf6 f3 exf3 Nxf3 g6 Bc4 Bg7": "Black most often answers 6...Bg7 (100% of 54 master games).",
+  "d4 d5 e4 dxe4 Nc3 Nf6 f3 exf3 Nxf3 g6 Bc4 Bg7 O-O": "Castle kingside to bring your king to safety. Masters choose 7.O-O here in 89% of 54 master games, and it scores 26% for White.",
+  "d4 d5 e4 dxe4 Nc3 Nf6 f3 exf3 Nxf3 g6 Bc4 Bg7 O-O O-O": "Black most often answers 7...O-O (98% of 48 master games).",
+  "d4 d5 e4 dxe4 Nc3 Nf6 f3 exf3 Nxf3 g6 Bc4 Bg7 O-O O-O Qe1": "Bring the queen to e1. Masters choose 8.Qe1 here in 60% of 47 master games, and it scores 20% for White."
+ },
+ "names": {
+  "d4 d5 e4 dxe4 Nc3 Nf6 f3 exf3 Nxf3 g6": "Bogoljubow Defense"
+ }
+}

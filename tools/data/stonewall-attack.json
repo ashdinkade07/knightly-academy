@@ -1,0 +1,27 @@
+{
+ "source": "Lichess masters database and public Chess.com games, 1000-2200 (api.chess.com)",
+ "fetched": "2026-12-08",
+ "lines": [
+  "d4 c5 c3 Nf6 Nf3 e6 Bg5 h6 Bxf6",
+  "d4 d5 e3 Nf6 Bd3 c5 c3 Nc6 f4 Bg4 Nf3 e6 O-O"
+ ],
+ "notes": {
+  "d4 c5 c3 Nf6": "Black most often answers 2...Nf6 (32% of 726 master games). On Chess.com (1000-2200) it is 7% of 578 games.",
+  "d4 c5 c3 Nf6 Nf3": "Bring the knight to f3. Masters choose 3.Nf3 here in 87% of 263 master games, and it scores 49% for White. On Chess.com (1000-2200) it is 36% of 61 games.",
+  "d4 c5 c3 Nf6 Nf3 e6": "Black most often answers 3...e6 (41% of 2,121 master games). On Chess.com (1000-2200) it is 19% of 78 games.",
+  "d4 c5 c3 Nf6 Nf3 e6 Bg5": "Bring the bishop to g5. Masters choose 4.Bg5 here in 39% of 1,399 master games, and it scores 49% for White.",
+  "d4 c5 c3 Nf6 Nf3 e6 Bg5 h6": "Black most often answers 4...h6 (21% of 1,151 master games).",
+  "d4 c5 c3 Nf6 Nf3 e6 Bg5 h6 Bxf6": "Capture on f6 with the bishop. Masters choose 5.Bxf6 here in 51% of 247 master games, and it scores 52% for White.",
+  "d4 d5 e3 Nf6 Bd3 c5": "Black can also play 3...c5, the choice in 50% of 228 master games here. On Chess.com (1000-2200) it is 15% of 439 games.",
+  "d4 d5 e3 Nf6 Bd3 c5 c3": "Push the c-pawn to c3. Masters choose 4.c3 here in 87% of 116 master games, and it scores 39% for White. On Chess.com (1000-2200) it is 79% of 71 games.",
+  "d4 d5 e3 Nf6 Bd3 c5 c3 Nc6": "Black most often answers 4...Nc6 (62% of 106 master games). On Chess.com (1000-2200) it is 59% of 68 games.",
+  "d4 d5 e3 Nf6 Bd3 c5 c3 Nc6 f4": "Push the f-pawn to f4. Masters choose 5.f4 here in 81% of 67 master games, and it scores 31% for White.",
+  "d4 d5 e3 Nf6 Bd3 c5 c3 Nc6 f4 Bg4": "Black most often answers 5...Bg4 (60% of 55 master games).",
+  "d4 d5 e3 Nf6 Bd3 c5 c3 Nc6 f4 Bg4 Nf3": "Bring the knight to f3. Masters choose 6.Nf3 here in 97% of 33 master games, and it scores 28% for White.",
+  "d4 d5 e3 Nf6 Bd3 c5 c3 Nc6 f4 Bg4 Nf3 e6": "Black most often answers 6...e6 (97% of 32 master games).",
+  "d4 d5 e3 Nf6 Bd3 c5 c3 Nc6 f4 Bg4 Nf3 e6 O-O": "Castle kingside to bring your king to safety. Masters choose 7.O-O here in 74% of 39 master games, and it scores 34% for White."
+ },
+ "names": {
+  "d4 d5 e3 Nf6 Bd3 c5": "Against 3...c5"
+ }
+}

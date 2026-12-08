@@ -1,0 +1,113 @@
+/* Source: GothamChess, "EVERY Chess Gambit for White and Black | Chess Opening Tips" (_vh0ztdYTws), the Black half (15:20-28:00).
+   The video has no move list: every line is built from moves spoken in it, plus standard theory where Levy only names a line.
+   From standard theory, not spoken: the Blackburne Shilling finish 5.Rf1 Qxe4+ 6.Be2 Nf3#; the Traxler 6.Ke3 Qh4 7.d3 Qf4+
+   8.Ke2 Qf2# "mate in two"; 8.Rxg1 in the Albin; the Budapest move order 4.Bf4 Nc6 5.Nf3 Bb4+ 6.Nbd2 and 8.Nxe5 Nxe5 9.Bxe5.
+   Filler moves (my choice): 4.dxc6 in the Portuguese ...c6 line.
+   Left out: the Stafford traps (Levy only names them), the Elephant Gambit, the Latvian push line with ...Nf6/...d5/...c5,
+   the Englund line with 4.Nc3, and Amin Hamilton's queen sacrifice.
+   Notes: my own words. */
+const ST = "e4 e5 Nf3 Nf6 Nxe5 Nc6";
+const TX = "e4 e5 Nf3 Nc6 Bc4 Nf6 Ng5 Bc5 Nxf7 Bxf2+ Kxf2 Nxe4+";
+const EN = "d4 e5 dxe5 Nc6 Nf3 Qe7 Bf4 Qb4+ Bd2 Qxb2 Bc3 Bb4";
+const AL = "d4 d5 c4 e5 dxe5 d4 e3 Bb4+ Bd2 dxe3 Bxb4 exf2+ Ke2";
+const BU = "d4 Nf6 c4 e5 dxe5 Ng4 Bf4 Nc6 Nf3 Bb4+ Nbd2 Qe7 a3 Ngxe5";
+module.exports = {
+  id: "gambits-black",
+  title: "Every Gambit: Black",
+  catalog: "Every Gambit: Black",
+  side: "black",
+  art: "...Nd4!?",
+  blurb: "Black's gambits and traps in one place: the Stafford, the Blackburne Shilling, the Traxler, the Latvian, the Portuguese, the Englund mate in eight, the Albin knight promotion, the Budapest's ...Nd3# trap and more.",
+  videos: [{ id: "_vh0ztdYTws", title: "EVERY Chess Gambit for White and Black | Chess Opening Tips" }],
+  pgn: "1. e4 e5 *",
+  extraLines: [
+    ST,
+    "e4 e5 Nf3 Nc6 Bc4 Nd4 Nxe5 Qg5 Nxf7 Qxg2 Rf1 Qxe4+ Be2 Nf3#",
+    TX + " Ke3 Qh4 d3 Qf4+ Ke2 Qf2#",
+    TX + " Kg1 Qh4",
+    "e4 e5 Nf3 f5 Nxe5 Qf6",
+    "e4 d5 exd5 Nf6 c4 c6 dxc6 Nxc6",
+    "e4 d5 exd5 Nf6 d4 Bg4",
+    EN + " Qd2 Bxc3 Qxc3 Qc1#",
+    AL + " fxg1=N+ Rxg1 Bg4+",
+    BU + " axb4 Nd3#",
+    BU + " Nxe5 Nxe5 Bxe5 Bxd2+ Qxd2 Qxe5",
+    "c4 e5 g3 d5 cxd5 c6",
+    "c4 b5 cxb5 Bb7",
+    "Nf3 g5 Nxg5 e5"
+  ],
+  intro: "Black's gambits are riskier than White's: you are already a move behind, so giving material can backfire. They are full of traps, though, and great for blitz. Levy would recommend the Stafford, the Traxler and even the Blackburne Shilling, not the Elephant or Latvian.",
+  chapterRoots: ["e4 e5 Nf3 Nf6", "e4 e5 Nf3 Nc6", "e4 e5 Nf3 f5", "e4 d5", "d4", "c4", "Nf3"],
+  otherTitle: "Other",
+  names: {
+    "e4 e5 Nf3 Nf6": "The Stafford Gambit",
+    "e4 e5 Nf3 Nc6": "Blackburne Shilling and Traxler",
+    "e4 e5 Nf3 Nc6 Bc4 Nd4": "The Blackburne Shilling",
+    "e4 e5 Nf3 Nc6 Bc4 Nf6": "The Traxler",
+    "e4 e5 Nf3 f5": "The Latvian (not recommended)",
+    "e4 d5": "The Portuguese",
+    "d4": "Against 1.d4",
+    "d4 e5": "The Englund mate in eight",
+    "d4 d5": "The Albin knight trick",
+    "d4 Nf6": "The Budapest Gambit",
+    "c4": "Against 1.c4",
+    "c4 e5": "A reverse Smith-Morra",
+    "c4 b5": "1...b5",
+    "Nf3": "The Herrstrom: 1...g5"
+  },
+  notes: {
+    "e4 e5 Nf3 Nf6": "...Nf6, the Petrov move order.",
+    [ST]: "The Stafford: let White take e5 and develop with ...Nc6. Potentially the trappiest beginner opening.",
+    "e4 e5 Nf3 Nc6 Bc4 Nd4": "The Blackburne Shilling: the knight jumps to d4 and leaves e5.",
+    "e4 e5 Nf3 Nc6 Bc4 Nd4 Nxe5 Qg5": "If White grabs e5, the queen hits e5 and g2 at once.",
+    "e4 e5 Nf3 Nc6 Bc4 Nd4 Nxe5 Qg5 Nxf7 Qxg2": "Ignore the fork. Take g2 and hit the rook.",
+    "e4 e5 Nf3 Nc6 Bc4 Nd4 Nxe5 Qg5 Nxf7 Qxg2 Rf1 Qxe4+": "Take e4 with check.",
+    "e4 e5 Nf3 Nc6 Bc4 Nd4 Nxe5 Qg5 Nxf7 Qxg2 Rf1 Qxe4+ Be2 Nf3#": "Smothered: ...Nf3 is mate in seven moves.",
+    "e4 e5 Nf3 Nc6 Bc4 Nf6": "Allow the Fried Liver setup.",
+    "e4 e5 Nf3 Nc6 Bc4 Nf6 Ng5 Bc5": "The Traxler: ignore f7 and develop.",
+    "e4 e5 Nf3 Nc6 Bc4 Nf6 Ng5 Bc5 Nxf7 Bxf2+": "The stunning ...Bxf2+ answers the fork.",
+    [TX]: "Now the queen joins the party via h4.",
+    [TX + " Ke3 Qh4"]: "If the king goes to e3, ...Qh4 starts a rodeo. White has many ways to go wrong.",
+    [TX + " Ke3 Qh4 d3 Qf4+"]: "d3 is a blunder. Check on f4.",
+    [TX + " Ke3 Qh4 d3 Qf4+ Ke2 Qf2#"]: "Mate on f2.",
+    [TX + " Kg1 Qh4"]: "Kg1 is White's best. Black is actually worse here, but the position is still sharp.",
+    "e4 e5 Nf3 f5": "The Latvian: more or less refuted. Shown only so you know it.",
+    "e4 e5 Nf3 f5 Nxe5 Qf6": "If the knight takes e5, ...Qf6 (or ...Qe7) hits it.",
+    "e4 d5 exd5 Nf6": "The Portuguese idea: do not take back yet.",
+    "e4 d5 exd5 Nf6 c4 c6": "If White guards the pawn with c4, ...c6 is a reverse Danish.",
+    "e4 d5 exd5 Nf6 c4 c6 dxc6 Nxc6": "Take back and develop quickly: ...e5, ...Bc5 and ...Bf5.",
+    "e4 d5 exd5 Nf6 d4 Bg4": "The Portuguese proper: ...Bg4. White's best is f3, but there are many traps.",
+    "d4 e5": "The Englund: give the e-pawn.",
+    "d4 e5 dxe5 Nc6": "Hit the e5 pawn.",
+    "d4 e5 dxe5 Nc6 Nf3 Qe7": "...Qe7 looks silly, but it sets the trap.",
+    "d4 e5 dxe5 Nc6 Nf3 Qe7 Bf4 Qb4+": "The fork: king, bishop on f4 and b2 pawn.",
+    "d4 e5 dxe5 Nc6 Nf3 Qe7 Bf4 Qb4+ Bd2 Qxb2": "Take b2.",
+    [EN]: "Do not move the queen. ...Bb4 pins the bishop to the king.",
+    [EN + " Qd2 Bxc3"]: "Take on c3.",
+    [EN + " Qd2 Bxc3 Qxc3 Qc1#"]: "Checkmate on c1 on move eight.",
+    "d4 d5 c4 e5": "The Albin Countergambit.",
+    "d4 d5 c4 e5 dxe5 d4": "Plant the pawn on d4.",
+    "d4 d5 c4 e5 dxe5 d4 e3 Bb4+": "e3 is a blunder. Check first.",
+    "d4 d5 c4 e5 dxe5 d4 e3 Bb4+ Bd2 dxe3": "Take on e3.",
+    "d4 d5 c4 e5 dxe5 d4 e3 Bb4+ Bd2 dxe3 Bxb4 exf2+": "The pawn keeps going, with check, and the king is pulled away from the queen.",
+    [AL + " fxg1=N+"]: "Take the knight and make a knight, with check! A queen would just be taken.",
+    [AL + " fxg1=N+ Rxg1 Bg4+"]: "...Bg4+ and the queen on d1 falls.",
+    "d4 Nf6 c4 e5": "The Budapest Gambit.",
+    "d4 Nf6 c4 e5 dxe5 Ng4": "The knight goes after e5.",
+    "d4 Nf6 c4 e5 dxe5 Ng4 Bf4 Nc6": "Pile up on e5.",
+    "d4 Nf6 c4 e5 dxe5 Ng4 Bf4 Nc6 Nf3 Bb4+": "Check for quick development.",
+    "d4 Nf6 c4 e5 dxe5 Ng4 Bf4 Nc6 Nf3 Bb4+ Nbd2 Qe7": "Bring the queen to win back e5.",
+    [BU]: "The tricky ...Ngxe5.",
+    [BU + " axb4 Nd3#"]: "If White takes the bishop, ...Nd3 is smothered mate.",
+    [BU + " Nxe5 Nxe5"]: "If White takes, you have the second knight.",
+    [BU + " Nxe5 Nxe5 Bxe5 Bxd2+"]: "Careful: the in-between ...Bxd2+ first.",
+    [BU + " Nxe5 Nxe5 Bxe5 Bxd2+ Qxd2 Qxe5"]: "Now take back. The position is equal: you tried.",
+    "c4 e5": "Against the English, ...e5.",
+    "c4 e5 g3 d5": "...d5 offers a reverse Smith-Morra.",
+    "c4 e5 g3 d5 cxd5 c6": "...c6 gives the pawn for fast development. The engine does not like it.",
+    "c4 b5": "1...b5: like an accelerated Benko, but weak.",
+    "c4 b5 cxb5 Bb7": "Put the bishop on b7 and take the centre. If White plays normal moves you are just a pawn down.",
+    "Nf3 g5": "The Herrstrom: offer the g-pawn.",
+    "Nf3 g5 Nxg5 e5": "...e5 hits the knight and grabs the centre. Silly, but fun in blitz."
+  }
+};

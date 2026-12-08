@@ -1,0 +1,65 @@
+/* Source: GothamChess, "Learn the French Defense | 10-Minute Chess Openings" (5pec-u6PSvA).
+   The video has no move list. Black's plans are the ones spoken in the video; where it leaves White's move open
+   (for example 6.Be2 in the Advance, 5.Bd3 and 6.O-O in the Exchange, the Rubinstein and Fort Knox White moves),
+   the White move is my choice of a normal move. Notes: my own words. */
+const F = "e4 e6 d4 d5";
+const A = F + " e5 c5 c3 Nc6 Nf3 Qb6";
+module.exports = {
+  id: "french",
+  title: "The French Defence",
+  catalog: "French Defense",
+  side: "black",
+  art: "1...e6",
+  blurb: "1.e4 e6 2.d4 d5: pressure the Advance with ...c5, ...Nc6, ...Qb6 and ...Nf5, castle long in the Exchange, and keep it simple with the Rubinstein or Fort Knox.",
+  videos: [{ id: "5pec-u6PSvA", title: "Learn the French Defense | 10-Minute Chess Openings" }],
+  pgn: `1. e4 e6 2. d4 d5 3. e5 (3. exd5 exd5 4. Nf3 Nc6 5. Bd3 Bg4 6. O-O Qd7 7. Re1+ Nge7 8. c3 O-O-O) (3. Nc3 Nf6 (3... dxe4 4. Nxe4 Nd7 (4... Bd7 5. Nf3 Bc6 6. Bd3 Nd7 7. O-O Ngf6 8. Ng3 Bxf3 9. Qxf3 c6) 5. Nf3 Ngf6 6. Nxf6+ Nxf6 7. Bd3 b6 8. O-O Bb7) 4. e5 Nfd7 5. f4 c5 6. Nf3 Nc6 7. Be3 Be7) (3. Nd2 c5) 3... c5 4. c3 Nc6 5. Nf3 Qb6 6. Be2 Nh6 7. O-O (7. Bxh6 gxh6) 7... cxd4 8. cxd4 Nf5 *`,
+  intro: "The French: 1.e4 e6 and 2...d5. Like the Caro-Kann you hit e4 with the d-pawn, but your light-squared bishop (the 'French bishop') stays behind the pawns for now. The plan is non-stop pressure on White's centre.",
+  chapterRoots: [F + " e5", F + " exd5", F + " Nc3", F + " Nd2"],
+  names: {
+    [F + " e5"]: "3.e5: the Advance",
+    [F + " exd5"]: "3.exd5: the Exchange",
+    [F + " Nc3"]: "3.Nc3: the Classical",
+    [F + " Nd2"]: "3.Nd2: the Tarrasch",
+    [F + " Nc3 Nf6"]: "3...Nf6 and 5.f4",
+    [F + " Nc3 dxe4"]: "3...dxe4: Rubinstein and Fort Knox",
+    [F + " Nc3 dxe4 Nxe4 Nd7"]: "The Rubinstein",
+    [F + " Nc3 dxe4 Nxe4 Bd7"]: "The Fort Knox",
+    [A + " Be2 Nh6 O-O"]: "The knight goes to f5",
+    [A + " Be2 Nh6 Bxh6"]: "7.Bxh6 gxh6"
+  },
+  notes: {
+    "e4 e6": "1...e6, the French. Next comes ...d5.",
+    [F]: "Hit e4 with the d-pawn.",
+    [F + " e5 c5"]: "Against the Advance, lash out at once with ...c5 and undermine the centre.",
+    [F + " e5 c5 c3 Nc6"]: "Non-stop pressure on d4: ...Nc6.",
+    [A]: "...Qb6 adds a third attacker on d4 and eyes b2. Don't grab d4 too early: after Bd3, a Bb5+ trick can win your queen.",
+    [A + " Be2 Nh6"]: "The knight is heading for f5, where it hits d4. It can go via h6 or e7.",
+    [A + " Be2 Nh6 Bxh6 gxh6"]: "Doubled pawns look strange, but b2 is now hanging, White's dark-squared bishop is gone, and you get the g-file.",
+    [A + " Be2 Nh6 O-O cxd4"]: "Take on d4...",
+    [A + " Be2 Nh6 O-O cxd4 cxd4 Nf5"]: "...and the knight lands on f5. Everyone is fighting for d4. Then ...Be7 and castle.",
+    [F + " exd5 exd5"]: "The Exchange French is not scary. Take back.",
+    [F + " exd5 exd5 Nf3 Nc6"]: "One fun way is to castle queenside: ...Nc6 first.",
+    [F + " exd5 exd5 Nf3 Nc6 Bd3 Bg4"]: "Pin the knight.",
+    [F + " exd5 exd5 Nf3 Nc6 Bd3 Bg4 O-O Qd7"]: "The queen clears the way for long castling.",
+    [F + " exd5 exd5 Nf3 Nc6 Bd3 Bg4 O-O Qd7 Re1+ Nge7"]: "Shield the check with the knight on e7.",
+    [F + " exd5 exd5 Nf3 Nc6 Bd3 Bg4 O-O Qd7 Re1+ Nge7 c3 O-O-O"]: "Castle long, then launch your kingside pawns at White's king.",
+    [F + " Nc3 Nf6"]: "The Classical: ...Nf6 is the main line.",
+    [F + " Nc3 Nf6 e5 Nfd7"]: "The knight drops back.",
+    [F + " Nc3 Nf6 e5 Nfd7 f4 c5"]: "f4 is the Steinitz. Hit the centre with ...c5.",
+    [F + " Nc3 Nf6 e5 Nfd7 f4 c5 Nf3 Nc6"]: "...Nc6.",
+    [F + " Nc3 Nf6 e5 Nfd7 f4 c5 Nf3 Nc6 Be3 Be7"]: "...Be7, then expand on the queenside with ...a6 and ...b5.",
+    [F + " Nc3 dxe4"]: "To cut down your study, take on e4 against Nc3 or Nd2. It becomes the same position either way.",
+    [F + " Nc3 dxe4 Nxe4 Nd7"]: "The Rubinstein: ...Nd7 first, then ...Ngf6.",
+    [F + " Nc3 dxe4 Nxe4 Nd7 Nf3 Ngf6"]: "Challenge the knight.",
+    [F + " Nc3 dxe4 Nxe4 Nd7 Nf3 Ngf6 Nxf6+ Nxf6"]: "Take back.",
+    [F + " Nc3 dxe4 Nxe4 Nd7 Nf3 Ngf6 Nxf6+ Nxf6 Bd3 b6"]: "...b6...",
+    [F + " Nc3 dxe4 Nxe4 Nd7 Nf3 Ngf6 Nxf6+ Nxf6 Bd3 b6 O-O Bb7"]: "...and ...Bb7: now your bishop is strong. Then ...Be7 and castle. Passive but very easy to play.",
+    [F + " Nc3 dxe4 Nxe4 Bd7"]: "The Fort Knox: ...Bd7 and ...Bc6, then trade off your problem bishop.",
+    [F + " Nc3 dxe4 Nxe4 Bd7 Nf3 Bc6"]: "The bishop goes to c6.",
+    [F + " Nc3 dxe4 Nxe4 Bd7 Nf3 Bc6 Bd3 Nd7"]: "...Nd7.",
+    [F + " Nc3 dxe4 Nxe4 Bd7 Nf3 Bc6 Bd3 Nd7 O-O Ngf6"]: "...Ngf6.",
+    [F + " Nc3 dxe4 Nxe4 Bd7 Nf3 Bc6 Bd3 Nd7 O-O Ngf6 Ng3 Bxf3"]: "Trade the bishop off.",
+    [F + " Nc3 dxe4 Nxe4 Bd7 Nf3 Bc6 Bd3 Nd7 O-O Ngf6 Ng3 Bxf3 Qxf3 c6"]: "...c6, then ...Bd6 and castle. Very solid.",
+    [F + " Nd2 c5"]: "Against the Tarrasch, ...c5 is a good choice."
+  }
+};

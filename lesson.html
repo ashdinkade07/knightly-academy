@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tactics Level 1 Lesson - Knightly Academy</title>
+  <meta name="description" content="A playable lesson: hanging pieces, forks, pins and skewers.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Knightly Academy home">
+      <svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true"><path d="M7 28h18v-3H7zM9 24h14l-1-9h2V8h-3v3h-3V8h-4v3H11V8H8v7h2z" fill="currentColor"/></svg>
+      <span>Knightly Academy</span>
+    </a>
+    <nav aria-label="Main">
+      <a href="index.html#courses">All courses</a>
+      <a class="btn btn-small" href="index.html#puzzles">Puzzles</a>
+    </nav>
+  </header>
+
+  <main class="lesson">
+    <p class="eyebrow"><a href="index.html#courses">Courses</a> / Tactics Level 1</p>
+    <div class="lesson-head">
+      <h1 id="lesson-title">Tactics Level 1</h1>
+      <div class="xp"><span>XP</span><strong id="xp-count">0</strong></div>
+    </div>
+
+    <div class="progress" role="progressbar" aria-label="Lesson progress" aria-valuemin="0" aria-valuemax="5" aria-valuenow="0" id="progress">
+      <div id="progress-bar" class="progress-bar"></div>
+    </div>
+    <p id="step-count" class="section-lead"></p>
+
+    <div id="lesson-body" class="puzzle">
+      <div id="board" class="board" role="application" aria-label="Lesson board"></div>
+      <div class="puzzle-side">
+        <h2 id="step-title"></h2>
+        <p id="step-text"></p>
+        <p id="step-status" class="puzzle-status" role="status" aria-live="polite"></p>
+        <p id="step-why" class="achievement" hidden></p>
+        <div class="cta-row">
+          <button id="btn-hint" class="btn btn-ghost">Hint</button>
+          <button id="btn-reset" class="btn btn-ghost">Reset</button>
+          <button id="btn-next" class="btn" disabled>Next</button>
+        </div>
+      </div>
+    </div>
+
+    <section id="lesson-done" class="card done" hidden>
+      <h2>Lesson complete!</h2>
+      <p id="done-text"></p>
+      <div class="cta-row">
+        <button id="btn-restart" class="btn btn-ghost">Play again</button>
+        <a class="btn" href="index.html#courses">Back to courses</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; <span id="year"></span> Knightly Academy. An original demo project.</p>
+  </footer>
+
+  <script src="pieces.js"></script>
+  <script src="board.js"></script>
+  <script src="lesson.js"></script>
+</body>
+</html>

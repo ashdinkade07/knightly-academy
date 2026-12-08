@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Knightly Academy</title>
+  <meta name="description" content="Learn chess step by step with structured courses, drills and daily puzzles.">
+  <link rel="stylesheet" href="styles.css?v=14">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Knightly Academy home">
+      <svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true"><path d="M7 28h18v-3H7zM9 24h14l-1-9h2V8h-3v3h-3V8h-4v3H11V8H8v7h2z" fill="currentColor"/></svg>
+      <span>Knightly Academy</span>
+    </a>
+    <nav aria-label="Main" class="tabs">
+      <a href="#home" data-tab="home">Home</a>
+      <a href="#courses" data-tab="courses">Courses</a>
+      <a href="#practice" data-tab="practice">Practice</a>
+      <a href="#puzzles" data-tab="puzzles">Puzzles</a>
+      <a href="#progress" data-tab="progress">Leaderboard</a>
+      <a class="btn btn-small" href="#courses">Start learning</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero-wrap view" data-view="home">
+      <div class="hero">
+        <div class="hero-text">
+          <p class="pill">New: daily puzzles and weekly leaderboards</p>
+          <h1>The chess teacher that fits in your pocket.</h1>
+          <p class="lead">Clear lessons, hands-on drills and openings for every level. Learn a little each day and watch your rating climb.</p>
+          <div class="cta-row">
+            <a class="btn btn-light" href="#courses">Start learning</a>
+            <a class="btn btn-outline" href="#courses">See all courses</a>
+          </div>
+          <p class="fine-light">Every course is free. No sign-up needed.</p>
+        </div>
+        <div class="hero-board" aria-hidden="true">
+          <div id="hero-board" class="board board-static"></div>
+        </div>
+      </div>
+      <ul class="trust">
+        <li><strong id="stat-courses">75</strong><span>courses</span></li>
+        <li><strong>600+</strong><span>drills</span></li>
+        <li><strong>3</strong><span>skill levels</span></li>
+        <li><strong>Daily</strong><span>puzzle</span></li>
+      </ul>
+    </section>
+
+    <section class="section steps view" data-view="home">
+      <h2>Learn it. Practise it. Own it.</h2>
+      <p class="section-lead">Overwhelmed by where to start? Every course follows the same three steps.</p>
+      <div class="grid grid-3">
+        <article class="card step"><span class="num">1</span><h3>Learn the idea</h3><p>Short lessons explain each move in plain language.</p></article>
+        <article class="card step"><span class="num">2</span><h3>Practise with drills</h3><p>Play the key positions yourself and get instant feedback.</p></article>
+        <article class="card step"><span class="num">3</span><h3>Earn XP</h3><p>Climb the weekly leaderboard and unlock achievements as you improve.</p></article>
+      </div>
+    </section>
+
+    <section class="section top-courses view" data-view="home">
+      <h2>Top courses</h2>
+      <p class="section-lead">Popular places to start.</p>
+      <div id="top-grid" class="grid grid-3"></div>
+    </section>
+
+    <section id="courses" class="section view" data-view="courses">
+      <h2>Courses for every level</h2>
+      <p class="section-lead">Pick a level, then work through lessons in order. Each one ends with drills.</p>
+      <div class="filters" role="group" aria-label="Filter courses">
+        <button class="chip active" data-filter="all">All</button>
+        <button class="chip" data-filter="Beginner">Beginner</button>
+        <button class="chip" data-filter="Intermediate">Intermediate</button>
+        <button class="chip" data-filter="Advanced">Advanced</button>
+        <button class="chip" data-filter="Skills">Skills</button>
+        <button class="chip" data-filter="White">White openings</button>
+        <button class="chip" data-filter="Black">Black openings</button>
+      </div>
+      <p id="course-count" class="section-lead" role="status" aria-live="polite"></p>
+      <div id="course-grid" class="grid"></div>
+    </section>
+
+    <section id="practice" class="section view" data-view="practice">
+      <div class="pr-head">
+        <div>
+          <h2>Practice</h2>
+          <p class="section-lead">Keep your openings sharp. Drill random variations from the courses you have finished, with no hints and three hearts.</p>
+        </div>
+        <ul class="pr-stats" aria-label="Practice totals">
+          <li><strong id="pr-done">0</strong><span>courses finished</span></li>
+          <li><strong id="pr-studies">0</strong><span>studies mastered</span></li>
+          <li><strong id="pr-drills">0</strong><span>drills played</span></li>
+        </ul>
+      </div>
+      <div id="pr-streak" class="pr-streak">
+        <div class="st-flame"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2c1 3.5-1.5 5-1.5 7.5 0 1.4 1 2.5 2.3 2.5 1.5 0 2.4-1.2 2.2-3 2.3 1.6 4 4.3 4 7.2C19 20.3 15.9 23 12 23s-7-2.7-7-6.8c0-4.6 4.2-7.2 7-14.2z" fill="currentColor"/></svg></div>
+        <div class="st-main">
+          <p class="st-num"><strong id="st-current">0</strong> <span id="st-unit">day streak</span></p>
+          <p id="st-msg" class="st-msg"></p>
+        </div>
+        <ol id="st-week" class="st-week" aria-label="The last 7 days"></ol>
+        <div class="st-best"><strong id="st-best">0</strong><span>best streak</span></div>
+      </div>
+      <div class="pr-badges">
+        <div class="pr-badges-head">
+          <h3>Streak badges</h3>
+          <p id="sb-next" class="pr-note"></p>
+        </div>
+        <ol id="sb-list" class="sb-list"></ol>
+      </div>
+      <div class="pr-controls">
+        <div class="pr-length" role="group" aria-label="Drill length">
+          <span>Drill length</span>
+          <button class="chip" data-len="5">5 lines</button>
+          <button class="chip" data-len="10">10 lines</button>
+          <button class="chip" data-len="20">20 lines</button>
+        </div>
+        <button id="pr-surprise" class="btn" disabled>Surprise me</button>
+      </div>
+      <div id="pr-mix" class="pr-mixbar" hidden>
+        <div class="pr-mixtext">
+          <h3>Mixed drill</h3>
+          <p id="mix-summary"></p>
+          <p class="pr-mixpick"><button id="mix-all" class="linkish" type="button">Select all</button> · <button id="mix-none" class="linkish" type="button">Clear</button></p>
+        </div>
+        <a id="mix-start" class="btn btn-light" href="#practice">Start mixed drill</a>
+      </div>
+      <p id="pr-status" class="section-lead" role="status" aria-live="polite">Loading your progress…</p>
+      <h3 class="pr-group" id="pr-done-title" hidden>Finished courses</h3>
+      <div id="pr-done-grid" class="grid pr-grid"></div>
+      <h3 class="pr-group" id="pr-partial-title" hidden>In progress</h3>
+      <p class="pr-note" id="pr-partial-note" hidden>These drills use only the studies whose Skill step you have passed.</p>
+      <div id="pr-partial-grid" class="grid pr-grid"></div>
+      <div id="pr-empty" class="pr-empty" hidden>
+        <p><strong>Nothing to drill yet.</strong> Finish a course, or pass the Skill step of a study, and it will show up here.</p>
+        <a class="btn" href="#courses">Browse courses</a>
+      </div>
+    </section>
+
+    <section id="puzzles" class="section section-alt view" data-view="puzzles">
+      <h2>Try a puzzle</h2>
+      <p class="section-lead">Find the checkmate in one move. Click a piece, then click where it should go.</p>
+      <div class="puzzle">
+        <div id="puzzle-board" class="board" role="application" aria-label="Chess puzzle board"></div>
+        <div class="puzzle-side">
+          <p id="puzzle-title" class="puzzle-title"></p>
+          <p id="puzzle-status" class="puzzle-status" role="status" aria-live="polite">Your move.</p>
+          <div class="xp"><span>XP</span><strong id="xp-count">0</strong></div>
+          <p id="puzzle-why" class="achievement" hidden></p>
+          <div class="cta-row">
+            <button id="puzzle-coach" class="btn btn-ghost">Ask the coach</button>
+            <button id="puzzle-reset" class="btn btn-ghost">Reset</button>
+            <button id="puzzle-next" class="btn">Next puzzle</button>
+          </div>
+          <p id="achievement" class="achievement" hidden></p>
+        </div>
+      </div>
+
+      <h2 class="sub-heading">Practice board</h2>
+      <p class="section-lead">Play both sides from the start. Try castling, en passant and promotion.</p>
+      <div class="puzzle">
+        <div id="free-board" class="board" role="application" aria-label="Practice board"></div>
+        <div class="puzzle-side">
+          <p id="free-status" class="puzzle-title"></p>
+          <p class="puzzle-status">Drag or click to move. When a pawn reaches the last rank, pick the piece you want.</p>
+          <div class="cta-row">
+            <button id="free-reset" class="btn btn-ghost">Reset board</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="progress" class="section view" data-view="progress">
+      <h2>Leaderboard and achievements</h2>
+      <p class="section-lead">Solve puzzles to earn XP and climb the board. The other players here are sample names.</p>
+      <div class="grid grid-2">
+        <div class="card">
+          <h3>This week</h3>
+          <table class="lb">
+            <thead><tr><th scope="col">#</th><th scope="col">Player</th><th scope="col">XP</th></tr></thead>
+            <tbody id="leaderboard-body"></tbody>
+          </table>
+        </div>
+        <div class="card">
+          <h3>Achievements</h3>
+          <ul id="badge-list" class="badges"></ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="section view" data-view="home">
+      <h2>Built to keep you learning</h2>
+      <div class="grid grid-3">
+        <article class="card"><h3>Guided lessons</h3><p>Every idea is explained in plain language with the key moves shown on the board.</p></article>
+        <article class="card"><h3>Move explanations</h3><p>See why a move works, not just what it is. Try a puzzle to see one.</p></article>
+        <article class="card"><h3>Drills</h3><p>Practise what you just learned until it sticks, with instant feedback on each move.</p></article>
+        <article class="card"><h3>Leaderboards</h3><p>Compare your weekly XP with other learners and keep a friendly rivalry going.</p></article>
+        <article class="card"><h3>XP and achievements</h3><p>Earn experience for every puzzle and unlock badges as you build a streak.</p></article>
+        <article class="card"><h3>Coach hints</h3><p>Stuck? Ask the coach for a nudge, then a bigger one. This demo uses simple prepared hints, not a chess engine.</p></article>
+      </div>
+    </section>
+
+    <section class="cta-band view" data-view="home">
+      <h2>Ready to start improving?</h2>
+      <p>Every course, drill and puzzle is free. Pick a course and begin.</p>
+      <a class="btn btn-light" href="#courses">Browse courses</a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; <span id="year"></span> Knightly Academy. An original demo project.</p>
+    <p>Chess piece symbols are standard Unicode characters. Knightly Academy is not affiliated with any other chess brand.</p>
+  </footer>
+
+  <script src="pieces.js"></script>
+  <script src="board.js"></script>
+  <script src="progress.js?v=12"></script>
+  <script src="app.js?v=17"></script>
+</body>
+</html>

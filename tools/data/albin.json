@@ -1,0 +1,18 @@
+{
+ "source": "Lichess masters database and public Chess.com games, 1000-2200 (api.chess.com)",
+ "fetched": "2026-12-08",
+ "lines": [
+  "d4 d5 c4 e5 e3 exd4 exd4 Nf6 Nf3 Bb4+ Nc3 O-O Be2 dxc4 Bxc4 Nc6 O-O Bg4 Be3 Rb8",
+  "d4 d5 c4 e5 e3 exd4 exd4 Nf6 Nf3 Bb4+ Nc3 O-O Bd3 dxc4 Bxc4 Bg4 O-O Nc6 Be3 Rb8"
+ ],
+ "notes": {
+  "d4 d5 c4 e5 e3 exd4 exd4 Nf6 Nf3 Bb4 Nc3 O-O Be2 dxc4 Bxc4 Nc6 O-O Bg4 Be3": "White most often answers 10.Be3 (91% of 87 master games).",
+  "d4 d5 c4 e5 e3 exd4 exd4 Nf6 Nf3 Bb4 Nc3 O-O Be2 dxc4 Bxc4 Nc6 O-O Bg4 Be3 Rb8": "Bring the rook to b8. Masters choose 10...Rb8 here in 25% of 108 master games, and it scores 56% for Black.",
+  "d4 d5 c4 e5 e3 exd4 exd4 Nf6 Nf3 Bb4 Nc3 O-O Bd3 dxc4 Bxc4 Bg4": "Bring the bishop to g4. Masters choose 8...Bg4 here in 53% of 168 master games, and it scores 54% for Black.",
+  "d4 d5 c4 e5 e3 exd4 exd4 Nf6 Nf3 Bb4 Nc3 O-O Bd3 dxc4 Bxc4 Bg4 O-O": "White most often answers 9.O-O (54% of 89 master games).",
+  "d4 d5 c4 e5 e3 exd4 exd4 Nf6 Nf3 Bb4 Nc3 O-O Bd3 dxc4 Bxc4 Bg4 O-O Nc6": "Bring the knight to c6. Masters choose 9...Nc6 here in 78% of 63 master games, and it scores 55% for Black.",
+  "d4 d5 c4 e5 e3 exd4 exd4 Nf6 Nf3 Bb4 Nc3 O-O Bd3 dxc4 Bxc4 Bg4 O-O Nc6 Be3": "White most often answers 10.Be3 (91% of 87 master games).",
+  "d4 d5 c4 e5 e3 exd4 exd4 Nf6 Nf3 Bb4 Nc3 O-O Bd3 dxc4 Bxc4 Bg4 O-O Nc6 Be3 Rb8": "Bring the rook to b8. Masters choose 10...Rb8 here in 25% of 108 master games, and it scores 56% for Black."
+ },
+ "names": {}
+}

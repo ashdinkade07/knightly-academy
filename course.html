@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Course - Knightly Academy</title>
+  <meta name="description" content="Learn a chess opening chapter by chapter: read the idea, try it yourself, then take a quiz.">
+  <link rel="stylesheet" href="styles.css?v=14">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Knightly Academy home">
+      <svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true"><path d="M7 28h18v-3H7zM9 24h14l-1-9h2V8h-3v3h-3V8h-4v3H11V8H8v7h2z" fill="currentColor"/></svg>
+      <span>Knightly Academy</span>
+    </a>
+    <nav aria-label="Main" class="tabs">
+      <a href="index.html#home">Home</a>
+      <a href="index.html#courses">Courses</a>
+      <a href="index.html#puzzles">Puzzles</a>
+      <a href="index.html#progress">Leaderboard</a>
+    </nav>
+  </header>
+
+  <main class="course">
+    <div class="course-bar">
+      <p class="eyebrow"><a href="index.html#courses">Courses</a> / <span id="crumb"></span></p>
+      <div class="bar-chips"><div id="streak-chip" class="streak-chip" title="Daily practice streak: finish a drill, Skill step or chapter test each day"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2c1 3.5-1.5 5-1.5 7.5 0 1.4 1 2.5 2.3 2.5 1.5 0 2.4-1.2 2.2-3 2.3 1.6 4 4.3 4 7.2C19 20.3 15.9 23 12 23s-7-2.7-7-6.8c0-4.6 4.2-7.2 7-14.2z" fill="currentColor"/></svg><strong id="streak-count">0</strong><span>day streak</span></div>
+      <div class="xp"><span>XP</span><strong id="xp-count">0</strong></div></div>
+    </div>
+
+    <!-- Course home -->
+    <section id="view-home" class="view">
+      <div class="cv-hero">
+        <div class="cv-art" aria-hidden="true"><span>1.e4</span></div>
+        <div class="cv-info">
+          <p class="cv-tags"><span id="course-side" class="cv-tag"></span><span id="course-stats" class="cv-stat"></span></p>
+          <h1 id="course-title">Course</h1>
+          <p id="course-blurb" class="cv-blurb"></p>
+          <div class="cv-progress">
+            <div class="progress" role="progressbar" aria-label="Course progress" aria-valuemin="0" aria-valuemax="1" aria-valuenow="0" id="course-progress">
+              <div id="course-progress-bar" class="progress-bar"></div>
+            </div>
+            <strong id="progress-pct">0%</strong>
+          </div>
+          <p id="progress-text" class="cv-fine"></p>
+        </div>
+        <div class="cv-actions">
+          <button id="btn-continue" class="btn btn-light">Continue</button>
+          <button id="btn-practice" class="btn btn-outline">Practice</button>
+          <button id="btn-explorer" class="btn btn-outline"><svg class="btn-ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>Course explorer</button>
+        </div>
+      </div>
+      <div class="cv-grid">
+        <div class="cv-main">
+          <h2 class="cv-section">Chapters</h2>
+          <ol id="chapter-cards" class="chapter-cards"></ol>
+        </div>
+        <aside class="cv-side">
+          <div class="side-card">
+            <span class="side-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M16 3h5v5M4 20 21 3M21 16v5h-5M15 15l6 6M4 4l5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+            <h2>Drill this opening</h2>
+            <p>Random variations from the studies you have practised, in random order.</p>
+            <button id="btn-drill" class="btn">Drill shuffle</button>
+          </div>
+          <div id="source-card" class="side-card" hidden>
+            <span class="side-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3" fill="none" stroke="currentColor" stroke-width="2"/><path d="M10 9.5v5l4.5-2.5z" fill="currentColor"/></svg></span>
+            <h2>Based on</h2>
+            <ul id="source-list" class="source-list"></ul>
+          </div>
+          <div class="side-card how-card">
+            <h2>How it works</h2>
+            <ol class="how-list">
+              <li><span class="how-dot learn"></span><span><strong>Learn</strong> walks you through each line with the ideas behind the moves.</span></li>
+              <li><span class="how-dot skill"></span><span><strong>Skill</strong> has you play the moves from memory.</span></li>
+              <li><span class="how-dot quiz"></span><span><strong>Chapter test</strong> mixes every line in the chapter.</span></li>
+            </ol>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Chapter map -->
+    <section id="view-chapter" class="view" hidden>
+      <button id="btn-to-home" class="btn btn-ghost btn-small back-link">&larr; All chapters</button>
+      <div class="chapter-panel">
+        <header class="ch-head">
+          <span id="ch-badge" class="ch-badge" aria-hidden="true">1</span>
+          <div class="ch-head-text">
+            <p id="ch-eyebrow" class="cc-eyebrow"></p>
+            <h2 id="ch-title"></h2>
+            <p id="ch-summary" class="cv-blurb"></p>
+          </div>
+          <div class="ch-score"><strong id="ch-count">0/0</strong><span>steps done</span></div>
+        </header>
+        <div class="ch-body">
+          <div class="ch-path-wrap"><div id="path" class="path"></div></div>
+          <div class="ch-studies">
+            <h3 class="cv-section">Studies</h3>
+            <ol id="study-list" class="study-list"></ol>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Player -->
+    <section id="view-explorer" class="view" hidden aria-labelledby="ex-heading">
+      <button id="btn-ex-home" class="btn btn-ghost btn-small back-link">&larr; All chapters</button>
+      <div class="ex-head">
+        <h2 id="ex-heading">Course explorer</h2>
+        <p class="cv-blurb">Every line in the course. Click any move to see the position and the note for it, or use the arrow keys.</p>
+      </div>
+      <div class="ex-wrap">
+        <div class="ex-board-col">
+          <div id="ex-board" class="board" aria-label="Explorer board"></div>
+          <div class="ex-nav">
+            <button id="ex-start" class="btn btn-ghost btn-small" aria-label="Go to the start">&laquo;</button>
+            <button id="ex-prev" class="btn btn-ghost btn-small" aria-label="Previous move">&lsaquo; Back</button>
+            <button id="ex-next" class="btn btn-ghost btn-small" aria-label="Next move">Next &rsaquo;</button>
+            <button id="ex-end" class="btn btn-ghost btn-small" aria-label="Go to the end">&raquo;</button>
+          </div>
+          <div class="ex-note-card"><strong id="ex-move">Start position</strong><p id="ex-note" aria-live="polite">Pick a line on the right.</p></div>
+        </div>
+        <div class="ex-tree">
+          <label class="ex-pick">Chapter <select id="ex-chapter"></select></label>
+          <div id="ex-lines" class="ex-lines"></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="view-play" class="view" hidden>
+      <button id="btn-to-chapter" class="btn btn-ghost btn-small back-link">&larr; Back</button>
+      <section class="stage" aria-labelledby="stage-title">
+        <header class="stage-head">
+          <span id="mode-pill" class="mode-pill">Learn</span>
+          <h2 id="stage-title"></h2>
+          <div id="stage-meta" class="stage-meta" aria-live="polite"></div>
+        </header>
+        <div class="stage-body">
+          <div class="board-col"><div id="board" class="board" role="application" aria-label="Lesson board"></div></div>
+          <div class="coach">
+            <div class="coach-bubble"><span class="coach-avatar" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M9 27h15v-3H9zM11 22h11l-1-7c2-1 3-3 3-5 0-3-3-6-7-6-2 0-3 1-4 2l-3 3 1 2 3-1-2 5z" fill="currentColor"/></svg></span><p id="coach-text" class="coach-text"></p></div>
+            <p id="coach-sub" class="coach-sub" role="status" aria-live="polite"></p>
+            <div id="result" class="result" hidden>
+              <strong id="result-title"></strong>
+              <span id="result-text"></span>
+            </div>
+            <p id="moves-line" class="moves-line"></p>
+            <div class="coach-actions">
+              <button id="btn-back" class="btn btn-ghost" hidden>Back</button>
+              <button id="btn-hint" class="btn btn-ghost" hidden>Hint</button>
+              <button id="btn-restart" class="btn btn-ghost" hidden>Restart</button>
+              <button id="btn-primary" class="btn" hidden>Next</button>
+            </div>
+          </div>
+        </div>
+      </section>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; <span id="year"></span> Knightly Academy. An original demo project.</p>
+  </footer>
+
+  <script src="pieces.js"></script>
+  <script src="board.js"></script>
+  <script>
+    /* Load only the course named in the address, for example course.html?c=vienna */
+    (function () {
+      var id = (new URLSearchParams(location.search).get("c") || "london").replace(/[^a-z0-9-]/g, "");
+      document.write('<script src="course-' + id + '.js?v=17"><\/script>');
+    })();
+  </script>
+  <script src="progress.js?v=12"></script>
+  <script src="course.js?v=17"></script>
+</body>
+</html>

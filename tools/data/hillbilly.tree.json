@@ -1,0 +1,25 @@
+{
+ "source": "Lichess masters database and public Chess.com games, 1000-2200 (api.chess.com)",
+ "fetched": "2026-12-08",
+ "lines": [
+  "e4 c6 Bc4 d5 exd5 cxd5 Bb3 Nc6 d4 Nf6 Nf3",
+  "e4 c6 Bc4 d5 exd5 cxd5 Bb3 Nf6 d4"
+ ],
+ "notes": {
+  "e4 c6 Bc4 d5": "Black most often plays 2...d5 (95% of 1,920 Chess.com games between 1000 and 2200 players).",
+  "e4 c6 Bc4 d5 exd5": "Capture on d5 with the pawn. Online players choose 3.exd5 in 96% of 1,816 Chess.com games between 1000 and 2200 players here, and White scores 47%.",
+  "e4 c6 Bc4 d5 exd5 cxd5": "Black most often plays 3...cxd5 (100% of 1,751 Chess.com games between 1000 and 2200 players).",
+  "e4 c6 Bc4 d5 exd5 cxd5 Bb3": "Bring the bishop to b3. Online players choose 4.Bb3 in 68% of 1,748 Chess.com games between 1000 and 2200 players here, and White scores 47%.",
+  "e4 c6 Bc4 d5 exd5 cxd5 Bb3 Nc6": "Black most often plays 4...Nc6 (38% of 1,193 Chess.com games between 1000 and 2200 players).",
+  "e4 c6 Bc4 d5 exd5 cxd5 Bb3 Nc6 d4": "Push the d-pawn to d4. Online players choose 5.d4 in 24% of 455 Chess.com games between 1000 and 2200 players here, and White scores 42%.",
+  "e4 c6 Bc4 d5 exd5 cxd5 Bb3 Nc6 d4 Nf6": "Black most often plays 5...Nf6 (56% of 110 Chess.com games between 1000 and 2200 players).",
+  "e4 c6 Bc4 d5 exd5 cxd5 Bb3 Nc6 d4 Nf6 Nf3": "Bring the knight to f3. Online players choose 6.Nf3 in 35% of 109 Chess.com games between 1000 and 2200 players here, and White scores 46%.",
+  "e4 c6 Bc4 d5 exd5 cxd5 Bb3 Nf6": "Black can also play 4...Nf6 (34% of 1,193 Chess.com games between 1000 and 2200 players).",
+  "e4 c6 Bc4 d5 exd5 cxd5 Bb3 Nf6 d4": "Push the d-pawn to d4. Online players choose 5.d4 in 25% of 407 Chess.com games between 1000 and 2200 players here, and White scores 45%.",
+  "e4 c6 Bc4 d5 exd5 cxd5 Bb3 Nf6 d4 Nc6": "Black most often plays 5...Nc6 (47% of 101 Chess.com games between 1000 and 2200 players)."
+ },
+ "names": {
+  "e4 c6 Bc4 d5 exd5 cxd5 Bb3 Nc6": "Black plays 4...Nc6",
+  "e4 c6 Bc4 d5 exd5 cxd5 Bb3 Nf6": "Black plays 4...Nf6"
+ }
+}
