@@ -88,6 +88,7 @@
     const old = $("board"), el = old.cloneNode(false);
     old.replaceWith(el);
     board = new ChessBoard(el, { interactive: true, flipTurn: true, flipped: black, onMove: tryMove });
+    if (globalThis.KnightlyHistory) KnightlyHistory.attach(board);
   }
   function openChapter(i, at) {
     ci = i;

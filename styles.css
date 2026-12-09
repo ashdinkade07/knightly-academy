@@ -790,3 +790,7 @@ main { min-height: 70vh; }
 .inprogress { margin: 6px 0 26px; padding: 16px 16px 4px; border: 1px solid var(--line); border-radius: 16px; background: var(--bg-alt); }
 .inprogress[hidden] { display: none; }
 .course-card .cc-bar { margin: 2px 0 10px; }
+
+.board-stack { min-width: 0; display: grid; gap: 10px; align-content: start; }
+.hist-nav { display: flex; gap: 8px; }
+.hist-nav .btn:disabled { opacity: .4; cursor: default; }

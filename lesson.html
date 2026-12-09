@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Tactics Level 1 Lesson - Knightly Academy</title>
   <meta name="description" content="A playable lesson: hanging pieces, forks, pins and skewers.">
-  <link rel="stylesheet" href="styles.css?v=27">
+  <link rel="stylesheet" href="styles.css?v=28">
 </head>
 <body>
   <header class="site-header">
@@ -32,7 +32,7 @@
     <p id="step-count" class="section-lead"></p>
 
     <div id="lesson-body" class="puzzle">
-      <div id="board" class="board" role="application" aria-label="Lesson board"></div>
+      <div class="board-stack"><div id="board" class="board" role="application" aria-label="Lesson board"></div></div>
       <div class="puzzle-side">
         <h2 id="step-title"></h2>
         <p id="step-text"></p>
@@ -62,6 +62,7 @@
 
   <script src="pieces.js?v=8"></script>
   <script src="board.js?v=2"></script>
-  <script src="lesson.js?v=2"></script>
+  <script src="history.js?v=1"></script>
+  <script src="lesson.js?v=4"></script>
 </body>
 </html>

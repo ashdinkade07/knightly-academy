@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Skill course - Knightly Academy</title>
   <meta name="description" content="Learn checkmates and endgames step by step: read the idea, then solve positions on the board.">
-  <link rel="stylesheet" href="styles.css?v=27">
+  <link rel="stylesheet" href="styles.css?v=28">
 </head>
 <body>
   <header class="site-header">
@@ -77,7 +77,7 @@
       <p id="step-count" class="section-lead"></p>
 
       <div id="solve-body" class="puzzle">
-        <div id="board" class="board" role="application" aria-label="Puzzle board"></div>
+        <div class="board-stack"><div id="board" class="board" role="application" aria-label="Puzzle board"></div></div>
         <div class="puzzle-side">
           <p id="puzzle-tag" class="cc-eyebrow"></p>
           <h2 id="step-title"></h2>
@@ -117,6 +117,7 @@
     })();
   </script>
   <script src="progress.js?v=12"></script>
-  <script src="skill.js?v=2"></script>
+  <script src="history.js?v=1"></script>
+  <script src="skill.js?v=4"></script>
 </body>
 </html>

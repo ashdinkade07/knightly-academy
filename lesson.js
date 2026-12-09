@@ -67,6 +67,7 @@ els.xp.textContent = xp;
 /* ---------- Lesson flow ---------- */
 let stepIdx = 0, solved = false, hintLevel = 0, usedHint = false;
 let board = new ChessBoard(els.board, { interactive: true, onMove: tryMove });
+if (globalThis.KnightlyHistory) KnightlyHistory.attach(board);
 let boardFlipped = false;
 /* Black to move: turn the board round so Black's pieces are at the bottom */
 function ensureBoard(black) {
@@ -76,6 +77,7 @@ function ensureBoard(black) {
   old.replaceWith(el);
   els.board = el;
   board = new ChessBoard(el, { interactive: true, flipped: black, onMove: tryMove });
+  if (globalThis.KnightlyHistory) KnightlyHistory.attach(board);
 }
 
 function updateProgress() {

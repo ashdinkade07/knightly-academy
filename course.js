@@ -83,6 +83,7 @@
   const board = new ChessBoard($("board"), { interactive: false, flipTurn: true, flipped: !!SIDE, onMove: tryMove });
   /* engine evaluation bar (eval.js, Lichess cloud evaluation) */
   if (globalThis.KnightlyEval && $("board-col")) KnightlyEval.attachBar(board, $("board-col"), $("btn-eval"));
+  if (globalThis.KnightlyHistory) KnightlyHistory.attach(board);
 
   const item = () => curItem;
   const moveNo = i => Math.floor(i / 2) + 1;

@@ -299,7 +299,6 @@ const freeBoard = new ChessBoard(document.getElementById("free-board"), { intera
 if (globalThis.KnightlyEval) KnightlyEval.attachBar(freeBoard, document.getElementById("free-board-col"), document.getElementById("free-eval"));
 /* Move history for the practice board: each entry is the position (FEN) and the move that led to it */
 let freeHist = [], freeAt = 0;
-const freeBack = document.getElementById("free-back"), freeFwd = document.getElementById("free-fwd");
 function fenNow() { return globalThis.KnightlyEval ? KnightlyEval.fenOf(freeBoard) : START_FEN; }
 function updateFree(mv) {
   if (mv) {                                              // a real move was played: drop anything "ahead" of this point
@@ -312,8 +311,6 @@ function updateFree(mv) {
   else if (s.over === "stalemate") freeStatus.textContent = "Stalemate. The game is a draw.";
   else freeStatus.textContent = side + " to move" + (s.check ? " (in check)" : "");
   freeBoard.setInteractive(!s.over);
-  freeBack.disabled = freeAt <= 0;
-  freeFwd.disabled = freeAt >= freeHist.length - 1;
 }
 function freeGo(i) {
   if (i < 0 || i >= freeHist.length || i === freeAt) return;
@@ -327,8 +324,6 @@ function resetFree() {
   freeHist = [{ fen: fenNow(), last: null }]; freeAt = 0;
   updateFree();
 }
-freeBack.addEventListener("click", () => freeGo(freeAt - 1));
-freeFwd.addEventListener("click", () => freeGo(freeAt + 1));
 document.addEventListener("keydown", e => {
   if (e.target.closest && e.target.closest("input, textarea, select")) return;
   const v = document.querySelector('.view[data-view="puzzles"]');
