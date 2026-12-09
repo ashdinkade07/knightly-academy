@@ -1,0 +1,37 @@
+{
+ "source": "Chess.com games (1000-2200) and Stockfish 19",
+ "built": "2026-12-09",
+ "mistakes": [
+  {
+   "path": [
+    "e4",
+    "e5",
+    "Nf3",
+    "Nc6",
+    "Bc4",
+    "Nf6",
+    "d4",
+    "exd4",
+    "O-O",
+    "d5"
+   ],
+   "refute": [
+    "exd5",
+    "Nxd5",
+    "Ng5",
+    "Ne5",
+    "Re1"
+   ],
+   "games": 21,
+   "share": 0.076,
+   "before": -19,
+   "after": 195,
+   "mate": null,
+   "gain": 0,
+   "notes": {
+    "mistake": "Club players on Chess.com (rated 1000-2200) play 5...d5 in 8% of their games here (21 games), but it is a mistake. The engine now gives you +1.9.",
+    "first": "6.exd5 punishes it. Play on accurately and the advantage stays with you."
+   }
+  }
+ ]
+}

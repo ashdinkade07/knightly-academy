@@ -1,0 +1,104 @@
+{
+ "source": "Chess.com games (1000-2200) and Stockfish 19",
+ "built": "2026-12-09",
+ "mistakes": [
+  {
+   "path": [
+    "d4",
+    "e5",
+    "dxe5",
+    "Nc6",
+    "Nf3",
+    "Qe7",
+    "Bf4",
+    "Qb4+",
+    "Nbd2"
+   ],
+   "refute": [
+    "Qxf4",
+    "g3",
+    "Qb4",
+    "Bg2",
+    "g6"
+   ],
+   "games": 41,
+   "share": 0.066,
+   "before": -202,
+   "after": 588,
+   "mate": null,
+   "gain": 3,
+   "notes": {
+    "mistake": "Club players on Chess.com (rated 1000-2200) play 5.Nbd2 in 7% of their games here (41 games), but it is a mistake. The engine now gives you +5.9.",
+    "first": "5...Qxf4 punishes it. With best play you win a piece."
+   }
+  },
+  {
+   "path": [
+    "d4",
+    "e5",
+    "dxe5",
+    "Nc6",
+    "Nf3",
+    "Qe7",
+    "Bf4",
+    "Qb4+",
+    "Bd2",
+    "Qxb2",
+    "Nc3",
+    "Nb4",
+    "Rb1"
+   ],
+   "refute": [
+    "Nxc2+",
+    "Qxc2",
+    "Qxc2",
+    "e4",
+    "c6"
+   ],
+   "games": 18,
+   "share": 0.105,
+   "before": -393,
+   "after": 548,
+   "mate": null,
+   "gain": 3,
+   "notes": {
+    "mistake": "Club players on Chess.com (rated 1000-2200) play 7.Rb1 in 10% of their games here (18 games), but it is a mistake. The engine now gives you +5.5.",
+    "first": "7...Nxc2+ punishes it. With best play you win a piece."
+   }
+  },
+  {
+   "path": [
+    "d4",
+    "e5",
+    "dxe5",
+    "Nc6",
+    "Nf3",
+    "Qe7",
+    "Bf4",
+    "Qb4+",
+    "Bd2",
+    "Qxb2",
+    "Bc3",
+    "Bb4",
+    "Qd3"
+   ],
+   "refute": [
+    "Qxa1",
+    "Nd2",
+    "Qxa2",
+    "e4",
+    "Nge7"
+   ],
+   "games": 12,
+   "share": 0.188,
+   "before": 630,
+   "after": 822,
+   "mate": null,
+   "gain": 7,
+   "notes": {
+    "mistake": "Club players on Chess.com (rated 1000-2200) play 7.Qd3 in 19% of their games here (12 games), but it is a mistake. The engine now gives you +8.2.",
+    "first": "7...Qxa1 punishes it. With best play you win 7 points of material."
+   }
+  }
+ ]
+}

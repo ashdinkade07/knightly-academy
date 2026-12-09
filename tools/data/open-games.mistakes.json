@@ -1,0 +1,184 @@
+{
+ "source": "Chess.com games (1000-2200) and Stockfish 19",
+ "built": "2026-12-09",
+ "mistakes": [
+  {
+   "path": [
+    "e4",
+    "e5",
+    "Nf3",
+    "Nc6",
+    "Bb5",
+    "Nf6",
+    "O-O",
+    "a6"
+   ],
+   "refute": [
+    "Bxc6",
+    "dxc6",
+    "Nxe5",
+    "Bc5",
+    "Nc3"
+   ],
+   "games": 76,
+   "share": 0.081,
+   "before": 23,
+   "after": 147,
+   "mate": null,
+   "gain": 1,
+   "notes": {
+    "mistake": "Club players on Chess.com (rated 1000-2200) play 4...a6 in 8% of their games here (76 games), but it is a mistake. The engine now gives you +1.5.",
+    "first": "5.Bxc6 punishes it. With best play you win a pawn."
+   }
+  },
+  {
+   "path": [
+    "e4",
+    "e5",
+    "Nf3",
+    "d6",
+    "d4",
+    "Bg4",
+    "Bc4",
+    "Bxf3"
+   ],
+   "refute": [
+    "Qxf3",
+    "Qd7",
+    "Qb3",
+    "b6",
+    "dxe5"
+   ],
+   "games": 29,
+   "share": 0.2,
+   "before": 77,
+   "after": 214,
+   "mate": null,
+   "gain": 3,
+   "notes": {
+    "mistake": "Club players on Chess.com (rated 1000-2200) play 4...Bxf3 in 20% of their games here (29 games), but it is a mistake. The engine now gives you +2.1.",
+    "first": "5.Qxf3 punishes it. With best play you win a piece."
+   }
+  },
+  {
+   "path": [
+    "e4",
+    "e5",
+    "Nf3",
+    "Nc6",
+    "Bb5",
+    "Nf6",
+    "O-O",
+    "Bc5",
+    "Nxe5",
+    "Bxf2+"
+   ],
+   "refute": [
+    "Rxf2",
+    "Nxe5",
+    "d4",
+    "Neg4",
+    "Rf4"
+   ],
+   "games": 17,
+   "share": 0.298,
+   "before": 62,
+   "after": 363,
+   "mate": null,
+   "gain": 0,
+   "notes": {
+    "mistake": "Club players on Chess.com (rated 1000-2200) play 5...Bxf2+ in 30% of their games here (17 games), but it is a mistake. The engine now gives you +3.6.",
+    "first": "6.Rxf2 punishes it. Play on accurately and the advantage stays with you."
+   }
+  },
+  {
+   "path": [
+    "e4",
+    "e5",
+    "Nf3",
+    "Nf6",
+    "Nxe5",
+    "Nc6",
+    "Nf3",
+    "Bc5"
+   ],
+   "refute": [
+    "d4",
+    "Bb6",
+    "e5",
+    "Ne4",
+    "Bd3"
+   ],
+   "games": 15,
+   "share": 0.385,
+   "before": 11,
+   "after": 246,
+   "mate": null,
+   "gain": 0,
+   "notes": {
+    "mistake": "Club players on Chess.com (rated 1000-2200) play 4...Bc5 in 38% of their games here (15 games), but it is a mistake. The engine now gives you +2.5.",
+    "first": "5.d4 punishes it. Play on accurately and the advantage stays with you."
+   }
+  },
+  {
+   "path": [
+    "e4",
+    "e5",
+    "Nf3",
+    "d6",
+    "d4",
+    "Bg4",
+    "Bc4",
+    "Nf6"
+   ],
+   "refute": [
+    "dxe5",
+    "Bxf3",
+    "Qxf3",
+    "dxe5",
+    "Qb3"
+   ],
+   "games": 13,
+   "share": 0.09,
+   "before": 77,
+   "after": 350,
+   "mate": null,
+   "gain": 1,
+   "notes": {
+    "mistake": "Club players on Chess.com (rated 1000-2200) play 4...Nf6 in 9% of their games here (13 games), but it is a mistake. The engine now gives you +3.5.",
+    "first": "5.dxe5 punishes it. With best play you win a pawn."
+   }
+  },
+  {
+   "path": [
+    "e4",
+    "e5",
+    "Nf3",
+    "Nc6",
+    "Bb5",
+    "Nf6",
+    "O-O",
+    "Nxe4",
+    "Re1",
+    "d5"
+   ],
+   "refute": [
+    "d3",
+    "Bb4",
+    "c3",
+    "Nxf2",
+    "Bxc6+"
+   ],
+   "games": 11,
+   "share": 0.063,
+   "before": 12,
+   "after": 433,
+   "mate": null,
+   "gain": 0,
+   "notes": {
+    "mistake": "Club players on Chess.com (rated 1000-2200) play 5...d5 in 6% of their games here (11 games), but it is a mistake. The engine now gives you +4.3.",
+    "first": "6.d3 punishes it. Play on accurately and the advantage stays with you."
+   }
+  }
+ ]
+}

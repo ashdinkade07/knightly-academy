@@ -438,5 +438,7 @@
 
   ChessBoard.parseFen = parseFen;
   ChessBoard.legalMoves = legalMoves;
+  ChessBoard.inCheck = inCheck;          // used by tools/build-skill.js to search for mates
+  ChessBoard.simulate = simulate;
   globalThis.ChessBoard = ChessBoard;
 })();

@@ -1,0 +1,58 @@
+{
+ "source": "Chess.com games (1000-2200) and Stockfish 19",
+ "built": "2026-12-09",
+ "mistakes": [
+  {
+   "path": [
+    "d4",
+    "e5"
+   ],
+   "refute": [
+    "dxe5",
+    "d5",
+    "Nf3",
+    "Nc6",
+    "Bf4"
+   ],
+   "games": 9534,
+   "share": 0.069,
+   "before": 23,
+   "after": 142,
+   "mate": null,
+   "gain": 1,
+   "notes": {
+    "mistake": "Club players on Chess.com (rated 1000-2200) play 1...e5 in 7% of their games here (9534 games), but it is a mistake. The engine now gives you +1.4.",
+    "first": "2.dxe5 punishes it. With best play you win a pawn."
+   }
+  },
+  {
+   "path": [
+    "e4",
+    "e5",
+    "Nf3",
+    "Nc6",
+    "Bc4",
+    "Bc5",
+    "c3",
+    "h6"
+   ],
+   "refute": [
+    "b4",
+    "Bd6",
+    "d4",
+    "Nge7",
+    "d5"
+   ],
+   "games": 161,
+   "share": 0.061,
+   "before": 19,
+   "after": 169,
+   "mate": null,
+   "gain": 0,
+   "notes": {
+    "mistake": "Club players on Chess.com (rated 1000-2200) play 4...h6 in 6% of their games here (161 games), but it is a mistake. The engine now gives you +1.7.",
+    "first": "5.b4 punishes it. Play on accurately and the advantage stays with you."
+   }
+  }
+ ]
+}

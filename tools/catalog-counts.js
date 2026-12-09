@@ -1,5 +1,6 @@
 // Usage: node tools/catalog-counts.js
-// Sets "lessons" in app.js to the number of studies in each linked course (same rule as course.js).
+// Sets "lessons" in app.js to the number of studies in each linked course (same rule as course.js),
+// and to the number of puzzles in each linked skill course.
 const fs = require("fs"), path = require("path");
 const ROOT = path.join(__dirname, "..");
 globalThis.COURSE_DATA = {};
@@ -17,6 +18,15 @@ src = src.replace(/lessons: (\d+), course: "course\.html\?c=([a-z0-9-]+)"/g, (al
   const k = count(c);
   if (k !== +n) { changed++; console.log(id.padEnd(24), n, "->", k); }
   return 'lessons: ' + k + ', course: "course.html?c=' + id + '"';
+});
+/* skill courses: one lesson per puzzle */
+src = src.replace(/lessons: (\d+), lesson: "skill\.html\?c=([a-z0-9-]+)"/g, (all, n, id) => {
+  const f = path.join(ROOT, "skill-" + id + ".js");
+  if (!fs.existsSync(f)) { console.log("no skill data for", id); return all; }
+  require(f);
+  const k = globalThis.SKILL_DATA[id].chapters.reduce((a, ch) => a + ch.puzzles.length, 0);
+  if (k !== +n) { changed++; console.log(id.padEnd(24), n, "->", k); }
+  return 'lessons: ' + k + ', lesson: "skill.html?c=' + id + '"';
 });
 fs.writeFileSync(path.join(ROOT, "app.js"), src);
 console.log(changed + " counts changed");

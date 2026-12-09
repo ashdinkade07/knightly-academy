@@ -1,0 +1,120 @@
+{
+ "source": "Chess.com games (1000-2200) and Stockfish 19",
+ "built": "2026-12-09",
+ "mistakes": [
+  {
+   "path": [
+    "c4",
+    "Nf6",
+    "Nc3",
+    "e6",
+    "e4",
+    "Bb4"
+   ],
+   "refute": [
+    "e5",
+    "Ng8",
+    "Qg4",
+    "Kf8",
+    "d4"
+   ],
+   "games": 21,
+   "share": 0.138,
+   "before": 16,
+   "after": 139,
+   "mate": null,
+   "gain": 0,
+   "notes": {
+    "mistake": "Club players on Chess.com (rated 1000-2200) play 3...Bb4 in 14% of their games here (21 games), but it is a mistake. The engine now gives you +1.4.",
+    "first": "4.e5 punishes it. Play on accurately and the advantage stays with you."
+   }
+  },
+  {
+   "path": [
+    "c4",
+    "Nf6",
+    "Nc3",
+    "e5",
+    "Nf3",
+    "Bc5"
+   ],
+   "refute": [
+    "Nxe5",
+    "O-O",
+    "e3",
+    "Re8",
+    "d4"
+   ],
+   "games": 17,
+   "share": 0.066,
+   "before": 8,
+   "after": 193,
+   "mate": null,
+   "gain": 0,
+   "notes": {
+    "mistake": "Club players on Chess.com (rated 1000-2200) play 3...Bc5 in 7% of their games here (17 games), but it is a mistake. The engine now gives you +1.9.",
+    "first": "4.Nxe5 punishes it. Play on accurately and the advantage stays with you."
+   }
+  },
+  {
+   "path": [
+    "c4",
+    "e5",
+    "g3",
+    "Nf6",
+    "Bg2",
+    "Nc6",
+    "Nc3",
+    "Bc5",
+    "e3",
+    "d6",
+    "Nge2",
+    "Be6"
+   ],
+   "refute": [
+    "d4",
+    "Bxc4",
+    "dxc5",
+    "d5",
+    "b3"
+   ],
+   "games": 15,
+   "share": 0.25,
+   "before": 49,
+   "after": 493,
+   "mate": null,
+   "gain": 2,
+   "notes": {
+    "mistake": "Club players on Chess.com (rated 1000-2200) play 6...Be6 in 25% of their games here (15 games), but it is a mistake. The engine now gives you +4.9.",
+    "first": "7.d4 punishes it. With best play you win two pawns."
+   }
+  },
+  {
+   "path": [
+    "c4",
+    "Nf6",
+    "Nc3",
+    "e6",
+    "e4",
+    "Be7"
+   ],
+   "refute": [
+    "e5",
+    "Ng8",
+    "d4",
+    "Nc6",
+    "Qg4"
+   ],
+   "games": 12,
+   "share": 0.079,
+   "before": 16,
+   "after": 170,
+   "mate": null,
+   "gain": 0,
+   "notes": {
+    "mistake": "Club players on Chess.com (rated 1000-2200) play 3...Be7 in 8% of their games here (12 games), but it is a mistake. The engine now gives you +1.7.",
+    "first": "4.e5 punishes it. Play on accurately and the advantage stays with you."
+   }
+  }
+ ]
+}

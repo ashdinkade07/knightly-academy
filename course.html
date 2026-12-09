@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Course - Knightly Academy</title>
   <meta name="description" content="Learn a chess opening chapter by chapter: read the idea, try it yourself, then take a quiz.">
-  <link rel="stylesheet" href="styles.css?v=14">
+  <link rel="stylesheet" href="styles.css?v=16">
 </head>
 <body>
   <header class="site-header">
@@ -136,7 +136,7 @@
           <div id="stage-meta" class="stage-meta" aria-live="polite"></div>
         </header>
         <div class="stage-body">
-          <div class="board-col"><div id="board" class="board" role="application" aria-label="Lesson board"></div></div>
+          <div id="board-col" class="board-col"><div id="board" class="board" role="application" aria-label="Lesson board"></div></div>
           <div class="coach">
             <div class="coach-bubble"><span class="coach-avatar" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M9 27h15v-3H9zM11 22h11l-1-7c2-1 3-3 3-5 0-3-3-6-7-6-2 0-3 1-4 2l-3 3 1 2 3-1-2 5z" fill="currentColor"/></svg></span><p id="coach-text" class="coach-text"></p></div>
             <p id="coach-sub" class="coach-sub" role="status" aria-live="polite"></p>
@@ -144,6 +144,7 @@
               <strong id="result-title"></strong>
               <span id="result-text"></span>
             </div>
+            <p id="last-note" class="last-note" hidden></p>
             <p id="moves-line" class="moves-line"></p>
             <div class="coach-actions">
               <button id="btn-back" class="btn btn-ghost" hidden>Back</button>
@@ -151,6 +152,7 @@
               <button id="btn-restart" class="btn btn-ghost" hidden>Restart</button>
               <button id="btn-primary" class="btn" hidden>Next</button>
             </div>
+            <button id="btn-eval" class="btn btn-ghost btn-small eval-toggle" type="button" aria-pressed="true" title="Engine evaluation from the Lichess cloud">Evaluation: on</button>
           </div>
         </div>
       </section>
@@ -167,10 +169,11 @@
     /* Load only the course named in the address, for example course.html?c=vienna */
     (function () {
       var id = (new URLSearchParams(location.search).get("c") || "london").replace(/[^a-z0-9-]/g, "");
-      document.write('<script src="course-' + id + '.js?v=17"><\/script>');
+      document.write('<script src="course-' + id + '.js?v=19"><\/script>');
     })();
   </script>
   <script src="progress.js?v=12"></script>
-  <script src="course.js?v=17"></script>
+  <script src="eval.js?v=2"></script>
+  <script src="course.js?v=18"></script>
 </body>
 </html>

@@ -1,0 +1,37 @@
+{
+ "source": "Chess.com games (1000-2200) and Stockfish 19",
+ "built": "2026-12-09",
+ "mistakes": [
+  {
+   "path": [
+    "b3",
+    "e5",
+    "Bb2",
+    "Nc6",
+    "e3",
+    "d5",
+    "Bb5",
+    "Bd6",
+    "f4",
+    "exf4"
+   ],
+   "refute": [
+    "Bxg7",
+    "Qh4+",
+    "Kf1",
+    "f6",
+    "Nc3"
+   ],
+   "games": 13,
+   "share": 0.129,
+   "before": 0,
+   "after": 292,
+   "mate": null,
+   "gain": 1,
+   "notes": {
+    "mistake": "Club players on Chess.com (rated 1000-2200) play 5...exf4 in 13% of their games here (13 games), but it is a mistake. The engine now gives you +2.9.",
+    "first": "6.Bxg7 punishes it. With best play you win a pawn."
+   }
+  }
+ ]
+}

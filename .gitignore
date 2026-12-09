@@ -8,3 +8,9 @@ tools/data/tree-cache*.json
 # Chess.com sample: the raw games, the move index built from them and the collector's state.
 # Rebuild with: node tools/chesscom-games.js 600000 && node --max-old-space-size=12288 tools/chesscom-index.js
 tools/data/chesscom/
+
+# Tablebase answers for tools/build-skill.js
+tools/data/tablebase-cache.json
+
+# Stockfish answers for tools/mistakes-from-games.js
+tools/data/engine-cache.json

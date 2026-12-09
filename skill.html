@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Skill course - Knightly Academy</title>
+  <meta name="description" content="Learn checkmates and endgames step by step: read the idea, then solve positions on the board.">
+  <link rel="stylesheet" href="styles.css?v=16">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Knightly Academy home">
+      <svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true"><path d="M7 28h18v-3H7zM9 24h14l-1-9h2V8h-3v3h-3V8h-4v3H11V8H8v7h2z" fill="currentColor"/></svg>
+      <span>Knightly Academy</span>
+    </a>
+    <nav aria-label="Main" class="tabs">
+      <a href="index.html#home">Home</a>
+      <a href="index.html#courses">Courses</a>
+      <a href="index.html#puzzles">Puzzles</a>
+      <a href="index.html#progress">Leaderboard</a>
+    </nav>
+  </header>
+
+  <main class="course skill">
+    <div class="course-bar">
+      <p class="eyebrow"><a href="index.html#courses">Courses</a> / <span id="crumb"></span></p>
+      <div class="bar-chips"><div id="streak-chip" class="streak-chip" title="Daily practice streak: finish a chapter each day"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2c1 3.5-1.5 5-1.5 7.5 0 1.4 1 2.5 2.3 2.5 1.5 0 2.4-1.2 2.2-3 2.3 1.6 4 4.3 4 7.2C19 20.3 15.9 23 12 23s-7-2.7-7-6.8c0-4.6 4.2-7.2 7-14.2z" fill="currentColor"/></svg><strong id="streak-count">0</strong><span>day streak</span></div>
+      <div class="xp"><span>XP</span><strong id="xp-count">0</strong></div></div>
+    </div>
+
+    <!-- Course home -->
+    <section id="view-home" class="view">
+      <div class="cv-hero">
+        <div class="cv-art" aria-hidden="true"><span id="course-art">#</span></div>
+        <div class="cv-info">
+          <p class="cv-tags"><span id="course-level" class="cv-tag"></span><span id="course-stats" class="cv-stat"></span></p>
+          <h1 id="course-title">Course</h1>
+          <p id="course-blurb" class="cv-blurb"></p>
+          <div class="cv-progress">
+            <div class="progress" role="progressbar" aria-label="Course progress" aria-valuemin="0" aria-valuemax="1" aria-valuenow="0" id="course-progress">
+              <div id="course-progress-bar" class="progress-bar"></div>
+            </div>
+            <strong id="progress-pct">0%</strong>
+          </div>
+          <p id="progress-text" class="cv-fine"></p>
+        </div>
+        <div class="cv-actions">
+          <button id="btn-continue" class="btn btn-light">Start</button>
+        </div>
+      </div>
+      <div class="cv-grid">
+        <div class="cv-main">
+          <p id="course-intro" class="cv-blurb skill-intro"></p>
+          <h2 class="cv-section">Chapters</h2>
+          <ol id="chapter-cards" class="chapter-cards"></ol>
+        </div>
+        <aside class="cv-side">
+          <div class="side-card">
+            <h3>How it works</h3>
+            <p class="cv-fine">Each chapter starts with the idea, then you solve positions on the board. Every answer was checked with an endgame tablebase, a database of perfect play, so any move that is just as good counts too.</p>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Solving -->
+    <section id="view-solve" class="view" hidden>
+      <button id="btn-home" class="btn btn-ghost btn-small">&larr; All chapters</button>
+      <div id="chapter-intro" class="card skill-chapter">
+        <p class="cc-eyebrow" id="chapter-eyebrow"></p>
+        <h2 id="chapter-title"></h2>
+        <p id="chapter-text"></p>
+      </div>
+      <div class="progress" role="progressbar" aria-label="Chapter progress" aria-valuemin="0" aria-valuemax="1" aria-valuenow="0" id="chapter-progress">
+        <div id="chapter-progress-bar" class="progress-bar"></div>
+      </div>
+      <p id="step-count" class="section-lead"></p>
+
+      <div id="solve-body" class="puzzle">
+        <div id="board" class="board" role="application" aria-label="Puzzle board"></div>
+        <div class="puzzle-side">
+          <p id="puzzle-tag" class="cc-eyebrow"></p>
+          <h2 id="step-title"></h2>
+          <p id="step-text"></p>
+          <p id="step-status" class="puzzle-status" role="status" aria-live="polite"></p>
+          <p id="step-why" class="achievement" hidden></p>
+          <div class="cta-row">
+            <button id="btn-hint" class="btn btn-ghost">Hint</button>
+            <button id="btn-reset" class="btn btn-ghost">Reset</button>
+            <button id="btn-next" class="btn" disabled>Next</button>
+          </div>
+        </div>
+      </div>
+
+      <section id="chapter-done" class="card done" hidden>
+        <h2>Chapter complete!</h2>
+        <p id="done-text"></p>
+        <div class="cta-row">
+          <button id="btn-again" class="btn btn-ghost">Play again</button>
+          <button id="btn-next-chapter" class="btn">Next chapter</button>
+        </div>
+      </section>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; <span id="year"></span> Knightly Academy. An original demo project.</p>
+  </footer>
+
+  <script src="pieces.js"></script>
+  <script src="board.js"></script>
+  <script>
+    /* Load only the course named in the address, for example skill.html?c=first-checkmates */
+    (function () {
+      var id = (new URLSearchParams(location.search).get("c") || "").replace(/[^a-z0-9-]/g, "");
+      if (id) document.write('<script src="skill-' + id + '.js?v=1"><\/script>');
+    })();
+  </script>
+  <script src="progress.js?v=12"></script>
+  <script src="skill.js?v=1"></script>
+</body>
+</html>

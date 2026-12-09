@@ -1,0 +1,134 @@
+{
+ "source": "Chess.com games (1000-2200) and Stockfish 19",
+ "built": "2026-12-08",
+ "mistakes": [
+  {
+   "path": [
+    "e4",
+    "c5",
+    "c3",
+    "Nc6",
+    "d4",
+    "cxd4",
+    "cxd4",
+    "d6"
+   ],
+   "refute": [
+    "d5",
+    "Nb8",
+    "Nc3",
+    "Nf6",
+    "Nf3"
+   ],
+   "games": 201,
+   "share": 0.13,
+   "before": 26,
+   "after": 128,
+   "mate": null,
+   "gain": 0,
+   "notes": {
+    "mistake": "Club players on Chess.com (rated 1000-2200) play 4...d6 in 13% of their games here (201 games), but it is a mistake. The engine now gives you +1.3.",
+    "first": "5.d5 punishes it. Play on accurately and the advantage stays with you."
+   }
+  },
+  {
+   "path": [
+    "e4",
+    "c5",
+    "c3",
+    "Nc6",
+    "d4",
+    "cxd4",
+    "cxd4",
+    "g6"
+   ],
+   "refute": [
+    "d5",
+    "Nb8",
+    "Qd4",
+    "Nf6",
+    "e5"
+   ],
+   "games": 137,
+   "share": 0.089,
+   "before": 26,
+   "after": 194,
+   "mate": null,
+   "gain": 0,
+   "notes": {
+    "mistake": "Club players on Chess.com (rated 1000-2200) play 4...g6 in 9% of their games here (137 games), but it is a mistake. The engine now gives you +1.9.",
+    "first": "5.d5 punishes it. Play on accurately and the advantage stays with you."
+   }
+  },
+  {
+   "path": [
+    "e4",
+    "c5",
+    "c3",
+    "d5",
+    "exd5",
+    "Qxd5",
+    "d4",
+    "Nc6",
+    "Nf3",
+    "Bg4",
+    "Be2",
+    "cxd4",
+    "cxd4",
+    "Bxf3"
+   ],
+   "refute": [
+    "Bxf3",
+    "Qd6",
+    "d5",
+    "Ne5",
+    "Be2"
+   ],
+   "games": 26,
+   "share": 0.17,
+   "before": 18,
+   "after": 201,
+   "mate": null,
+   "gain": 3,
+   "notes": {
+    "mistake": "Club players on Chess.com (rated 1000-2200) play 7...Bxf3 in 17% of their games here (26 games), but it is a mistake. The engine now gives you +2.0.",
+    "first": "8.Bxf3 punishes it. With best play you win a piece."
+   }
+  },
+  {
+   "path": [
+    "e4",
+    "c5",
+    "c3",
+    "d5",
+    "exd5",
+    "Qxd5",
+    "d4",
+    "Nc6",
+    "Nf3",
+    "Bg4",
+    "Be2",
+    "cxd4",
+    "cxd4",
+    "O-O-O"
+   ],
+   "refute": [
+    "Nc3",
+    "Qa5",
+    "Be3",
+    "Nh6",
+    "a3"
+   ],
+   "games": 24,
+   "share": 0.157,
+   "before": 18,
+   "after": 219,
+   "mate": null,
+   "gain": 0,
+   "notes": {
+    "mistake": "Club players on Chess.com (rated 1000-2200) play 7...O-O-O in 16% of their games here (24 games), but it is a mistake. The engine now gives you +2.2.",
+    "first": "8.Nc3 punishes it. Play on accurately and the advantage stays with you."
+   }
+  }
+ ]
+}

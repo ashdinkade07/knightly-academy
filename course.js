@@ -81,6 +81,8 @@
   const ME = SIDE ? "Black" : "White", OPP = SIDE ? "White" : "Black";
   const mine = p => p % 2 === SIDE;
   const board = new ChessBoard($("board"), { interactive: false, flipTurn: true, flipped: !!SIDE, onMove: tryMove });
+  /* engine evaluation bar (eval.js, Lichess cloud evaluation) */
+  if (globalThis.KnightlyEval && $("board-col")) KnightlyEval.attachBar(board, $("board-col"), $("btn-eval"));
 
   const item = () => curItem;
   const moveNo = i => Math.floor(i / 2) + 1;
@@ -161,6 +163,30 @@
     if (t.textContent !== (main || "")) { t.textContent = main || ""; pop(t); }
     if (s.textContent !== (sub || "")) { s.textContent = sub || ""; if (sub) pop(s); }
     s.className = "coach-sub" + (kind ? " " + kind : "") + (s.classList && s.classList.contains("pop") ? " pop" : "");
+  }
+
+  /* The explanation of the student's last move stays on screen after the reply */
+  let lastMine = null;
+  function showLastNote(it) {
+    const el = $("last-note");
+    if (!el) return;
+    if (!it || !it.note) { el.hidden = true; el.textContent = ""; return; }
+    el.hidden = false;
+    el.textContent = "";
+    const b = document.createElement("strong"); b.textContent = "Your move " + it.san + ": ";
+    el.append(b, document.createTextNode(it.note));
+  }
+
+  /* Ask the engine why a wrong move is wrong, and add the answer under the message */
+  function explainWrong(uci, it) {
+    if (!globalThis.KnightlyEval || !it) return;
+    const t = token, p = ply, main = $("coach-text").textContent, sub = $("coach-sub").textContent;
+    let w;
+    try { w = KnightlyEval.explainMiss(board, it.m, uci); } catch (e) { return; }
+    w.then(words => {
+      if (!words || t !== token || p !== ply || $("coach-sub").textContent !== sub) return;
+      setText(main, sub + " " + words, / too /.test(words) ? "info" : "bad");
+    }).catch(() => {});
   }
 
   function setMode(label, title, kind) {
@@ -561,6 +587,7 @@
   /* ================= Lessons ================= */
   function startLearn(at) {
     phase = "learn"; slideIdx = at || 0; finished = false;
+    lastMine = null; showLastNote(null);
     board.setInteractive(false);
     hideResult();
     renderSlide();
@@ -574,6 +601,7 @@
     const prev = slideIdx > 0 ? st.slides[slideIdx - 1] : null;
     const first = s.arrows[0], book = sl[s.at];
     learnMove = null; learnTrying = false;
+    showLastNote(lastMine && lastMine.slide === slideIdx - 1 ? lastMine : null);
     if (first && book && mine(s.at) && first[0] + first[1] === book.m.slice(0, 4) &&
         !(prev && prev.at === s.at && prev.line === sl && prev.arrows[0] && prev.arrows[0][0] + prev.arrows[0][1] === book.m.slice(0, 4))) learnMove = book.m;
     board.setInteractive(false);
@@ -614,6 +642,7 @@
     const run = st.runs[runIdx];
     phase = "practice"; token++;
     line = run.line; ply = run.prelude; endPly = line.length; hintLevel = 0; finished = false;
+    lastMine = null; showLastNote(null);
     if (review) { reviewing = true; runMisses.delete(runIdx); }
     else {
       reviewing = false;
@@ -656,7 +685,7 @@
     ply++;
     refreshMovesLine();
     if (phase === "quiz") setText("Play " + ME + "'s next move.", OPP + " played " + it.san + ".", "");
-    else setText("Your move. Play the move you just learned.", OPP + " played " + it.san + ". " + (it.note || ""), "info");
+    else { setText("Your move. Play the move you just learned.", OPP + " played " + it.san + ". " + (it.note || ""), "info"); showLastNote(lastMine); }
     promptNext();
   }
 
@@ -677,14 +706,16 @@
         setText("Correct.", "", "good");
       } else {
         setText("Good move.", it.san + ": " + (it.note || ""), "good");
+        lastMine = it; showLastNote(null);
       }
       setTimeout(() => { if (t === token) promptNext(); }, 450);
       return true;
     }
-    if (phase === "quiz") return quizMiss(it);
+    if (phase === "quiz") { const r = quizMiss(it); if (phase === "quiz" && !finished) explainWrong(from + to + (promo || ""), it); return r; }
     usedAssist = true;
     runMisses.add(runIdx);
     setText($("coach-text").textContent, "That is not the move this lesson teaches. Try again, or press Hint.", "bad");
+    explainWrong(from + to + (promo || ""), it);
     return false;
   }
 
@@ -702,6 +733,7 @@
     const book = s.line[s.at], t = token, idx = slideIdx;
     learnMove = null; learnTrying = false;
     setText(s.text, "Good move. " + book.san + ": " + (book.note || ""), "good");
+    lastMine = { san: book.san, note: book.note, slide: idx };
     const nextSlide = st.slides[idx + 1];
     const switching = nextSlide && nextSlide.line !== s.line;
     if (switching) {
@@ -733,6 +765,7 @@
       next = reviewQueue[0]; intro = "You made mistakes in " + reviewQueue.length + " variation" + (reviewQueue.length > 1 ? "s" : "") + ". Let's play again: ";
     }
     if (next === null) { finishLesson(); return; }
+    showLastNote(lastMine);
     const goReview = reviewing || (runIdx >= st.runs.length - 1);
     board.setInteractive(false);
     setText(goReview && !reviewing ? "Almost there." : "Variation complete.", intro + st.runs[next].title + ".", "good");

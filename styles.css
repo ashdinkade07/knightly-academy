@@ -729,3 +729,20 @@ main { min-height: 70vh; }
   .ex-board-col { position: static; }
 }
 .ex-pair { white-space: nowrap; display: inline-block; }
+
+/* ---------- Engine evaluation bar (eval.js) ---------- */
+.board-col.with-eval { display: flex; gap: 8px; align-items: stretch; }
+.board-col.with-eval > .board { flex: 1; min-width: 0; }
+.eval-bar { position: relative; width: 18px; flex: none; border-radius: 6px; overflow: hidden; background: #2b2b2b; border: 1px solid var(--line); }
+.eval-bar[hidden] { display: none; }
+.eval-fill { position: absolute; left: 0; right: 0; bottom: 0; height: 50%; background: #f4f1ea; transition: height .35s ease; }
+.eval-fill.from-top { bottom: auto; top: 0; }
+.eval-bar.unknown .eval-fill { background: #8a8f99; }
+.eval-bar.waiting { opacity: .7; }
+.eval-label { position: absolute; left: 0; right: 0; bottom: 4px; font-size: .6rem; font-weight: 700; text-align: center; color: #2b2b2b; writing-mode: horizontal-tb; }
+.eval-label.top { bottom: auto; top: 4px; }
+.eval-label.for-black { color: #f4f1ea; }
+.eval-bar.unknown .eval-label { top: 50%; bottom: auto; transform: translateY(-50%); color: #fff; }
+.eval-toggle { align-self: flex-start; font-size: .8rem; }
+.last-note { margin: 0; padding: 10px 14px; border-left: 3px solid var(--accent); background: var(--bg-alt); border-radius: 0 10px 10px 0; font-size: .92rem; }
+.last-note[hidden] { display: none; }

@@ -268,6 +268,44 @@ function build(spec) {
     };
   });
 
+  /* ---------- common mistakes (tools/mistakes-from-games.js) ----------
+     A last chapter: moves club players often get wrong against this course, and the engine's way to punish them. */
+  let mistakes = null;
+  if (spec.useMistakes !== false) { try { mistakes = JSON.parse(fs.readFileSync(path.join(__dirname, "data", spec.id + ".mistakes.json"), "utf8")); } catch (e) { /* none */ } }
+  if (mistakes && mistakes.mistakes.length) {
+    chNo++;
+    const chId = spec.id + "c" + chNo, branch = "Punish common mistakes", lessons = [], pool = [];
+    mistakes.mistakes.forEach((x, k) => {
+      const sans = x.path.concat(x.refute), mi = x.path.length - 1;
+      let mv;
+      try { mv = resolve(sans, spec.id + " mistake " + (k + 1)); } catch (e) { console.log("  skipped mistake " + (k + 1) + ": " + e.message); return; }
+      const arr = mv.map((m, i) => {
+        if (i === mi) return { m: m.m, san: m.san, note: x.notes.mistake };
+        if (mine(i)) { const o = W(m, i, sans); if (i === mi + 1) { o.note = x.notes.first; delete o.full; } return o; }
+        return { m: m.m, san: m.san, note: i < mi ? (notes[keyOf(sans.slice(0, i + 1))] || "") : "" };
+      });
+      LINES.push(arr);
+      const li = LINES.length - 1, title = "After " + fmt(mi, x.path[mi]);
+      let prelude = Math.max(0, mi - 4);
+      if (prelude % 2 !== SIDE && prelude > 0) prelude--;
+      const teach = [];
+      for (let i = mi + 1; i < mv.length; i++) {
+        if (!mine(i)) continue;
+        const text = i === mi + 1 ? OPP + " plays " + fmt(mi, mv[mi].san) + ". " + x.notes.mistake + " " + x.notes.first
+          : OPP + " plays " + fmt(i - 1, mv[i - 1].san) + ". " + fmt(i, mv[i].san) + ". " + describe(mv[i]);
+        teach.push({ at: i, text: text, lit: [], arrows: [[mv[i].m.slice(0, 2), mv[i].m.slice(2, 4)]], line: li, branch: title });
+      }
+      lessons.push({ id: chId + "s" + (lessons.length + 1), title: title, goal: "", runs: [{ branch: title, title: title, prelude: prelude, line: li }], teach: teach });
+      pool.push({ title: title, prelude: prelude, line: li });
+    });
+    if (lessons.length) chapters.push({
+      id: chId, title: branch,
+      summary: lessons.length + (lessons.length === 1 ? " mistake" : " mistakes") + " club players often make against this course, and how to punish " + (lessons.length === 1 ? "it" : "them") + ". Found in Chess.com games and checked with the Stockfish engine.",
+      lessons: lessons,
+      quiz: { id: chId + "q", title: "Chapter " + chNo + " test", count: Math.min(3, pool.length), intro: OPP + " makes one of the mistakes from this chapter. Punish it.", pool: pool }
+    });
+  }
+
   /* ---------- write JS ---------- */
   const J = v => JSON.stringify(v);
   const ref = o => "L[" + o + "]";
