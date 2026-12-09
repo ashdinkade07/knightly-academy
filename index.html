@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Knightly Academy</title>
   <meta name="description" content="Learn chess step by step with structured courses, drills and daily puzzles.">
-  <link rel="stylesheet" href="styles.css?v=28">
+  <link rel="stylesheet" href="styles.css?v=31">
 </head>
 <body>
   <header class="site-header">
@@ -71,6 +71,7 @@
         <div class="shelf-head"><h3 id="inprogress-title">In progress <span id="inprogress-count" class="shelf-count">0</span></h3></div>
         <div id="inprogress-rail" class="rail" tabindex="0"></div>
       </section>
+      <div class="course-search"><label for="course-search" class="sr-only">Search courses</label><input id="course-search" type="search" placeholder="Search courses, openings or skills" autocomplete="off" spellcheck="false"></div>
       <div class="filters" role="group" aria-label="Filter courses">
         <button class="chip active" data-filter="all">All</button>
         <button class="chip" data-filter="Beginner">Beginner</button>
@@ -190,6 +191,16 @@
           <h3>Achievements</h3>
           <ul id="badge-list" class="badges"></ul>
         </div>
+        <div class="card">
+          <h3>Back up your progress</h3>
+          <p>Your progress is saved in this browser only. Download a backup file to keep it safe or to move to another device, then load it there.</p>
+          <div class="cta-row">
+            <button id="backup-export" class="btn btn-ghost" type="button">Download backup</button>
+            <label class="btn btn-ghost backup-load" for="backup-import">Load backup</label>
+            <input id="backup-import" class="sr-only" type="file" accept="application/json,.json">
+          </div>
+          <p id="backup-msg" class="puzzle-status" role="status"></p>
+        </div>
       </div>
     </section>
 
@@ -220,8 +231,9 @@
   <script src="pieces.js?v=8"></script>
   <script src="board.js?v=2"></script>
   <script src="eval.js?v=3"></script>
+  <script src="history.js?v=2"></script>
   <script src="progress.js?v=12"></script>
   <script src="icons.js?v=1"></script>
-  <script src="app.js?v=28"></script>
+  <script src="app.js?v=32"></script>
 </body>
 </html>

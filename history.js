@@ -12,13 +12,35 @@
     return place + " " + b.turn + " " + (b.castling || "-") + " " + (b.ep || "-") + " 0 1";
   }
 
+  /* A hint line for keyboards and two small buttons for touch screens (CSS shows only the one that fits the device) */
+  function mountBar(container, onBack, onFwd) {
+    let bar = container.querySelector(":scope > .hist-bar");
+    if (!bar) {
+      bar = document.createElement("div"); bar.className = "hist-bar";
+      const tip = document.createElement("p"); tip.className = "hist-tip"; tip.textContent = "Tip: press the left and right arrow keys to review moves.";
+      const pad = document.createElement("div"); pad.className = "hist-pad";
+      const b = document.createElement("button"), f = document.createElement("button");
+      b.type = f.type = "button"; b.className = f.className = "btn btn-ghost btn-small";
+      b.innerHTML = "&lsaquo; Back"; f.innerHTML = "Forward &rsaquo;";
+      b.setAttribute("aria-label", "Previous move"); f.setAttribute("aria-label", "Next move");
+      pad.append(b, f); bar.append(tip, pad); container.append(bar);
+    }
+    const [b, f] = bar.querySelectorAll("button");
+    b.onclick = onBack; f.onclick = onFwd;
+    return (canBack, canFwd) => { b.disabled = !canBack; f.disabled = !canFwd; };
+  }
+
   function attach(board, backBtn, fwdBtn) {
     const origSet = board.setPosition, origMove = board.move, origInter = board.setInteractive;
     const h = { entries: [], at: -1, viewing: false, wantInteractive: !!board.interactive, board: board };
     const snap = () => ({ fen: fenOf(board), last: board.last ? { from: board.last.from, to: board.last.to } : null });
+    const stack = board.el.closest(".board-stack");
+    const setBar = stack ? mountBar(stack, () => h.back(), () => h.fwd()) : null;
     const update = () => {
-      if (backBtn) backBtn.disabled = h.at <= 0;
-      if (fwdBtn) fwdBtn.disabled = h.at >= h.entries.length - 1;
+      const canBack = h.at > 0, canFwd = h.at < h.entries.length - 1;
+      if (backBtn) backBtn.disabled = !canBack;
+      if (fwdBtn) fwdBtn.disabled = !canFwd;
+      if (setBar) setBar(canBack, canFwd);
     };
     function show(i) {
       if (i < 0 || i >= h.entries.length || i === h.at) return;
@@ -65,5 +87,5 @@
     else if (e.key === "ArrowRight") { current.fwd(); e.preventDefault(); }
   });
 
-  globalThis.KnightlyHistory = { attach };
+  globalThis.KnightlyHistory = { attach, mountBar };
 })();

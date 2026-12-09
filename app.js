@@ -135,6 +135,7 @@ function courseIcon(c) {
   el.append(makePiece(c.side === "Black" ? d.p.toLowerCase() : d.p.toUpperCase()), label);
   return el;
 }
+const completedTitles = new Set();                          // courses finished on this browser (filled by renderInProgress)
 function courseCard(c) {
   const el = document.createElement("article");
   el.className = "card course-card";
@@ -143,6 +144,7 @@ function courseCard(c) {
   const tag = document.createElement("span"); tag.className = "tag"; tag.textContent = c.side ? c.level + " · " + c.side : c.level;
   const h = document.createElement("h3"); h.textContent = c.title;
   text.append(tag, h);
+  if (completedTitles.has(c.title)) { const ok = document.createElement("span"); ok.className = "tag tag-done"; ok.textContent = "\u2713 Completed"; text.append(ok); }
   head.append(courseIcon(c), text);
   const p = document.createElement("p"); p.textContent = c.blurb;
   const m = document.createElement("div"); m.className = "meta"; m.textContent = c.lessons + " lessons";
@@ -161,10 +163,19 @@ const SHELVES = [
   { title: "Black openings", test: c => c.side === "Black" }
 ];
 const shelves = document.getElementById("course-grid");
+let courseFilter = "all", courseQuery = "";
+function matchesQuery(c) {
+  if (!courseQuery) return true;
+  const icon = (typeof COURSE_ICONS !== "undefined" && COURSE_ICONS[c.title]) || {};
+  const hay = (c.title + " " + c.blurb + " " + c.level + " " + (c.side || "skills tactics") + " " + (icon.t || "")).toLowerCase();
+  return courseQuery.toLowerCase().split(/\s+/).filter(Boolean).every(w => hay.includes(w));
+}
 function renderCourses(filter) {
+  courseFilter = filter;
   shelves.textContent = "";
-  const shown = COURSES.filter(c => filter === "all" || c.level === filter || c.side === filter || (filter === "Skills" && !c.side));
-  document.getElementById("course-count").textContent = shown.length + " courses";
+  const shown = COURSES.filter(c => (filter === "all" || c.level === filter || c.side === filter || (filter === "Skills" && !c.side)) && matchesQuery(c));
+  document.getElementById("course-count").textContent = shown.length + (shown.length === 1 ? " course" : " courses") + (courseQuery ? " matching \u201c" + courseQuery + "\u201d" : "");
+  if (!shown.length) { const none = document.createElement("p"); none.className = "no-results"; none.textContent = "No courses match. Try a different word, like an opening name or a skill such as \u201cendgame\u201d."; shelves.className = "shelves"; shelves.append(none); return; }
   /* only the All tab has the three sliders; every other tab keeps the plain grid */
   shelves.className = filter === "all" ? "shelves" : "grid";
   if (filter !== "all") { shown.forEach(c => shelves.append(courseCard(c))); return; }
@@ -202,6 +213,9 @@ function renderCourses(filter) {
     window.addEventListener("resize", update);
   });
 }
+const searchBox = document.getElementById("course-search");
+searchBox.addEventListener("input", () => { courseQuery = searchBox.value.trim(); renderCourses(courseFilter); });
+searchBox.addEventListener("keydown", e => { if (e.key === "Escape") { searchBox.value = ""; courseQuery = ""; renderCourses(courseFilter); } });
 document.querySelectorAll(".chip").forEach(btn => {
   btn.addEventListener("click", () => {
     document.querySelectorAll(".chip").forEach(b => b.classList.remove("active"));
@@ -252,11 +266,14 @@ async function courseProgress(c) {
   return null;
 }
 async function renderInProgress() {
-  const found = [];
+  const found = [], finished = new Set();
   for (const c of COURSES) {
     const p = await courseProgress(c);
     if (p && p.total && p.done > 0 && p.done < p.total) found.push({ c: c, p: p });
+    else if (p && p.total && p.done >= p.total) finished.add(c.title);
   }
+  const changed = finished.size !== completedTitles.size || [...finished].some(t => !completedTitles.has(t));
+  if (changed) { completedTitles.clear(); finished.forEach(t => completedTitles.add(t)); renderCourses(courseFilter); }
   found.sort((x, y) => y.p.done / y.p.total - x.p.done / x.p.total);
   progRail.textContent = "";
   found.forEach(({ c, p }) => {
@@ -300,6 +317,7 @@ if (globalThis.KnightlyEval) KnightlyEval.attachBar(freeBoard, document.getEleme
 /* Move history for the practice board: each entry is the position (FEN) and the move that led to it */
 let freeHist = [], freeAt = 0;
 function fenNow() { return globalThis.KnightlyEval ? KnightlyEval.fenOf(freeBoard) : START_FEN; }
+let setFreeBar = null;
 function updateFree(mv) {
   if (mv) {                                              // a real move was played: drop anything "ahead" of this point
     freeHist = freeHist.slice(0, freeAt + 1);
@@ -311,6 +329,7 @@ function updateFree(mv) {
   else if (s.over === "stalemate") freeStatus.textContent = "Stalemate. The game is a draw.";
   else freeStatus.textContent = side + " to move" + (s.check ? " (in check)" : "");
   freeBoard.setInteractive(!s.over);
+  if (setFreeBar) setFreeBar(freeAt > 0, freeAt < freeHist.length - 1);
 }
 function freeGo(i) {
   if (i < 0 || i >= freeHist.length || i === freeAt) return;
@@ -319,6 +338,7 @@ function freeGo(i) {
   freeBoard.last = freeHist[i].last; freeBoard.refresh();
   updateFree();
 }
+if (globalThis.KnightlyHistory) setFreeBar = KnightlyHistory.mountBar(document.querySelector("#free-board-col").parentNode.querySelector(".puzzle-side") || document.getElementById("free-board-col"), () => freeGo(freeAt - 1), () => freeGo(freeAt + 1));
 function resetFree() {
   freeBoard.setPosition(START_FEN);
   freeHist = [{ fen: fenNow(), last: null }]; freeAt = 0;
@@ -694,3 +714,47 @@ function showView() {
 }
 window.addEventListener("hashchange", showView);
 showView();
+
+
+/* ---------- Back up and restore progress (everything this site saved, as one file) ---------- */
+(function () {
+  const msg = document.getElementById("backup-msg");
+  const say = t => { msg.textContent = t; };
+  document.getElementById("backup-export").addEventListener("click", () => {
+    const data = {};
+    try {
+      for (let i = 0; i < localStorage.length; i++) {
+        const k = localStorage.key(i);
+        if (k.startsWith("knightly-")) data[k] = localStorage.getItem(k);
+      }
+    } catch (e) { say("This browser would not let me read your saved progress."); return; }
+    const n = Object.keys(data).length;
+    if (!n) { say("Nothing to back up yet. Finish a puzzle or lesson first."); return; }
+    const blob = new Blob([JSON.stringify({ app: "knightly-academy", saved: new Date().toISOString(), data: data }, null, 1)], { type: "application/json" });
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(blob);
+    a.download = "knightly-academy-backup-" + new Date().toISOString().slice(0, 10) + ".json";
+    document.body.append(a); a.click(); a.remove();
+    setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+    say("Backup downloaded (" + n + " saved items).");
+  });
+  document.getElementById("backup-import").addEventListener("change", e => {
+    const file = e.target.files[0];
+    e.target.value = "";
+    if (!file) return;
+    const rd = new FileReader();
+    rd.onload = () => {
+      let obj;
+      try { obj = JSON.parse(rd.result); } catch (err) { say("That file is not a Knightly Academy backup."); return; }
+      const d = obj && obj.app === "knightly-academy" && obj.data;
+      const keys = d && typeof d === "object" ? Object.keys(d).filter(k => k.startsWith("knightly-") && typeof d[k] === "string") : [];
+      if (!keys.length) { say("That file is not a Knightly Academy backup."); return; }
+      if (!window.confirm("Replace the progress saved in this browser with the backup (" + keys.length + " items)?")) { say("Nothing was changed."); return; }
+      try { keys.forEach(k => localStorage.setItem(k, d[k])); } catch (err) { say("This browser would not let me save the backup."); return; }
+      say("Backup loaded. Reloading\u2026");
+      setTimeout(() => location.reload(), 600);
+    };
+    rd.onerror = () => say("I could not read that file.");
+    rd.readAsText(file);
+  });
+})();
