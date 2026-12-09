@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Skill course - Knightly Academy</title>
   <meta name="description" content="Learn checkmates and endgames step by step: read the idea, then solve positions on the board.">
-  <link rel="stylesheet" href="styles.css?v=31">
+  <link rel="stylesheet" href="styles.css?v=32">
 </head>
 <body>
   <header class="site-header">
@@ -113,11 +113,19 @@
     /* Load only the course named in the address, for example skill.html?c=first-checkmates */
     (function () {
       var id = (new URLSearchParams(location.search).get("c") || "").replace(/[^a-z0-9-]/g, "");
-      if (id) document.write('<script src="skill-' + id + '.js?v=1"><\/script>');
+      if (id === "review") {
+        /* the review list: load every course that has a missed puzzle */
+        var m = {}, seen = {};
+        try { m = JSON.parse(localStorage.getItem("knightly-missed")) || {}; } catch (e) { m = {}; }
+        Object.keys(m).forEach(function (k) {
+          var c = String(m[k].c || "").replace(/[^a-z0-9-]/g, "");
+          if (c && !seen[c]) { seen[c] = 1; document.write('<script src="skill-' + c + '.js?v=1"><\/script>'); }
+        });
+      } else if (id) document.write('<script src="skill-' + id + '.js?v=1"><\/script>');
     })();
   </script>
   <script src="progress.js?v=12"></script>
   <script src="history.js?v=2"></script>
-  <script src="skill.js?v=4"></script>
+  <script src="skill.js?v=5"></script>
 </body>
 </html>

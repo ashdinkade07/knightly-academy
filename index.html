@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Knightly Academy</title>
   <meta name="description" content="Learn chess step by step with structured courses, drills and daily puzzles.">
-  <link rel="stylesheet" href="styles.css?v=31">
+  <link rel="stylesheet" href="styles.css?v=32">
 </head>
 <body>
   <header class="site-header">
@@ -67,6 +67,10 @@
     <section id="courses" class="section view" data-view="courses">
       <h2>Courses for every level</h2>
       <p class="section-lead">The All tab has three sliders: skills and tactics, White openings and Black openings. Pick a level or a type to see those courses in a grid.</p>
+      <section id="review-box" class="review-box" aria-live="polite" hidden>
+        <p id="review-text"></p>
+        <a class="btn" href="skill.html?c=review">Review mistakes</a>
+      </section>
       <section id="inprogress" class="shelf inprogress" aria-labelledby="inprogress-title" hidden>
         <div class="shelf-head"><h3 id="inprogress-title">In progress <span id="inprogress-count" class="shelf-count">0</span></h3></div>
         <div id="inprogress-rail" class="rail" tabindex="0"></div>
@@ -234,6 +238,6 @@
   <script src="history.js?v=2"></script>
   <script src="progress.js?v=12"></script>
   <script src="icons.js?v=1"></script>
-  <script src="app.js?v=32"></script>
+  <script src="app.js?v=33"></script>
 </body>
 </html>

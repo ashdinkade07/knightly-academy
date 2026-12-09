@@ -293,9 +293,17 @@ async function renderInProgress() {
   progBox.hidden = !found.length;
   document.getElementById("inprogress-count").textContent = found.length;
 }
+function renderReviewBox() {
+  const m = readJSON("knightly-missed"), n = m && typeof m === "object" ? Object.keys(m).length : 0;
+  const box = document.getElementById("review-box");
+  box.hidden = !n;
+  document.getElementById("review-text").textContent = n === 1 ? "You have 1 puzzle you got wrong. Replay it until you get it right." : "You have " + n + " puzzles you got wrong. Replay them until you get them right.";
+}
+renderReviewBox();
 renderInProgress();
+window.addEventListener("pageshow", () => { renderReviewBox(); });
 window.addEventListener("pageshow", renderInProgress);
-window.addEventListener("hashchange", () => { if (location.hash === "#courses") renderInProgress(); });
+window.addEventListener("hashchange", () => { if (location.hash === "#courses") { renderInProgress(); renderReviewBox(); } });
 
 /* Top courses row */
 const topGrid = document.getElementById("top-grid");

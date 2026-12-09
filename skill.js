@@ -6,11 +6,30 @@
 (function () {
   const $ = id => document.getElementById(id);
   const ID = (new URLSearchParams(location.search).get("c") || "").replace(/[^a-z0-9-]/g, "");
-  const DATA = (globalThis.SKILL_DATA || {})[ID];
+  /* ---------- puzzles you got wrong, kept in localStorage so they can be replayed (skill.html?c=review) ---------- */
+  const MISSED_KEY = "knightly-missed", REVIEW = ID === "review";
+  function readMissed() { try { const m = JSON.parse(localStorage.getItem(MISSED_KEY)); return m && typeof m === "object" ? m : {}; } catch (e) { return {}; } }
+  function writeMissed(m) { try { localStorage.setItem(MISSED_KEY, JSON.stringify(m)); } catch (e) { /* ignore */ } }
+  function buildReview() {
+    const missed = readMissed(), puzzles = [];
+    Object.keys(missed).sort((a, b) => (missed[b].t || 0) - (missed[a].t || 0)).forEach(key => {
+      const m = missed[key], course = (globalThis.SKILL_DATA || {})[m.c];
+      if (!course) return;
+      course.chapters.forEach(ch => ch.puzzles.forEach(p => {
+        if (p.id === m.p) puzzles.push(Object.assign({}, p, { id: m.c + "|" + p.id, _c: m.c, _p: p.id }));
+      }));
+    });
+    return { title: "Review your mistakes", level: "Review", blurb: "Puzzles you got wrong, newest first. Solve one and it leaves this list.",
+             intro: "Every puzzle here is one you missed at least once. Take your time and think it through.",
+             chapters: puzzles.length ? [{ title: "Puzzles you missed", intro: "Solve each one to clear it from your list.", puzzles: puzzles }] : [] };
+  }
+  globalThis.SKILL_DATA = globalThis.SKILL_DATA || {};
+  if (REVIEW) globalThis.SKILL_DATA.review = buildReview();
+  const DATA = globalThis.SKILL_DATA[ID];
   const year = $("year"); if (year) year.textContent = new Date().getFullYear();
-  if (!DATA) {
-    $("course-title").textContent = "Course not found";
-    $("course-blurb").textContent = "Go back to the courses page and pick a course.";
+  if (!DATA || !DATA.chapters.length) {
+    $("course-title").textContent = REVIEW ? "Nothing to review" : "Course not found";
+    $("course-blurb").textContent = REVIEW ? "You have no missed puzzles right now. Puzzles you get wrong in a skill course show up here." : "Go back to the courses page and pick a course.";
     $("btn-continue").hidden = true;
     return;
   }
@@ -18,8 +37,8 @@
   /* ---------- saved progress ---------- */
   const KEY = "knightly-skill-" + ID, XP_KEY = "knightly-xp";
   function load(key, fallback) { try { const v = JSON.parse(localStorage.getItem(key)); return v === null ? fallback : v; } catch (e) { return fallback; } }
-  function save(key, v) { try { localStorage.setItem(key, JSON.stringify(v)); } catch (e) { /* ignore */ } }
-  let saved = load(KEY, { done: [] });
+  function save(key, v) { if (key === KEY && REVIEW) return; try { localStorage.setItem(key, JSON.stringify(v)); } catch (e) { /* ignore */ } }
+  let saved = REVIEW ? { done: [] } : load(KEY, { done: [] });
   if (!saved || !Array.isArray(saved.done)) saved = { done: [] };
   let xp = load(XP_KEY, 0); if (typeof xp !== "number") xp = 0;
   const isDone = p => saved.done.includes(p.id);
@@ -155,6 +174,10 @@
       $("step-status").textContent = "That also works, but this lesson is about another move. Try again or press Hint.";
     } else {
       $("step-status").textContent = "Not quite. Try again or press Hint.";
+      const m = readMissed(), key = (p._c || ID) + "|" + (p._p || p.id);
+      if (!m[key]) m[key] = { c: p._c || ID, p: p._p || p.id };
+      m[key].t = Date.now();
+      writeMissed(m);
     }
     return false;
   }
@@ -167,12 +190,12 @@
     $("step-why").textContent = "Why it works: " + p.why;
     $("step-why").hidden = false;
     $("btn-next").disabled = false;
+    const missed = readMissed(), mkey = (p._c || ID) + "|" + (p._p || p.id);
+    if (missed[mkey]) { delete missed[mkey]; writeMissed(missed); }
     if (!isDone(p)) {
       saved.done.push(p.id);
       save(KEY, saved);
-      xp += usedHint ? 5 : 10;
-      save(XP_KEY, xp);
-      showXp();
+      if (!REVIEW) { xp += usedHint ? 5 : 10; save(XP_KEY, xp); showXp(); }
     }
     updateChapterBar();
     $("btn-next").focus();
