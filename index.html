@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Knightly Academy</title>
   <meta name="description" content="Learn chess step by step with structured courses, drills and daily puzzles.">
-  <link rel="stylesheet" href="styles.css?v=16">
+  <link rel="stylesheet" href="styles.css?v=27">
 </head>
 <body>
   <header class="site-header">
@@ -66,18 +66,22 @@
 
     <section id="courses" class="section view" data-view="courses">
       <h2>Courses for every level</h2>
-      <p class="section-lead">Pick a level, then work through lessons in order. Each one ends with drills.</p>
+      <p class="section-lead">The All tab has three sliders: skills and tactics, White openings and Black openings. Pick a level or a type to see those courses in a grid.</p>
+      <section id="inprogress" class="shelf inprogress" aria-labelledby="inprogress-title" hidden>
+        <div class="shelf-head"><h3 id="inprogress-title">In progress <span id="inprogress-count" class="shelf-count">0</span></h3></div>
+        <div id="inprogress-rail" class="rail" tabindex="0"></div>
+      </section>
       <div class="filters" role="group" aria-label="Filter courses">
         <button class="chip active" data-filter="all">All</button>
         <button class="chip" data-filter="Beginner">Beginner</button>
         <button class="chip" data-filter="Intermediate">Intermediate</button>
         <button class="chip" data-filter="Advanced">Advanced</button>
-        <button class="chip" data-filter="Skills">Skills</button>
+        <button class="chip" data-filter="Skills">Skills and tactics</button>
         <button class="chip" data-filter="White">White openings</button>
         <button class="chip" data-filter="Black">Black openings</button>
       </div>
       <p id="course-count" class="section-lead" role="status" aria-live="polite"></p>
-      <div id="course-grid" class="grid"></div>
+      <div id="course-grid" class="shelves"></div>
     </section>
 
     <section id="practice" class="section view" data-view="practice">
@@ -159,12 +163,15 @@
       <h2 class="sub-heading">Practice board</h2>
       <p class="section-lead">Play both sides from the start. Try castling, en passant and promotion.</p>
       <div class="puzzle">
-        <div id="free-board" class="board" role="application" aria-label="Practice board"></div>
+        <div id="free-board-col" class="board-col"><div id="free-board" class="board" role="application" aria-label="Practice board"></div></div>
         <div class="puzzle-side">
           <p id="free-status" class="puzzle-title"></p>
           <p class="puzzle-status">Drag or click to move. When a pawn reaches the last rank, pick the piece you want.</p>
           <div class="cta-row">
+            <button id="free-back" class="btn btn-ghost btn-small" type="button" aria-label="Previous move" title="Previous move (left arrow)" disabled>‹ Back</button>
+            <button id="free-fwd" class="btn btn-ghost btn-small" type="button" aria-label="Next move" title="Next move (right arrow)" disabled>Forward ›</button>
             <button id="free-reset" class="btn btn-ghost">Reset board</button>
+            <button id="free-eval" class="btn btn-ghost btn-small eval-toggle" type="button" aria-pressed="true" title="Engine evaluation from the Lichess cloud">Evaluation: on</button>
           </div>
         </div>
       </div>
@@ -212,9 +219,11 @@
     <p>Chess piece symbols are standard Unicode characters. Knightly Academy is not affiliated with any other chess brand.</p>
   </footer>
 
-  <script src="pieces.js"></script>
-  <script src="board.js"></script>
+  <script src="pieces.js?v=8"></script>
+  <script src="board.js?v=2"></script>
+  <script src="eval.js?v=3"></script>
   <script src="progress.js?v=12"></script>
-  <script src="app.js?v=19"></script>
+  <script src="icons.js?v=1"></script>
+  <script src="app.js?v=27"></script>
 </body>
 </html>

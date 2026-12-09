@@ -62,7 +62,7 @@
       const side = document.createElement("span"); side.className = "cc-side";
       const meta = document.createElement("span"); meta.className = "cc-meta"; meta.textContent = nDone + "/" + ch.puzzles.length;
       const bar = document.createElement("span"); bar.className = "cc-bar";
-      const fill = document.createElement("span"); fill.style.width = (nDone / ch.puzzles.length * 100) + "%"; bar.append(fill);
+      const fill = document.createElement("i"); fill.style.width = (nDone / ch.puzzles.length * 100) + "%"; bar.append(fill);
       side.append(meta, bar);
       btn.append(num, body, side);
       btn.addEventListener("click", () => openChapter(ci));

@@ -102,7 +102,7 @@
     bar.append(fill, label);
     wrap.classList.add("with-eval");
     wrap.prepend(bar);
-    let tok = 0, timer = 0;
+    let tok = 0, timer = 0, retries = 0, retryTimer = 0;
     const show = on => {
       bar.hidden = !on;
       wrap.classList.toggle("with-eval", on);
@@ -117,6 +117,8 @@
         bar.classList.remove("waiting");
         bar.classList.toggle("unknown", !e);
         const flipped = !!board.flipped;
+        if (!e && retries < 4) { retries++; clearTimeout(retryTimer); retryTimer = setTimeout(update, 20000); }   // busy or offline: try again shortly
+        else if (e) retries = 0;
         if (!e) { fill.style.height = "50%"; label.textContent = "?"; bar.setAttribute("aria-label", "No engine evaluation for this position"); bar.title = "The cloud engine has not analysed this position."; return; }
         const s = score(e);
         const white = e.mate != null ? (e.mate > 0 ? 100 : 0) : 50 + 50 * (2 / (1 + Math.exp(-0.004 * s)) - 1);
@@ -132,7 +134,7 @@
         bar.title = words + " (Lichess cloud engine, depth " + e.depth + ")";
       });
     };
-    const later = () => { clearTimeout(timer); timer = setTimeout(update, 250); };
+    const later = () => { clearTimeout(timer); clearTimeout(retryTimer); retries = 0; timer = setTimeout(update, 250); };
     ["move", "setPosition"].forEach(fn => {
       const orig = board[fn].bind(board);
       board[fn] = function () { const r = orig.apply(null, arguments); later(); return r; };

@@ -14,3 +14,5 @@ tools/data/tablebase-cache.json
 
 # Stockfish answers for tools/mistakes-from-games.js
 tools/data/engine-cache.json
+tools/data/puzzles.json
+tools/data/puzzle-engine-cache.json

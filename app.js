@@ -2,44 +2,44 @@
 
 /* ---------- Course catalogue (original, invented content) ---------- */
 const COURSES = [
-  { title: "How the Pieces Move", level: "Beginner", lessons: 12, blurb: "Meet every piece and learn the rules, including castling and en passant." },
+  { title: "How the Pieces Move", level: "Beginner", lessons: 12, lesson: "skill.html?c=how-the-pieces-move", blurb: "Put each piece to work: use the knight's jump, the bishop's diagonals, the rook's lines and the queen's reach." },
   { title: "Your First Checkmates", level: "Beginner", lessons: 34, lesson: "skill.html?c=first-checkmates", blurb: "Deliver mate with a queen, a rook and two rooks working together." },
   { title: "Opening Principles", level: "Beginner", lessons: 10, course: "course.html?c=opening-principles", blurb: "Control the centre, develop your pieces and keep your king safe." },
   { title: "Tactics Level 1", level: "Beginner", lessons: 5, lesson: "lesson.html", blurb: "Spot hanging pieces, then learn forks, pins and skewers as simple repeatable patterns." },
   { title: "The Italian Game", level: "Intermediate", lessons: 11, course: "course.html?c=italian", blurb: "3.Bc4 with the aggressive c3 and d4 plan. See how to meet ...Bc5, the Two Knights and Black's other replies. Built from master games and Chess.com games." },
   { title: "Defending with the Caro-Kann", level: "Intermediate", lessons: 23, course: "course.html?c=caro-kann", blurb: "A solid reply to 1.e4 built on a healthy pawn structure." },
-  { title: "Middlegame Planning", level: "Intermediate", lessons: 20, blurb: "Find targets, improve your worst piece and choose a plan." },
+  { title: "Middlegame Planning", level: "Intermediate", lessons: 20, lesson: "skill.html?c=middlegame-planning", blurb: "Find targets in the middlegame: weak kings, loose pieces and the right side of the board." },
   { title: "Rook Endgames", level: "Intermediate", lessons: 5, lesson: "skill.html?c=rook-endgames", blurb: "The most common endgame, with the key positions you must know." },
-  { title: "Attacking the King", level: "Advanced", lessons: 15, blurb: "Sacrifices, open files and when an attack is really winning." },
-  { title: "Positional Play", level: "Advanced", lessons: 18, blurb: "Outposts, weak squares and the long game of small advantages." },
-  { title: "Calculation Training", level: "Advanced", lessons: 16, blurb: "Look deeper and more accurately with structured exercises." },
-  { title: "Endgame Technique", level: "Advanced", lessons: 14, blurb: "Convert small edges into wins and hold difficult draws." },
+  { title: "Attacking the King", level: "Advanced", lessons: 17, lesson: "skill.html?c=attacking-the-king", blurb: "Sacrifices, open files and when an attack is really winning." },
+  { title: "Positional Play", level: "Advanced", lessons: 18, lesson: "skill.html?c=positional-play", blurb: "Quiet moves, zugzwang and patient improvement." },
+  { title: "Calculation Training", level: "Advanced", lessons: 18, lesson: "skill.html?c=calculation-training", blurb: "Longer forced lines: mates in three and four, and combinations that run many moves." },
+  { title: "Endgame Technique", level: "Advanced", lessons: 16, lesson: "skill.html?c=endgame-technique", blurb: "Convert small edges into wins and hold difficult draws." },
   { title: "Checkmate Patterns", level: "Beginner", lessons: 11, lesson: "skill.html?c=checkmate-patterns", blurb: "Learn the shapes behind back-rank, smothered and corner mates." },
   { title: "King and Pawn Endgames", level: "Beginner", lessons: 7, lesson: "skill.html?c=king-pawn-endgames", blurb: "Opposition, key squares and when a pawn can promote." },
   { title: "The London System", level: "Beginner", lessons: 23, course: "course.html?c=london", blurb: "A simple setup you can play against almost anything." },
   { title: "Sicilian Defense Basics", level: "Intermediate", lessons: 17, course: "course.html?c=sicilian", blurb: "Fight for the centre as Black with the most popular reply to 1.e4." },
   { title: "Queen's Gambit Essentials", level: "Intermediate", lessons: 16, course: "course.html?c=queens-gambit", blurb: "Understand the main ideas for both colours in this 1.d4 opening." },
-  { title: "Pawn Structures", level: "Intermediate", lessons: 14, blurb: "Isolated, doubled and passed pawns, and the plans each one suggests." },
-  { title: "Tactics Level 2", level: "Intermediate", lessons: 18, blurb: "Discovered attacks, deflection and combinations in two or three moves." },
-  { title: "Analyzing Your Own Games", level: "Intermediate", lessons: 8, blurb: "Review your losses, spot patterns and fix the same mistakes for good." },
+  { title: "Pawn Structures", level: "Intermediate", lessons: 14, lesson: "skill.html?c=pawn-structures", blurb: "Passed pawns, promotion tricks and pawn breakthroughs." },
+  { title: "Tactics Level 2", level: "Intermediate", lessons: 21, lesson: "skill.html?c=tactics-level-2", blurb: "Discovered attacks, deflection, attraction and other combinations in two or three moves." },
+  { title: "Analyzing Your Own Games", level: "Intermediate", lessons: 8, lesson: "skill.html?c=analyzing-your-own-games", blurb: "Learn from the mistakes real players make: punish them, and spot the pieces you leave loose." },
   { title: "Ruy Lopez Deep Dive", level: "Advanced", lessons: 19, course: "course.html?c=ruy-lopez", blurb: "3.Bb5, the oldest opening at the top level. Learn the Morphy Defence, the Berlin and Black's other main tries. Built from master games and Chess.com games." },
   { title: "King's Indian Defense", level: "Advanced", lessons: 8, course: "course.html?c=kings-indian", blurb: "A counter-attacking system where Black lets White build a big centre." },
-  { title: "Dynamic Play and Initiative", level: "Advanced", lessons: 14, blurb: "Use tempo, activity and piece play to keep control of the game." },
-  { title: "Time Management", level: "Advanced", lessons: 8, blurb: "Spend your clock wisely and avoid panic in fast time controls." },
+  { title: "Dynamic Play and Initiative", level: "Advanced", lessons: 15, lesson: "skill.html?c=dynamic-play", blurb: "Use tempo, activity and piece play to keep control of the game." },
+  { title: "Time Management", level: "Advanced", lessons: 8, lesson: "skill.html?c=time-management", blurb: "Practise finding tactics fast, with advice on spending your clock." },
 
   /* ----- More skills courses ----- */
-  { title: "Tactics Level 3", level: "Advanced", lessons: 20, blurb: "Clearance sacrifices, in-between moves, quiet moves and mating combinations." },
-  { title: "Tactics Masterclass", level: "Intermediate", lessons: 40, blurb: "A long path from basic patterns to multi-move combinations, with drills at every step." },
-  { title: "How to Attack", level: "Intermediate", lessons: 16, blurb: "Build an attack, know when to sacrifice, and convert a winning position." },
-  { title: "How to Defend", level: "Intermediate", lessons: 16, blurb: "Spot threats early, trade the right pieces and hold on in bad positions." },
-  { title: "How to Make a Plan", level: "Intermediate", lessons: 18, blurb: "Evaluate a position, find weaknesses and decide what to do next." },
-  { title: "How to Use Your Pieces", level: "Beginner", lessons: 14, blurb: "Learn what each piece does best and where it belongs in a game." },
-  { title: "Beginner Strategy", level: "Beginner", lessons: 12, blurb: "Learn to think in plans: good squares, open files and simple targets." },
-  { title: "Beginner Endgames", level: "Beginner", lessons: 12, blurb: "Your first endgames, from basic mates to simple pawn races." },
-  { title: "Endgame Masterclass", level: "Advanced", lessons: 28, blurb: "Key theoretical positions, practical examples and the mistakes players repeat." },
-  { title: "Pawn Endgame Masterclass", level: "Advanced", lessons: 16, blurb: "Square rule, opposition and breakthroughs, taught from master games." },
-  { title: "Queen vs Pieces", level: "Advanced", lessons: 10, blurb: "When a queen beats several pieces, and when it doesn't." },
-  { title: "Studying Master Games", level: "Advanced", lessons: 12, blurb: "Learn plans and tactics by following great games move by move." },
+  { title: "Tactics Level 3", level: "Advanced", lessons: 21, lesson: "skill.html?c=tactics-level-3", blurb: "Clearance sacrifices, in-between moves, quiet moves and mating combinations." },
+  { title: "Tactics Masterclass", level: "Intermediate", lessons: 40, lesson: "skill.html?c=tactics-masterclass", blurb: "A long path from basic patterns to multi-move combinations, with four puzzles at every step." },
+  { title: "How to Attack", level: "Intermediate", lessons: 18, lesson: "skill.html?c=how-to-attack", blurb: "Build an attack, know when to sacrifice, and finish with checkmate." },
+  { title: "How to Defend", level: "Intermediate", lessons: 15, lesson: "skill.html?c=how-to-defend", blurb: "Spot threats early and find the move that holds the position together." },
+  { title: "How to Make a Plan", level: "Intermediate", lessons: 18, lesson: "skill.html?c=how-to-make-a-plan", blurb: "Evaluate a position, find the weakness, and choose the move that follows from it." },
+  { title: "How to Use Your Pieces", level: "Beginner", lessons: 15, lesson: "skill.html?c=how-to-use-your-pieces", blurb: "See what each piece does best, with a tactic for the knight, bishop, rook, queen, king and pawn." },
+  { title: "Beginner Strategy", level: "Beginner", lessons: 12, lesson: "skill.html?c=beginner-strategy", blurb: "Spot loose pieces, trapped pieces and advanced pawns: the easy targets in a game." },
+  { title: "Beginner Endgames", level: "Beginner", lessons: 15, lesson: "skill.html?c=beginner-endgames", blurb: "Your first endgames: quick mates, winning loose pieces and pushing a pawn to promotion." },
+  { title: "Endgame Masterclass", level: "Advanced", lessons: 28, lesson: "skill.html?c=endgame-masterclass", blurb: "Pawn, rook, queen, bishop and knight endgames from real games." },
+  { title: "Pawn Endgame Masterclass", level: "Advanced", lessons: 16, lesson: "skill.html?c=pawn-endgame-masterclass", blurb: "Pawn endgame puzzles from real games: breakthroughs, zugzwang and promotion races." },
+  { title: "Queen vs Pieces", level: "Advanced", lessons: 7, lesson: "skill.html?c=queen-vs-pieces", blurb: "Positions where a queen faces several pieces: when she wins and when she is outnumbered." },
+  { title: "Studying Master Games", level: "Advanced", lessons: 12, lesson: "skill.html?c=studying-master-games", blurb: "Tactics from real games between strong players." },
 
   /* ----- Openings for White ----- */
   { side: "White", title: "Vienna Game", level: "Intermediate", lessons: 9, course: "course.html?c=vienna", blurb: "Play Nc3 early, then choose between a quiet setup and a sharp f4 break." },
@@ -120,26 +120,86 @@ const EARLIER_SIDES = {
 };
 COURSES.forEach(c => { if (!c.side && EARLIER_SIDES[c.title]) c.side = EARLIER_SIDES[c.title]; });
 
-const grid = document.getElementById("course-grid");
+/* ---------- Course cards, icons and the three shelves ---------- */
+const GROUP_HUE = { basics: 140, mates: 285, tactics: 18, endgames: 185, strategy: 225 };
+function hueOf(text) { let h = 0; for (const ch of text) h = (h * 31 + ch.charCodeAt(0)) >>> 0; return h % 360; }
+/* An icon for one course: the piece of its first move (or its topic) over a short label, on a colour of its own */
+function courseIcon(c) {
+  const d = (typeof COURSE_ICONS !== "undefined" && COURSE_ICONS[c.title]) || { p: "P", t: "" };
+  const el = document.createElement("div");
+  el.className = "course-icon " + (c.side === "Black" ? "ci-black" : c.side === "White" ? "ci-white" : "ci-skill");
+  el.style.setProperty("--h", c.side ? hueOf(c.title) : (GROUP_HUE[d.g] != null ? GROUP_HUE[d.g] : 150));
+  el.setAttribute("aria-hidden", "true");
+  const label = document.createElement("span");
+  label.className = "ci-label"; label.textContent = d.t;
+  el.append(makePiece(c.side === "Black" ? d.p.toLowerCase() : d.p.toUpperCase()), label);
+  return el;
+}
+function courseCard(c) {
+  const el = document.createElement("article");
+  el.className = "card course-card";
+  const head = document.createElement("div"); head.className = "card-head";
+  const text = document.createElement("div");
+  const tag = document.createElement("span"); tag.className = "tag"; tag.textContent = c.side ? c.level + " · " + c.side : c.level;
+  const h = document.createElement("h3"); h.textContent = c.title;
+  text.append(tag, h);
+  head.append(courseIcon(c), text);
+  const p = document.createElement("p"); p.textContent = c.blurb;
+  const m = document.createElement("div"); m.className = "meta"; m.textContent = c.lessons + " lessons";
+  el.append(head, p, m);
+  if (c.course || c.lesson) {
+    const play = document.createElement("a");
+    play.className = "btn btn-small"; play.href = c.course || c.lesson;
+    play.textContent = c.course ? "Start course" : "Play lesson";
+    el.append(play);
+  }
+  return el;
+}
+const SHELVES = [
+  { title: "Skills and tactics", test: c => !c.side },
+  { title: "White openings", test: c => c.side === "White" },
+  { title: "Black openings", test: c => c.side === "Black" }
+];
+const shelves = document.getElementById("course-grid");
 function renderCourses(filter) {
-  grid.textContent = "";
+  shelves.textContent = "";
   const shown = COURSES.filter(c => filter === "all" || c.level === filter || c.side === filter || (filter === "Skills" && !c.side));
   document.getElementById("course-count").textContent = shown.length + " courses";
-  shown.forEach(c => {
-    const el = document.createElement("article");
-    el.className = "card";
-    const tag = document.createElement("span"); tag.className = "tag"; tag.textContent = c.side ? c.level + " · " + c.side + " opening" : c.level;
-    const h = document.createElement("h3"); h.textContent = c.title;
-    const p = document.createElement("p"); p.textContent = c.blurb;
-    const m = document.createElement("div"); m.className = "meta"; m.textContent = c.lessons + " lessons";
-    el.append(tag, h, p, m);
-    if (c.course || c.lesson) {
-      const play = document.createElement("a");
-      play.className = "btn btn-small"; play.href = c.course || c.lesson;
-      play.textContent = c.course ? "Start course" : "Play lesson";
-      el.append(play);
-    }
-    grid.append(el);
+  /* only the All tab has the three sliders; every other tab keeps the plain grid */
+  shelves.className = filter === "all" ? "shelves" : "grid";
+  if (filter !== "all") { shown.forEach(c => shelves.append(courseCard(c))); return; }
+  SHELVES.forEach((sh, i) => {
+    const list = shown.filter(sh.test);
+    if (!list.length) return;
+    const box = document.createElement("section");
+    box.className = "shelf";
+    const head = document.createElement("div"); head.className = "shelf-head";
+    const h = document.createElement("h3"); h.id = "shelf-title-" + i; h.textContent = sh.title;
+    const n = document.createElement("span"); n.className = "shelf-count"; n.textContent = list.length;
+    h.append(n);
+    const nav = document.createElement("div"); nav.className = "shelf-nav";
+    const left = document.createElement("button"), right = document.createElement("button");
+    left.type = right.type = "button";
+    left.className = right.className = "shelf-btn";
+    left.textContent = "‹"; right.textContent = "›";
+    left.setAttribute("aria-label", "Scroll " + sh.title + " left"); right.setAttribute("aria-label", "Scroll " + sh.title + " right");
+    nav.append(left, right);
+    head.append(h, nav);
+    const rail = document.createElement("div");
+    rail.className = "rail"; rail.tabIndex = 0;
+    rail.setAttribute("role", "group"); rail.setAttribute("aria-labelledby", h.id);
+    list.forEach(c => rail.append(courseCard(c)));
+    const update = () => {
+      left.disabled = rail.scrollLeft <= 2;
+      right.disabled = rail.scrollLeft + rail.clientWidth >= rail.scrollWidth - 2;
+    };
+    left.addEventListener("click", () => rail.scrollBy({ left: -rail.clientWidth * 0.9, behavior: "smooth" }));
+    right.addEventListener("click", () => rail.scrollBy({ left: rail.clientWidth * 0.9, behavior: "smooth" }));
+    rail.addEventListener("scroll", update, { passive: true });
+    box.append(head, rail);
+    shelves.append(box);
+    update();
+    window.addEventListener("resize", update);
   });
 }
 document.querySelectorAll(".chip").forEach(btn => {
@@ -152,20 +212,79 @@ document.querySelectorAll(".chip").forEach(btn => {
 renderCourses("all");
 document.getElementById("stat-courses").textContent = COURSES.length;
 
+/* ---------- In-progress courses: started but not finished ---------- */
+const progBox = document.getElementById("inprogress"), progRail = document.getElementById("inprogress-rail");
+function readJSON(key) { try { return JSON.parse(localStorage.getItem(key)); } catch (e) { return null; } }
+function loadSkillData(id) {
+  globalThis.SKILL_DATA = globalThis.SKILL_DATA || {};
+  if (globalThis.SKILL_DATA[id]) return Promise.resolve(globalThis.SKILL_DATA[id]);
+  return new Promise(resolve => {
+    const sc = document.createElement("script");
+    sc.src = "skill-" + id + ".js";
+    sc.onload = () => resolve(globalThis.SKILL_DATA[id] || null);
+    sc.onerror = () => resolve(null);
+    document.head.append(sc);
+  });
+}
+/* { done, total } for one course, or null when nothing is saved for it */
+async function courseProgress(c) {
+  const link = c.course || c.lesson || "", m = /[?&]c=([a-z0-9-]+)/.exec(link);
+  if (c.course && m) {
+    const saved = readJSON("knightly-course3-" + m[1]);
+    if (!saved || !Array.isArray(saved.done) || !saved.done.length || !globalThis.KnightlyProgress) return null;
+    const D = await KnightlyProgress.loadCourseData(m[1]);
+    if (!D) return null;
+    const ids = KnightlyProgress.courseSteps(D).ids, set = new Set(saved.done);
+    return { done: ids.filter(x => set.has(x)).length, total: ids.length };
+  }
+  if (c.lesson && m) {
+    const saved = readJSON("knightly-skill-" + m[1]);
+    if (!saved || !Array.isArray(saved.done) || !saved.done.length) return null;
+    const D = await loadSkillData(m[1]);
+    if (!D) return null;
+    const ids = new Set(); D.chapters.forEach(ch => ch.puzzles.forEach(p => ids.add(p.id)));
+    return { done: saved.done.filter(x => ids.has(x)).length, total: ids.size };
+  }
+  if (link === "lesson.html") {                           // Tactics Level 1
+    const done = readJSON("knightly-tactics1-done");
+    return Array.isArray(done) && done.length ? { done: done.length, total: c.lessons } : null;
+  }
+  return null;
+}
+async function renderInProgress() {
+  const found = [];
+  for (const c of COURSES) {
+    const p = await courseProgress(c);
+    if (p && p.total && p.done > 0 && p.done < p.total) found.push({ c: c, p: p });
+  }
+  found.sort((x, y) => y.p.done / y.p.total - x.p.done / x.p.total);
+  progRail.textContent = "";
+  found.forEach(({ c, p }) => {
+    const card = courseCard(c);
+    const pct = Math.round(p.done / p.total * 100);
+    const bar = document.createElement("span"); bar.className = "cc-bar";
+    const fill = document.createElement("i"); fill.style.width = pct + "%"; bar.append(fill);
+    bar.setAttribute("role", "progressbar"); bar.setAttribute("aria-valuenow", String(pct)); bar.setAttribute("aria-valuemin", "0"); bar.setAttribute("aria-valuemax", "100");
+    bar.setAttribute("aria-label", c.title + " progress");
+    const txt = document.createElement("div"); txt.className = "meta"; txt.textContent = pct + "% done (" + p.done + " of " + p.total + ")";
+    const meta = card.querySelector(".meta");
+    meta.replaceWith(txt);
+    txt.after(bar);
+    const btn = card.querySelector(".btn"); if (btn) btn.textContent = "Continue";
+    progRail.append(card);
+  });
+  progBox.hidden = !found.length;
+  document.getElementById("inprogress-count").textContent = found.length;
+}
+renderInProgress();
+window.addEventListener("pageshow", renderInProgress);
+window.addEventListener("hashchange", () => { if (location.hash === "#courses") renderInProgress(); });
+
 /* Top courses row */
 const topGrid = document.getElementById("top-grid");
 ["Tactics Level 1", "The London System", "Scandinavian Defense"].forEach(title => {
   const c = COURSES.find(x => x.title === title);
-  if (!c) return;
-  const el = document.createElement("article");
-  el.className = "card";
-  const tag = document.createElement("span"); tag.className = "tag"; tag.textContent = c.level;
-  const h = document.createElement("h3"); h.textContent = c.title;
-  const p = document.createElement("p"); p.textContent = c.blurb;
-  const a = document.createElement("a"); a.className = "btn btn-small"; a.href = c.course || c.lesson || "#courses";
-  a.textContent = c.lesson ? "Play lesson" : "Start course";
-  el.append(tag, h, p, a);
-  topGrid.append(el);
+  if (c) topGrid.append(courseCard(c));
 });
 
 /* ---------- Boards ---------- */
@@ -176,18 +295,47 @@ heroBoard.setPosition("rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w");
 const START_FEN = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1";
 const freeStatus = document.getElementById("free-status");
 const freeBoard = new ChessBoard(document.getElementById("free-board"), { interactive: true, flipTurn: true, onChange: updateFree });
-function updateFree() {
+/* the evaluation bar beside the practice board (eval.js; the Lichess cloud engine) */
+if (globalThis.KnightlyEval) KnightlyEval.attachBar(freeBoard, document.getElementById("free-board-col"), document.getElementById("free-eval"));
+/* Move history for the practice board: each entry is the position (FEN) and the move that led to it */
+let freeHist = [], freeAt = 0;
+const freeBack = document.getElementById("free-back"), freeFwd = document.getElementById("free-fwd");
+function fenNow() { return globalThis.KnightlyEval ? KnightlyEval.fenOf(freeBoard) : START_FEN; }
+function updateFree(mv) {
+  if (mv) {                                              // a real move was played: drop anything "ahead" of this point
+    freeHist = freeHist.slice(0, freeAt + 1);
+    freeHist.push({ fen: fenNow(), last: { from: mv.from, to: mv.to } });
+    freeAt = freeHist.length - 1;
+  }
   const s = freeBoard.status(), side = s.turn === "w" ? "White" : "Black", other = s.turn === "w" ? "Black" : "White";
   if (s.over === "checkmate") freeStatus.textContent = "Checkmate! " + other + " wins.";
   else if (s.over === "stalemate") freeStatus.textContent = "Stalemate. The game is a draw.";
   else freeStatus.textContent = side + " to move" + (s.check ? " (in check)" : "");
-  if (s.over) freeBoard.setInteractive(false);
+  freeBoard.setInteractive(!s.over);
+  freeBack.disabled = freeAt <= 0;
+  freeFwd.disabled = freeAt >= freeHist.length - 1;
+}
+function freeGo(i) {
+  if (i < 0 || i >= freeHist.length || i === freeAt) return;
+  freeAt = i;
+  freeBoard.setPosition(freeHist[i].fen);
+  freeBoard.last = freeHist[i].last; freeBoard.refresh();
+  updateFree();
 }
 function resetFree() {
   freeBoard.setPosition(START_FEN);
-  freeBoard.setInteractive(true);
+  freeHist = [{ fen: fenNow(), last: null }]; freeAt = 0;
   updateFree();
 }
+freeBack.addEventListener("click", () => freeGo(freeAt - 1));
+freeFwd.addEventListener("click", () => freeGo(freeAt + 1));
+document.addEventListener("keydown", e => {
+  if (e.target.closest && e.target.closest("input, textarea, select")) return;
+  const v = document.querySelector('.view[data-view="puzzles"]');
+  if (!v || v.hidden || v.offsetParent === null) return;
+  if (e.key === "ArrowLeft") { freeGo(freeAt - 1); e.preventDefault(); }
+  else if (e.key === "ArrowRight") { freeGo(freeAt + 1); e.preventDefault(); }
+});
 document.getElementById("free-reset").addEventListener("click", resetFree);
 resetFree();
 
@@ -216,7 +364,17 @@ const els = {
 };
 
 let idx = 0, solved = false, xp = 0, solvedSet = new Set(), hintLevel = 0;
-const puzzleBoard = new ChessBoard(els.board, { interactive: true, onMove: tryMove });
+let puzzleBoard = new ChessBoard(els.board, { interactive: true, onMove: tryMove });
+let puzzleFlipped = false;
+/* Black to move: turn the board round so Black's pieces are at the bottom */
+function ensurePuzzleBoard(black) {
+  if (puzzleFlipped === black) return;
+  puzzleFlipped = black;
+  const old = els.board, el = old.cloneNode(false);      // a fresh element, so the old board's handlers do not linger
+  old.replaceWith(el);
+  els.board = el;
+  puzzleBoard = new ChessBoard(el, { interactive: true, flipped: black, onMove: tryMove });
+}
 
 /* ---------- Leaderboard (sample players are made up) ---------- */
 const SAMPLE_PLAYERS = [
@@ -269,6 +427,7 @@ function loadPuzzle(i) {
   idx = i % PUZZLES.length;
   const p = PUZZLES[idx];
   solved = false; hintLevel = 0;
+  ensurePuzzleBoard(p.fen.split(" ")[1] === "b");
   puzzleBoard.setPosition(p.fen);
   puzzleBoard.setInteractive(true);
   els.title.textContent = "Puzzle " + (idx + 1) + ": " + p.title;

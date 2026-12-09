@@ -145,6 +145,8 @@
         const r = F ? 7 - dr : dr, c = F ? 7 - dc : dc;
         const s = document.createElement("div");
         s.className = "sq " + ((r + c) % 2 === 0 ? "light" : "dark");
+        if (dc === 0) { const t = document.createElement("span"); t.className = "co rank"; t.textContent = String(8 - r); s.append(t); }
+        if (dr === 7) { const t = document.createElement("span"); t.className = "co file"; t.textContent = "abcdefgh"[c]; s.append(t); }
         el.append(s);
         this.sqEls[nameOf(r, c)] = s;
       }

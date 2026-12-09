@@ -66,7 +66,17 @@ els.xp.textContent = xp;
 
 /* ---------- Lesson flow ---------- */
 let stepIdx = 0, solved = false, hintLevel = 0, usedHint = false;
-const board = new ChessBoard(els.board, { interactive: true, onMove: tryMove });
+let board = new ChessBoard(els.board, { interactive: true, onMove: tryMove });
+let boardFlipped = false;
+/* Black to move: turn the board round so Black's pieces are at the bottom */
+function ensureBoard(black) {
+  if (boardFlipped === black) return;
+  boardFlipped = black;
+  const old = els.board, el = old.cloneNode(false);      // a fresh element, so the old board's handlers do not linger
+  old.replaceWith(el);
+  els.board = el;
+  board = new ChessBoard(el, { interactive: true, flipped: black, onMove: tryMove });
+}
 
 function updateProgress() {
   const n = doneSteps.length;
@@ -78,6 +88,7 @@ function loadStep(i) {
   stepIdx = i;
   const s = STEPS[i];
   solved = false; hintLevel = 0; usedHint = false;
+  ensureBoard(s.fen.split(" ")[1] === "b");
   board.setPosition(s.fen);
   board.setInteractive(true);
   els.stepTitle.textContent = s.title;
