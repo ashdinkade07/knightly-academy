@@ -45,8 +45,6 @@
     clack(c, at, 0.05, 700 * pitch, vol * 0.35);                // soft body of the hit
   }
   const SOUNDS = {
-    move: c => { thock(c, 0, 0.8, 1); },
-    capture: c => { thock(c, 0, 1.15, 0.9); thock(c, 0.04, 0.9, 0.75); },
     castle: c => { thock(c, 0, 0.8, 1); thock(c, 0.13, 0.9, 0.9); },
     promote: c => { thock(c, 0, 0.8, 1); [659, 880, 1175].forEach((f, i) => tone(c, f, 0.08 + i * 0.07, 0.14, "triangle", 0.1)); },
     check: c => { thock(c, 0, 0.9, 1); tone(c, 988, 0.05, 0.1, "square", 0.045); tone(c, 988, 0.15, 0.12, "square", 0.045); },
@@ -67,6 +65,8 @@
   const clips = {};          // name -> array of Audio players, or null when no file could be loaded
   const turn = {};
   function candidates(name) {
+    if (name === "castle" || name === "promote")   // their own clip if you have one, else the normal move clip
+      return ["sounds/my-sounds/" + name + ".mp3"].concat(candidates("move"));
     const f = FILES[name];
     const alt = { move: ["move-self", "move-opponent"], capture: ["capture"], castle: ["castle"], promote: ["promote"],
                   check: ["move-check"], mate: ["game-end", "checkmate"], correct: ["notify"], win: ["game-win", "game-end"] }[name] || [];
