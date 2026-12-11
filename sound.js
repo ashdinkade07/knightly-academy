@@ -62,7 +62,10 @@
                   mate: "Checkmate", correct: "Confirmation", win: "Victory" };
   /* for each sound, the first file that loads wins: your own clip in sounds/my-sounds/
      (Name.mp3 or chesscom-<event>.mp3), then the bundled Lichess clip */
-  const clips = {};
+  /* Every clip is loaded as soon as the page opens, so the first move sounds exactly like the rest.
+     Each sound keeps a few ready-made players and rotates through them (no cloning, no delay). */
+  const clips = {};          // name -> array of Audio players, or null when no file could be loaded
+  const turn = {};
   function candidates(name) {
     const f = FILES[name];
     const alt = { move: ["move-self", "move-opponent"], capture: ["capture"], castle: ["castle"], promote: ["promote"],
@@ -70,28 +73,34 @@
     return ["sounds/my-sounds/" + f + ".mp3", "sounds/my-sounds/chesscom-" + name + ".mp3"]
       .concat(alt.map(a => "sounds/my-sounds/" + a + ".mp3"), ["sounds/" + f + ".mp3"]);
   }
-  function clip(name) {
-    if (!(name in FILES) || typeof Audio === "undefined") return null;
-    if (clips[name] === undefined) {
-      const list = candidates(name).slice();
-      const load = () => {
-        if (!list.length) { clips[name] = null; return; }
-        const a = new Audio(list.shift() + "?v=1");
-        a.preload = "auto"; a.volume = 0.8;
-        a.addEventListener("error", load);
-        clips[name] = a;
-      };
-      load();
-    }
-    return clips[name];
+  function preload(name) {
+    if (typeof Audio === "undefined") return;
+    const list = candidates(name).slice();
+    const tryNext = () => {
+      if (!list.length) { clips[name] = null; return; }
+      const src = list.shift() + "?v=2", probe = new Audio(src);
+      probe.preload = "auto"; probe.volume = 0.8;
+      probe.addEventListener("error", tryNext, { once: true });
+      probe.addEventListener("canplaythrough", () => {
+        const more = [1, 2].map(() => { const a = new Audio(src); a.preload = "auto"; a.volume = 0.8; return a; });
+        clips[name] = [probe].concat(more);
+      }, { once: true });
+      probe.load();
+    };
+    tryNext();
   }
+  Object.keys(FILES).forEach(preload);
+
   function play(name) {
     if (muted) return;
-    const a = clip(name);
-    if (a) {
-      try { const n = a.cloneNode(); n.volume = a.volume; const p = n.play(); if (p && p.catch) p.catch(() => synth(name)); return; } catch (e) {}
+    const players = clips[name];
+    if (players) {
+      const i = turn[name] = ((turn[name] || 0) + 1) % players.length, a = players[i];
+      try { a.currentTime = 0; const p = a.play(); if (p && p.catch) p.catch(() => {}); } catch (e) {}
+      return;
     }
-    synth(name);
+    if (clips[name] === null || !(name in FILES)) synth(name);   // no file at all: generated sound
+    /* a clip that is still loading stays silent rather than playing a different-sounding stand-in */
   }
   function synth(name) {
     if (!SOUNDS[name]) return;
