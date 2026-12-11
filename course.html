@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Course - Knightly Academy</title>
   <meta name="description" content="Learn a chess opening chapter by chapter: read the idea, try it yourself, then take a quiz.">
-  <link rel="stylesheet" href="styles.css?v=34">
+  <link rel="stylesheet" href="styles.css?v=43">
 </head>
 <body>
   <header class="site-header">
@@ -129,15 +129,29 @@
 
     <section id="view-play" class="view" hidden>
       <button id="btn-to-chapter" class="btn btn-ghost btn-small back-link">&larr; Back</button>
-      <section class="stage" aria-labelledby="stage-title">
+      <section class="stage stage-dark" aria-labelledby="stage-title">
         <header class="stage-head">
-          <span id="mode-pill" class="mode-pill">Learn</span>
-          <h2 id="stage-title"></h2>
-          <div id="stage-meta" class="stage-meta" aria-live="polite"></div>
+          <span class="cv-art stage-art" aria-hidden="true"><span id="stage-art"></span></span>
+          <div class="stage-titles">
+            <h2 id="stage-course" class="stage-course"></h2>
+            <p class="stage-chapter"><span id="stage-chnum" class="stage-chnum"></span><strong id="stage-title"></strong></p>
+          </div>
         </header>
+        <div class="stage-banner">
+          <svg viewBox="0 0 24 24" aria-hidden="true" class="banner-ico"><path d="M3 5.5C5.5 4 9 4.2 12 6c3-1.8 6.5-2 9-.5V19c-2.5-1.5-6-1.3-9 .5-3-1.8-6.5-2-9-.5z" fill="currentColor"/></svg>
+          <span id="mode-pill" class="mode-pill">Learn</span>
+          <div id="stage-meta" class="stage-meta" aria-live="polite"></div>
+        </div>
+        <div id="stage-steps" class="stage-steps" aria-hidden="true"></div>
         <div class="stage-body">
           <div class="board-stack"><div id="board-col" class="board-col"><div id="board" class="board" role="application" aria-label="Lesson board"></div></div></div>
           <div class="coach">
+            <div class="coach-nav" role="group" aria-label="Move through the moves">
+              <button id="nav-first" class="nav-btn" type="button" aria-label="Go to the start"><svg viewBox="0 0 24 24"><path d="M6 5v14M18 5l-9 7 9 7z" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+              <button id="nav-prev" class="nav-btn" type="button" aria-label="Previous move"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+              <button id="nav-next" class="nav-btn" type="button" aria-label="Next move"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+              <button id="nav-last" class="nav-btn" type="button" aria-label="Go to the latest move"><svg viewBox="0 0 24 24"><path d="M18 5v14M6 5l9 7-9 7z" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+            </div>
             <div class="coach-bubble"><span class="coach-avatar" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M9 27h15v-3H9zM11 22h11l-1-7c2-1 3-3 3-5 0-3-3-6-7-6-2 0-3 1-4 2l-3 3 1 2 3-1-2 5z" fill="currentColor"/></svg></span><p id="coach-text" class="coach-text"></p></div>
             <p id="coach-sub" class="coach-sub" role="status" aria-live="polite"></p>
             <div id="result" class="result" hidden>
@@ -170,13 +184,13 @@
     /* Load only the course named in the address, for example course.html?c=vienna */
     (function () {
       var id = (new URLSearchParams(location.search).get("c") || "london").replace(/[^a-z0-9-]/g, "");
-      document.write('<script src="course-' + id + '.js?v=21"><\/script>');
+      document.write('<script src="course-' + id + '.js?v=22"><\/script>');
     })();
   </script>
   <script src="srs.js?v=1"></script>
   <script src="progress.js?v=14"></script>
   <script src="eval.js?v=3"></script>
-  <script src="history.js?v=2"></script>
-  <script src="course.js?v=22"></script>
+  <script src="history.js?v=3"></script>
+  <script src="course.js?v=26"></script>
 </body>
 </html>

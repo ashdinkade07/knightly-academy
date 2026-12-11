@@ -30,16 +30,18 @@
     return (canBack, canFwd) => { b.disabled = !canBack; f.disabled = !canFwd; };
   }
 
-  function attach(board, backBtn, fwdBtn) {
+  function attach(board, backBtn, fwdBtn, firstBtn, lastBtn) {
     const origSet = board.setPosition, origMove = board.move, origInter = board.setInteractive;
     const h = { entries: [], at: -1, viewing: false, wantInteractive: !!board.interactive, board: board };
     const snap = () => ({ fen: fenOf(board), last: board.last ? { from: board.last.from, to: board.last.to } : null });
     const stack = board.el.closest(".board-stack");
-    const setBar = stack ? mountBar(stack, () => h.back(), () => h.fwd()) : null;
+    const setBar = stack && !backBtn ? mountBar(stack, () => h.back(), () => h.fwd()) : null;
     const update = () => {
       const canBack = h.at > 0, canFwd = h.at < h.entries.length - 1;
       if (backBtn) backBtn.disabled = !canBack;
       if (fwdBtn) fwdBtn.disabled = !canFwd;
+      if (firstBtn) firstBtn.disabled = !canBack;
+      if (lastBtn) lastBtn.disabled = !canFwd;
       if (setBar) setBar(canBack, canFwd);
     };
     function show(i) {
@@ -72,6 +74,9 @@
     };
     h.back = () => show(h.at - 1);
     h.fwd = () => show(h.at + 1);
+    h.first = () => show(0); h.last = () => show(h.entries.length - 1);
+    if (firstBtn) firstBtn.onclick = h.first;
+    if (lastBtn) lastBtn.onclick = h.last;
     if (backBtn) backBtn.onclick = h.back;
     if (fwdBtn) fwdBtn.onclick = h.fwd;
     current = h;

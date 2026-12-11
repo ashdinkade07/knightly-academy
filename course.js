@@ -77,13 +77,14 @@
   let shown = { line: null, n: 0 };
 
   /* Which side the student plays. White moves are at even plies, Black moves at odd plies. */
+  let stageArt = "";
   const SIDE = DATA.side === "black" ? 1 : 0;
   const ME = SIDE ? "Black" : "White", OPP = SIDE ? "White" : "Black";
   const mine = p => p % 2 === SIDE;
   const board = new ChessBoard($("board"), { interactive: false, flipTurn: true, flipped: !!SIDE, onMove: tryMove });
   /* engine evaluation bar (eval.js, Lichess cloud evaluation) */
   if (globalThis.KnightlyEval && $("board-col")) KnightlyEval.attachBar(board, $("board-col"), $("btn-eval"));
-  if (globalThis.KnightlyHistory) KnightlyHistory.attach(board);
+  if (globalThis.KnightlyHistory) KnightlyHistory.attach(board, $("nav-prev"), $("nav-next"), $("nav-first"), $("nav-last"));
 
   const item = () => curItem;
   const moveNo = i => Math.floor(i / 2) + 1;
@@ -195,6 +196,26 @@
     pill.textContent = label;
     pill.className = "mode-pill " + kind;
     $("stage-title").textContent = title;
+    const it = curItem;
+    $("stage-chnum").textContent = it && it.ci != null ? "Chapter " + (it.ci + 1) : "";
+    $("stage-course").textContent = DATA.title;
+    $("stage-art").textContent = stageArt;
+    if (!(label === "Learn" || label === "Skill")) setSteps(0, 0);
+  }
+
+  /* the row of segments under the banner: one per step, filled up to the current one */
+  function setSteps(total, at) {
+    const el = $("stage-steps");
+    el.textContent = "";
+    el.hidden = !total;
+    if (!total) return;
+    const n = Math.min(total, 24);
+    for (let i = 0; i < n; i++) {
+      const seg = document.createElement("i");
+      const pos = Math.floor(i * total / n);
+      seg.className = pos < at ? "seg-done" : pos === at || (i === n - 1 && at >= total - 1) ? "seg-now" : "";
+      el.append(seg);
+    }
   }
 
   /* Show or hide the action buttons */
@@ -252,7 +273,7 @@
         const at = l.findIndex(x => x.san === label);
         label = (Math.floor(at / 2) + 1) + (SIDE ? "..." : ".") + label;
       }
-      art.textContent = label;
+      art.textContent = label; stageArt = label;
     }
   }
   $("course-side").textContent = ME + " opening";
@@ -318,6 +339,7 @@
   let view = "home", chapterIdx = 0;
   function showView(v) {
     view = v;
+    if (document.body && document.body.classList) document.body.classList.toggle("playing", v === "play");
     $("view-home").hidden = v !== "home";
     $("view-chapter").hidden = v !== "chapter";
     $("view-play").hidden = v !== "play";
@@ -609,9 +631,9 @@
     setText(s.text, "", "");
     $("moves-line").textContent = "";
     const metaParts = s.branch ? [{ text: "Branch: " + s.branch, cls: "branch" }] : [];
-    if (st.slides.length <= 8) metaParts.push.apply(metaParts, dots(st.slides.length, slideIdx));
     metaParts.push({ text: "Step " + (slideIdx + 1) + " of " + st.slides.length, cls: "meta-text" });
     setMeta(metaParts);
+    setSteps(st.slides.length, slideIdx);
     const back = { label: "Back", disabled: slideIdx === 0, run: () => { slideIdx--; renderSlide(); } };
     if (learnMove) {
       setButtons({ back: back, hint: { label: "Hint" } });
