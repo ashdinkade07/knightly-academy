@@ -544,7 +544,7 @@
   }
   if (KP) showStreak(KP.streakInfo());
   /* Returns a short note for the result card when this is the first practice of the day */
-  function practised() {
+  function practiced() {
     if (!KP) return "";
     const before = KP.streakInfo(), info = KP.recordPractice();
     showStreak(info);
@@ -570,7 +570,7 @@
     const nx = idx === -1 ? null : ITEMS[idx + 1];
     if (!nx) return null;
     let label;
-    if (nx.type === "skill") label = "Practise it";
+    if (nx.type === "skill") label = "Practice it";
     else if (nx.type === "quiz") label = "Take the chapter test";
     else label = nx.ci !== curItem.ci ? "Start next chapter" : "Next study";
     return { item: nx, label: label };
@@ -801,7 +801,7 @@
     const nx = nextStep();
     setMode("Learned", "Study " + (it.si + 1) + ": " + it.study.title, "done");
     setText("You have learned this branch. Next, play it from memory in the skill step.", "", "");
-    showResult(first ? "+" + LEARN_XP + " XP" : "Study complete", nx ? "Up next: " + (nx.item.type === "skill" ? "practise this study." : nx.item.type === "quiz" ? "your chapter test." : "the next study.") : "You finished the whole course!");
+    showResult(first ? "+" + LEARN_XP + " XP" : "Study complete", nx ? "Up next: " + (nx.item.type === "skill" ? "practice this study." : nx.item.type === "quiz" ? "your chapter test." : "the next study.") : "You finished the whole course!");
     setMeta([{ text: "Study complete", cls: "meta-text" }]);
     setButtons(endButtons(nx, { restart: { label: "Study again" } }));
   }
@@ -819,7 +819,7 @@
     const nx = nextStep();
     setMode("Skill complete", "Study " + (it.si + 1) + ": " + it.study.title, "done");
     setText("Well done. You played every variation in this branch.", "", "");
-    const streakNote = practised();
+    const streakNote = practiced();
     showResult(first ? "+" + gained + " XP" : "Skill complete", (nx ? "Up next: " + (nx.item.type === "quiz" ? "your chapter test." : "the next study.") : "You finished the whole course!") + streakNote);
     setMeta([{ text: "Skill complete", cls: "meta-text" }]);
     setButtons(endButtons(nx, { restart: { label: "Play again" } }));
@@ -924,6 +924,9 @@
 
   function finishQuestion() {
     const t = token;
+    const done = quiz.queue[quiz.qi];
+    /* a Drill shuffle line counts for the review schedule: clean run = later review, a miss = sooner */
+    if (globalThis.KnightlySRS && curItem && curItem.virtual && done && done.kind === "line") KnightlySRS.grade(DATA.id, KnightlySRS.lineKey(done.v.line), !done.missed);
     quiz.qi++;
     if (quiz.qi >= quiz.queue.length) { passQuiz(); return; }
     const upcoming = quiz.queue[quiz.qi];
@@ -958,7 +961,7 @@
     const nx = virtual ? null : nextStep();
     setMode(virtual ? "Drill complete" : "Test passed", it.quiz.title, "done");
     setText(virtual ? "Drill finished." : "You passed the chapter test.", "Hearts left: " + quiz.hearts + " of " + HEARTS + ".", "good");
-    const streakNote = practised();
+    const streakNote = practiced();
     showResult("★".repeat(stars) + (first ? "  +" + (virtual ? DRILL_XP : QUIZ_XP) + " XP" : ""), (virtual ? "Shuffle again for a new set of variations." : (nx ? "Next chapter: " + nx.item.chapter.title + "." : "You finished the whole course!")) + streakNote);
     setMeta([{ text: "★".repeat(stars), cls: "stars" }]);
     setButtons({
@@ -980,7 +983,7 @@
     studies.forEach(st => st.runs.forEach(r => pool.push({ title: r.title, prelude: r.prelude, line: r.line })));
     openItem({ type: "quiz", virtual: true, id: "drill", ci: chapterIdx, chapter: null,
       quiz: { title: "Drill shuffle", count: DRILL_LEN, pool: pool,
-              intro: "Random variations from " + (learned.length ? "the studies you have practised." : "the whole course.") } });
+              intro: "Random variations from " + (learned.length ? "the studies you have practiced." : "the whole course.") } });
   }
 
   $("btn-continue").addEventListener("click", () => { openItem(ITEMS.find(i => i.id === $("btn-continue").dataset.target) || ITEMS[0]); });

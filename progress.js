@@ -59,8 +59,10 @@
     const skillsDone = st.skills.filter(x => done.has(x)).length;
     if (!skillsDone) return null;
     const complete = nDone === st.ids.length;
+    const pool = drillPool(D, saved);
+    if (globalThis.KnightlySRS) KnightlySRS.seed(id, pool);          // lines you can drill are put on the review schedule
     return { complete: complete, pct: Math.round(nDone / st.ids.length * 100), skillsDone: skillsDone, skillsTotal: st.skills.length,
-             lines: drillPool(D, saved).length };
+             lines: pool.length };
   }
 
   /* Lines open for drilling: the whole course once finished, otherwise the studies whose Skill step is passed */
@@ -77,7 +79,7 @@
 
   /* ----- Daily streak -----
      A day counts once you finish any drill, Skill step or chapter test.
-     The streak is the run of days in a row ending today, or ending yesterday if you have not practised yet today. */
+     The streak is the run of days in a row ending today, or ending yesterday if you have not practiced yet today. */
   const STREAK_KEY = "knightly-streak";
   function dayKey(d) {
     d = d || new Date();
@@ -127,13 +129,13 @@
 
   /* ----- Streak badges: earned for good once the best streak reaches the milestone ----- */
   const STREAK_BADGES = [
-    { id: "streak3", days: 3, name: "Warming Up", tier: "bronze", desc: "Practise 3 days in a row" },
-    { id: "streak7", days: 7, name: "Week Warrior", tier: "bronze", desc: "Practise 7 days in a row" },
-    { id: "streak14", days: 14, name: "Fortnight Focus", tier: "silver", desc: "Practise 14 days in a row" },
-    { id: "streak30", days: 30, name: "Monthly Master", tier: "silver", desc: "Practise 30 days in a row" },
-    { id: "streak60", days: 60, name: "Iron Habit", tier: "gold", desc: "Practise 60 days in a row" },
-    { id: "streak100", days: 100, name: "Centurion", tier: "gold", desc: "Practise 100 days in a row" },
-    { id: "streak365", days: 365, name: "Year of Chess", tier: "diamond", desc: "Practise every day for a year" }
+    { id: "streak3", days: 3, name: "Warming Up", tier: "bronze", desc: "Practice 3 days in a row" },
+    { id: "streak7", days: 7, name: "Week Warrior", tier: "bronze", desc: "Practice 7 days in a row" },
+    { id: "streak14", days: 14, name: "Fortnight Focus", tier: "silver", desc: "Practice 14 days in a row" },
+    { id: "streak30", days: 30, name: "Monthly Master", tier: "silver", desc: "Practice 30 days in a row" },
+    { id: "streak60", days: 60, name: "Iron Habit", tier: "gold", desc: "Practice 60 days in a row" },
+    { id: "streak100", days: 100, name: "Centurion", tier: "gold", desc: "Practice 100 days in a row" },
+    { id: "streak365", days: 365, name: "Year of Chess", tier: "diamond", desc: "Practice every day for a year" }
   ];
   function streakBadges(now) {
     const data = readStreakData(), info = streakInfo(now);

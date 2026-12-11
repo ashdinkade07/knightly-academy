@@ -73,7 +73,7 @@ D.chapters.forEach((ch,ci)=>{
     }
     ok(txt("mode-pill")==="Learned","learn done "+st.id+" got "+txt("mode-pill"));
     xpExpected+=15;ok(xp()===xpExpected,"xp after learn "+st.id+" "+xp()+" vs "+xpExpected);
-    ok(txt("btn-primary")==="Practise it","next is skill");
+    ok(txt("btn-primary")==="Practice it","next is skill");
     click("btn-primary");
     // skill
     ok(txt("mode-pill")==="Skill","skill mode "+st.id);

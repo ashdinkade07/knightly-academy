@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Course - Knightly Academy</title>
   <meta name="description" content="Learn a chess opening chapter by chapter: read the idea, try it yourself, then take a quiz.">
-  <link rel="stylesheet" href="styles.css?v=32">
+  <link rel="stylesheet" href="styles.css?v=34">
 </head>
 <body>
   <header class="site-header">
@@ -59,7 +59,7 @@
           <div class="side-card">
             <span class="side-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M16 3h5v5M4 20 21 3M21 16v5h-5M15 15l6 6M4 4l5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
             <h2>Drill this opening</h2>
-            <p>Random variations from the studies you have practised, in random order.</p>
+            <p>Random variations from the studies you have practiced, in random order.</p>
             <button id="btn-drill" class="btn">Drill shuffle</button>
           </div>
           <div id="source-card" class="side-card" hidden>
@@ -164,17 +164,19 @@
   </footer>
 
   <script src="pieces.js?v=8"></script>
-  <script src="board.js?v=2"></script>
+  <script src="sound.js?v=6"></script>
+  <script src="board.js?v=3"></script>
   <script>
     /* Load only the course named in the address, for example course.html?c=vienna */
     (function () {
       var id = (new URLSearchParams(location.search).get("c") || "london").replace(/[^a-z0-9-]/g, "");
-      document.write('<script src="course-' + id + '.js?v=19"><\/script>');
+      document.write('<script src="course-' + id + '.js?v=21"><\/script>');
     })();
   </script>
-  <script src="progress.js?v=12"></script>
+  <script src="srs.js?v=1"></script>
+  <script src="progress.js?v=14"></script>
   <script src="eval.js?v=3"></script>
   <script src="history.js?v=2"></script>
-  <script src="course.js?v=20"></script>
+  <script src="course.js?v=22"></script>
 </body>
 </html>

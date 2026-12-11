@@ -16,3 +16,6 @@ tools/data/tablebase-cache.json
 tools/data/engine-cache.json
 tools/data/puzzles.json
 tools/data/puzzle-engine-cache.json
+
+# personal sound clips (not shared)
+sounds/my-sounds/

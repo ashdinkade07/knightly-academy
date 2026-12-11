@@ -334,6 +334,11 @@
     this.selected = null; this.legal = [];
     if (this.opts.flipTurn) this.turn = this.turn === "w" ? "b" : "w";
     this.refresh();
+    if (typeof KnightlySound !== "undefined") {
+      const st = this.status(), promoted = isPromotion(piece, b.r);
+      KnightlySound.play(st.over === "checkmate" ? "mate" : st.check ? "check" : promoted ? "promote"
+        : (t === "k" && Math.abs(b.c - a.c) === 2) ? "castle" : captured ? "capture" : "move");
+    }
     if (this.opts.onChange) this.opts.onChange({ from: from, to: to, promo: promo || null });
   };
 
@@ -387,6 +392,7 @@
     const ok = this.opts.onMove ? this.opts.onMove(from, to, promo) : true;
     if (ok === false) {
       this.cancelMove(from);
+      if (typeof KnightlySound !== "undefined") KnightlySound.play("wrong");
       this.marks.wrong = to;
       this.refresh();
       setTimeout(() => { if (this.marks.wrong === to) { this.marks.wrong = null; this.refresh(); } }, 600);

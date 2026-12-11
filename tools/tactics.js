@@ -212,7 +212,7 @@ module.exports = {
   },
   "time-management": {
     id: "time-management", title: "Time Management", level: "Advanced",
-    blurb: "Practise finding tactics fast, with advice on spending your clock.",
+    blurb: "Practice finding tactics fast, with advice on spending your clock.",
     intro: "Good time management is mostly about not wasting time on easy moves so you have it for the hard ones. Spend seconds on obvious recaptures and short tactics, and minutes on the critical positions. These puzzles are short on purpose: try to solve each one in well under a minute.",
     chapters: [
       { theme: "oneMove", rating: [800, 1300], count: 3, title: "Seconds, not minutes", intro: "One accurate move wins. If you see it, play it: do not spend time on a move that is clearly best. If you do not see it in 20 seconds, press Hint and learn the pattern." },

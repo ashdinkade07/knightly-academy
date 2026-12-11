@@ -11,8 +11,16 @@
   const HEARTS = 3, XP_PER_LINE = 2, MIN_XP = 10;
   const MIX_KEY = "knightly-mixed-drills";
   const params = new URLSearchParams(location.search);
-  const IDS = (params.get("c") || "").split(",").map(s => s.trim()).filter(s => /^[a-z0-9-]+$/.test(s));
+  const dueAt = {};                                              // "course|line" -> due time (review mode)
+  let IDS = (params.get("c") || "").split(",").map(s => s.trim()).filter(s => /^[a-z0-9-]+$/.test(s));
+  if (params.get("due") === "1" && globalThis.KnightlySRS) {
+    KnightlySRS.dueList().forEach(x => { dueAt[x.course + "|" + x.key] = x.due; });
+    IDS = Array.from(new Set(KnightlySRS.dueList().map(x => x.course))).filter(s => /^[a-z0-9-]+$/.test(s));
+  }
   const COUNT = Math.max(3, Math.min(30, parseInt(params.get("n"), 10) || 10));
+  const SRS = globalThis.KnightlySRS;
+  const DUE_MODE = params.get("due") === "1" && !!SRS;          // review the lines the schedule says are due
+
 
   const split = m => ({ from: m.slice(0, 2), to: m.slice(2, 4), promo: m[4] || null });
   const moveNo = i => Math.floor(i / 2) + 1;
@@ -88,12 +96,19 @@
     const loaded = await Promise.all(IDS.map(async id => {
       const D = await KP.loadCourseData(id);
       if (!D) return null;
-      const pool = KP.drillPool(D, KP.readSaved(id));
+      let pool = KP.drillPool(D, KP.readSaved(id));
+      if (DUE_MODE) pool = pool.filter(v => dueAt[id + "|" + SRS.lineKey(v.line)] != null);
       return pool.length ? { id: id, title: D.title, black: D.side === "black", pool: pool } : null;
     }));
     courses = loaded.filter(Boolean);
     ensureBoard(false);
     board.setPosition(START_FEN);
+    if (courses.length < 1 && DUE_MODE) {
+      const st = SRS.stats();
+      setText("Nothing is due for review right now.", st.next ? "Your next review is " + SRS.when(st.next) + "." : "Finish a Skill step in a course and its lines will join your schedule.", "info");
+      setButtons({ primary: toPractice });
+      return;
+    }
     if (courses.length < 1) {
       setText("There is nothing to drill here yet.", "Pick courses on the Practice page. A course joins the mix once you have passed at least one Skill step in it.", "info");
       setButtons({ primary: toPractice });
@@ -107,10 +122,10 @@
     $("line-info").hidden = true;
     $("moves-line").textContent = "";
     const total = courses.reduce((a, c) => a + c.pool.length, 0), n = Math.min(COUNT, total);
-    $("stage-title").textContent = courses.length > 1 ? "Mixed drill: " + courses.length + " courses" : "Drill: " + courses[0].title;
+    $("stage-title").textContent = DUE_MODE ? "Review: lines due today" : courses.length > 1 ? "Mixed drill: " + courses.length + " courses" : "Drill: " + courses[0].title;
     setMeta([{ text: hearts(HEARTS), cls: "hearts", label: HEARTS + " hearts" }, { text: "Pool of " + total + " lines", cls: "meta-text" }]);
     const sides = new Set(courses.map(c => c.black));
-    setText("You will play " + n + " random lines" + (courses.length > 1 ? ", mixed from these courses:" : "."),
+    setText(DUE_MODE ? "You will review " + n + (n === 1 ? " line" : " lines") + " that " + (n === 1 ? "is" : "are") + " due, the most overdue first." : "You will play " + n + " random lines" + (courses.length > 1 ? ", mixed from these courses:" : "."),
       (sides.size > 1 ? "The board turns round to the side you play in each line. " : "") +
       "No hints and three hearts: each wrong move costs one. Any move you miss comes back at the end.", "");
     const ul = $("mix-list");
@@ -130,6 +145,11 @@
   /* Take lines round-robin so every course gets a turn, in a fresh random order each round,
      and avoid two lines from the same course in a row where possible. */
   function pickLines() {
+    if (DUE_MODE) {                                   // most overdue first
+      const all = [];
+      courses.forEach(c => c.pool.forEach(v => all.push({ course: c, v: v, due: dueAt[c.id + "|" + SRS.lineKey(v.line)] })));
+      return all.sort((a, b) => a.due - b.due).slice(0, COUNT).map(x => ({ course: x.course, v: x.v }));
+    }
     const queues = courses.map(c => ({ c: c, q: shuffle(c.pool) }));
     const picks = [];
     while (picks.length < COUNT && queues.some(x => x.q.length)) {
@@ -244,9 +264,11 @@
     return false;
   }
 
+  function gradeLine(q, ok) { if (SRS && q && q.kind === "line") SRS.grade(q.course.id, SRS.lineKey(q.v.line), ok); }
   function finishQuestion() {
     const t = token;
     board.setInteractive(false);
+    gradeLine(drill.queue[drill.qi], !drill.queue[drill.qi].missed);
     drill.qi++;
     if (drill.qi >= drill.queue.length) { pass(); return; }
     const up = drill.queue[drill.qi];
@@ -257,6 +279,7 @@
   }
 
   function fail() {
+    gradeLine(drill.queue[drill.qi], false);
     active = false; token++;
     board.setInteractive(false);
     setText("You are out of hearts.", "Go back over the courses that tripped you up, then try again. You will get new random lines.", "bad");

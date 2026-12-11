@@ -1,0 +1,25 @@
+/* Idea notes for the Scotch Game (White). See italian.js for how these are used. */
+module.exports = {
+  "e4 e5 Nf3 Nc6 d4": "Open the centre at once. Instead of building slowly, you hit the e5 pawn and open lines for your pieces before Black has finished developing.",
+  "e4 e5 Nf3 Nc6 d4 exd4": "Black takes the pawn. If Black does not, you can take on e5 and keep a good pawn structure, so taking is the natural move.",
+  "e4 e5 Nf3 Nc6 d4 exd4 Nxd4": "Recapture with the knight. It lands on a strong central square, attacks the knight on c6 and keeps all your pieces active.",
+  "e4 e5 Nf3 Nc6 d4 exd4 Nxd4 Nxd4": "Black trades knights. You can recapture with the queen, which puts it in the centre, but you will have to watch for moves that attack it.",
+  "e4 e5 Nf3 Nc6 d4 exd4 Nxd4 Nxd4 Qxd4": "Recapture with the queen. It is on a powerful central square, but Black will try to chase it with ...Nf6 or ...Bc5, so you must know where it goes next.",
+  "e4 e5 Nf3 Nc6 d4 exd4 Nxd4 Nxd4 Qxd4 d6": "Black plays a solid ...d6, which defends e5 and frees the bishop. It is a quiet answer, so you can just keep developing.",
+  "e4 e5 Nf3 Nc6 d4 exd4 Nxd4 Nxd4 Qxd4 d6 Nc3": "Develop the knight and support the e4 pawn. It adds pressure to the centre, and it prepares Bd2 or Be3 later.",
+  "e4 e5 Nf3 Nc6 d4 exd4 Nxd4 Bc5": "Black attacks the knight on d4 and eyes f2. This is the Classical Variation, and it is the most common reply.",
+  "e4 e5 Nf3 Nc6 d4 exd4 Nxd4 Bc5 Be3": "Defend the knight and develop the bishop. It is a calm move that keeps your structure and prepares to castle.",
+  "e4 e5 Nf3 Nc6 d4 exd4 Nxd4 Bc5 Be3 Qf6": "Black piles up on d4 and on f2, hoping to win material. You need to answer precisely.",
+  "e4 e5 Nf3 Nc6 d4 exd4 Nxd4 Bc5 Be3 Qf6 c3": "Support the knight with a pawn. It cannot be pinned or taken so easily now, and it gets your pieces out of trouble.",
+  "e4 e5 Nf3 Nc6 d4 exd4 Nxd4 Bc5 Be3 Qf6 c3 Nge7": "Black develops the knight to e7. It avoids blocking the queen's diagonal, and the knight is ready to support Black's play.",
+  "e4 e5 Nf3 Nc6 d4 exd4 Nxd4 Bc5 Be3 Qf6 c3 Nge7 Bc4": "Develop the bishop to c4, where it eyes f7. Now your pieces all work together, and you can castle next.",
+  "e4 e5 Nf3 Nc6 d4 exd4 Nxd4 Bc5 Be3 Qf6 c3 Nge7 Bc4 O-O": "Black castles. Your structure is healthy, so you can castle too and continue to build up.",
+  "e4 e5 Nf3 Nc6 d4 exd4 Nxd4 Bc5 Be3 Qf6 c3 Nge7 Bc4 O-O O-O": "Castle and your king is safe too. The position is balanced, and you have the better structure.",
+  "e4 e5 Nf3 Nc6 d4 exd4 Nxd4 Bc5 Be3 Qf6 c3 Nge7 Bc4 Ne5": "Black jumps to e5 and attacks the bishop. Retreat to a safe square and keep your pieces coordinated.",
+  "e4 e5 Nf3 Nc6 d4 exd4 Nxd4 Nf6": "Black develops and attacks the e4 pawn. It is a common reply, and you have a simple answer in trading on c6.",
+  "e4 e5 Nf3 Nc6 d4 exd4 Nxd4 Nf6 Nxc6": "Take on c6 first. It changes Black's pawn structure and removes the knight that defends e5.",
+  "e4 e5 Nf3 Nc6 d4 exd4 Nxd4 Nf6 Nxc6 bxc6": "Black recaptures with the b-pawn. That leaves doubled pawns on the c-file, but gives Black an open b-file and active pieces.",
+  "e4 e5 Nf3 Nc6 d4 exd4 Nxd4 Nf6 Nxc6 bxc6 e5": "Push e5 and attack the knight. Black has to move it, and you gain space. The pawn on e5 needs support, which is why the queen goes to e2 next.",
+  "e4 e5 Nf3 Nc6 d4 exd4 Nxd4 Nf6 Nxc6 bxc6 e5 Qe7": "Black attacks the e5 pawn with the queen, and the pawn also attacks the knight on f6. You need to protect e5 at once.",
+  "e4 e5 Nf3 Nc6 d4 exd4 Nxd4 Nf6 Nxc6 bxc6 e5 Qe7 Qe2": "Protect the pawn with the queen. It also puts your queen on the e-file, where it keeps an eye on the centre while you finish developing."
+};

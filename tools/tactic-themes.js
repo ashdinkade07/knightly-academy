@@ -156,7 +156,7 @@ module.exports = {
     intro: "These puzzles ask you to see several moves ahead. Break the line into steps: what does each forcing move change?" },
   short: { name: "Quick tactics", prompt: "Find the tactic quickly.", hint: "Short tactics are usually a capture, a check or a fork. Check each first.",
     def: "A short tactic wins in a couple of moves, so spotting it fast matters.",
-    intro: "These tactics are short. Practise recognising them fast: checks, captures, forks and loose pieces." },
+    intro: "These tactics are short. Practice recognising them fast: checks, captures, forks and loose pieces." },
   oneMove: { name: "One-move tactics", prompt: "Find the winning move.", hint: "Check every capture and every check.",
     def: "A one-move tactic wins with a single accurate move.",
     intro: "Many games are decided by a single move. Train yourself to check every capture and check on each turn." },

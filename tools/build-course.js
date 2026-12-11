@@ -125,6 +125,19 @@ function build(spec) {
     });
     Object.entries(norm(gameData.names)).forEach(([k, v]) => { if (!names[k]) names[k] = v; });
   }
+  /* Idea notes (tools/ideas/<id>.js): why each move is played. They go first, then the game numbers follow.
+     The spec's own notes win. */
+  const ideasFile = path.join(__dirname, "ideas", spec.id + ".js");
+  if (fs.existsSync(ideasFile)) {
+    const ownKeys = new Set(Object.keys(norm(spec.notes)));
+    Object.entries(norm(require(ideasFile))).forEach(([k, idea]) => {
+      if (ownKeys.has(k)) return;
+      const ws = k.split(" "), g = notes[k] || "";
+      const at = g.search(/ (Masters|Players) (play|choose) /);
+      const stats = mine(ws.length - 1) ? (at > 0 ? g.slice(at + 1) : "") : g;   // on the opponent's moves the whole game note is numbers
+      notes[k] = (idea + (stats ? " " + stats : "")).trim();
+    });
+  }
   let all = specLines(spec, gameData);
   /* resolve every leaf line */
   const lines = all.map((sans, i) => ({ sans: sans, mv: resolve(sans, spec.id + " line " + (i + 1)) }));
