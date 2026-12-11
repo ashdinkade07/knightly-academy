@@ -83,6 +83,7 @@
   const mine = p => p % 2 === SIDE;
   const board = new ChessBoard($("board"), { interactive: false, flipTurn: true, flipped: !!SIDE, onMove: tryMove });
   /* engine evaluation bar (eval.js, Lichess cloud evaluation) */
+  { const nav = document.querySelector ? document.querySelector(".coach-nav") : null; if (nav && $("btn-eval")) nav.append($("btn-eval")); }
   if (globalThis.KnightlyEval && $("board-col")) KnightlyEval.attachBar(board, $("board-col"), $("btn-eval"));
   if (globalThis.KnightlyHistory) KnightlyHistory.attach(board, $("nav-prev"), $("nav-next"), $("nav-first"), $("nav-last"));
 

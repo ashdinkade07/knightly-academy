@@ -15,7 +15,7 @@ module.exports = {
   "e4 e5 Nf3 Nc6 Bc4 Bc5 c3 Nf6 d4": "Strike with d4 now. Open the centre before Black has castled, and make Black decide how to meet the threat to the bishop on c5.",
   "e4 e5 Nf3 Nc6 Bc4 Bc5 c3 Nf6 d4 exd4": "Black takes the pawn. You can retake on d4 or play the sharper e5, which gains a tempo by hitting the knight.",
   "e4 e5 Nf3 Nc6 Bc4 Bc5 c3 Nf6 d4 exd4 e5": "Push e5 to attack the knight. Black has to move it, so you gain time and space. The pawn on e5 cramps Black, but it can become a target, so keep developing quickly.",
-  "e4 e5 Nf3 Nc6 Bc4 Bc5 c3 Nf6 d4 exd4 e5 d5": "Black hits back with ...d5, attacking your bishop and challenging your e5 pawn at once. This is the critical moment of the line, and you need an exact answer.",
+  "e4 e5 Nf3 Nc6 Bc4 Bc5 c3 Nf6 d4 exd4 e5 d5": "Black hits back with ...d5, attacking your bishop and fighting for the centre at once. This is the critical moment of the line, and you need an exact answer.",
   "e4 e5 Nf3 Nc6 Bc4 Bc5 c3 Nf6 d4 exd4 e5 d5 Bb5": "Move the bishop to b5. It pins the knight on c6 to the king along the open diagonal, so Black cannot simply ignore it, and it keeps the bishop active.",
   "e4 e5 Nf3 Nc6 Bc4 Bc5 c3 Nf6 d4 exd4 e5 d5 Bb5 Ne4": "Black puts the knight on e4. It is a strong central square and the knight eyes f2. Your job now is to rebuild your centre and chase it away.",
   "e4 e5 Nf3 Nc6 Bc4 Bc5 c3 Nf6 d4 exd4 e5 d5 Bb5 Ne4 cxd4": "Retake on d4 with the c-pawn. It rebuilds your pawn centre and attacks the bishop on c5, so Black has to answer a threat.",
@@ -24,10 +24,10 @@ module.exports = {
   "e4 e5 Nf3 Nc6 Bc4 Nf6 d4": "Hit the centre at once. Black's pieces are not ready yet, and opening the centre favours the side that is better developed.",
   "e4 e5 Nf3 Nc6 Bc4 Nf6 d4 exd4": "Black takes the pawn. Instead of recapturing, you can gain time by pushing e5, which attacks the knight.",
   "e4 e5 Nf3 Nc6 Bc4 Nf6 d4 exd4 e5": "Push e5 and attack the knight. It has to move, so you gain time. The cost is that the e5 pawn needs support later, so develop quickly.",
-  "e4 e5 Nf3 Nc6 Bc4 Nf6 d4 exd4 e5 d5": "Black plays ...d5, hitting your bishop and challenging the e5 pawn. This is Black's best way of fighting for the centre.",
-  "e4 e5 Nf3 Nc6 Bc4 Nf6 d4 exd4 e5 d5 Bb5": "Retreat with Bb5, pinning the knight on c6 against the king. It keeps the bishop active instead of losing time on a worse square.",
+  "e4 e5 Nf3 Nc6 Bc4 Nf6 d4 exd4 e5 d5": "Black plays ...d5, hitting your bishop and striking back at the centre. This is Black's main way of fighting for it.",
+  "e4 e5 Nf3 Nc6 Bc4 Nf6 d4 exd4 e5 d5 Bb5": "Retreat with Bb5, pinning the knight on c6 against the king. It keeps the bishop active instead of wasting a move on a worse square.",
   "e4 e5 Nf3 Nc6 Bc4 Nf6 d4 exd4 e5 d5 Bb5 Ne4": "Black plays ...Ne4. The knight is well placed in the centre, but it can become a target, so you take the d4 pawn back with your knight.",
-  "e4 e5 Nf3 Nc6 Bc4 Nf6 d4 exd4 e5 d5 Bb5 Ne4 Nxd4": "Win the pawn back with the knight. It lands on a strong central square, and now your bishop and your knight both press on the c6 knight.",
+  "e4 e5 Nf3 Nc6 Bc4 Nf6 d4 exd4 e5 d5 Bb5 Ne4 Nxd4": "Take the pawn back with the knight. It lands on a strong central square, and now your bishop and your knight both press on the c6 knight.",
   "e4 e5 Nf3 Nc6 Bc4 Nf6 d4 exd4 e5 d5 Bb5 Ne4 Nxd4 Bc5": "Black develops the bishop to c5 and hits your knight on d4. Make sure your knight is protected before you do anything else.",
   "e4 e5 Nf3 Nc6 Bc4 Nf6 d4 exd4 e5 d5 Bb5 Ne4 Nxd4 Bc5 Be3": "Defend the knight and develop the bishop in one move. If Black trades on d4, you recapture with the bishop and keep a healthy position."
 };

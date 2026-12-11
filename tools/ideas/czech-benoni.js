@@ -1,0 +1,27 @@
+/* Idea notes for the Czech Benoni (Black). */
+module.exports = {
+  "d4": "White takes the centre with the d-pawn and opens lines for the queen and the c1 bishop.",
+  "d4 Nf6": "Develop a knight first. It controls e4 and d5 and does not commit your pawns, so you can choose your setup after White shows what is coming.",
+  "d4 Nf6 c4": "White adds a second central pawn and gains space. You can now strike at the centre with a pawn of your own.",
+  "d4 Nf6 c4 c5": "Challenge the d4 pawn from the side. If White pushes d5, the centre closes and the game becomes a manoeuvring fight where each side has its own plan.",
+  "d4 Nf6 c4 c5 d5": "White gains space and cramps the centre. You can answer with ...e6, ...b5 or ...e5, and the quiet ...e5 leads to the Czech Benoni.",
+  "d4 Nf6 c4 c5 d5 e5": "The Czech Benoni. You close the centre and hold e5 with a pawn. The price is a passive dark-squared bishop and a weak f5 square, so the plan is ...d6, ...Be7 and later a break with ...f5 or queenside play.",
+  "d4 Nf6 c4 c5 d5 e5 Nc3": "White develops a piece and keeps an eye on e4. You can support the centre with ...d6 and follow with natural development.",
+  "d4 Nf6 c4 c5 d5 e5 Nc3 d6": "Support e5 and open the diagonal for the c8 bishop. Your d6 and e5 pawns form a solid chain, and your pieces can come out behind it.",
+  "d4 Nf6 c4 c5 d5 e5 Nc3 d6 e4": "White builds the classical pawn centre, gaining space and controlling f5 and d5. You are a little cramped, so keep the position solid and prepare to break with ...f5 later.",
+  "d4 Nf6 c4 c5 d5 e5 Nc3 d6 e4 Be7": "Bring the bishop out and prepare to castle. It is a modest but sensible square, and it also guards the f6 knight and the centre.",
+  "d4 Nf6 c4 c5 d5 e5 Nc3 d6 e4 Be7 Be2": "White develops quietly and prepares to castle. You can castle too and then work out the plan.",
+  "d4 Nf6 c4 c5 d5 e5 Nc3 d6 e4 Be7 Be2 O-O": "Castle and get the king to safety. Now you can regroup with ...Ne8 or ...Nbd7 and prepare the pawn break.",
+  "d4 Nf6 c4 c5 d5 e5 Nc3 d6 e4 Be7 Nf3": "White develops the knight and adds an attacker to e5. The pawn is already held by d6, so castle and keep the structure solid.",
+  "d4 Nf6 c4 c5 d5 e5 Nc3 d6 e4 Be7 Nf3 O-O": "Castle and keep your pieces behind the pawn chain. The b8 knight can go to d7, depending on where White puts his pieces.",
+  "d4 Nf6 c4 c5 d5 e5 Nc3 d6 e4 Be7 Nf3 O-O Be2": "White completes the set-up quickly. You can bring the queenside knight to d7 and prepare the break.",
+  "d4 Nf6 c4 c5 d5 e5 Nc3 d6 e4 Be7 Nf3 O-O Be2 Nbd7": "Develop the knight. It supports e5 and prepares ...Ne8 or ...Nb6, so your pieces are ready for ...f5 or queenside play.",
+  "d4 Nf6 c4 c5 d5 e5 Nc3 d6 e4 Be7 Be2 O-O Nf3 Ne8": "Move the f6 knight back. It makes room for ...f5 and the pawn push, and it can head for g7 to support the break or for c7 to support ...b5.",
+  "d4 Nf6 c4 c5 d5 e5 Nc3 d6 e4 Be7 Be2 O-O Nf3 Ne8 O-O": "White castles. You can continue with ...Nd7 and prepare ...g6 and ...f5 with a kingside break.",
+  "d4 Nf6 c4 c5 d5 e5 Nc3 d6 e4 Be7 Bd3": "White develops the bishop to d3, where it guards e4 and stays behind the pawn chain. Castle and do not hurry.",
+  "d4 Nf6 c4 c5 d5 e5 Nc3 d6 e4 Be7 Bd3 O-O": "Castle and keep the structure intact. White can attack on the kingside, so you need to know where your counterplay comes from.",
+  "d4 Nf6 c4 c5 d5 e5 Nc3 d6 e4 Be7 h3": "White stops ...Bg4 and keeps the c1 bishop flexible. Castle and carry on with your own plan.",
+  "d4 Nf6 c4 c5 d5 e5 Nc3 d6 e4 Be7 h3 O-O": "Castle. White has spent a move on h3, so you can regroup the knights and prepare ...Nbd7 and ...Ne8.",
+  "d4 Nf6 c4 c5 d5 e5 Nc3 d6 e4 Be7 g3": "White prepares a fianchetto. It is a quieter plan, and you can castle and adjust your knights to meet it.",
+  "d4 Nf6 c4 c5 d5 e5 Nc3 d6 e4 Be7 g3 O-O": "Castle. White will often follow with Bg2 and Nge2, so you can prepare ...Nbd7 and ...Ne8."
+};

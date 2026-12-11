@@ -894,3 +894,15 @@ body.playing .stage-dark .stage-course { font-size: 1.5rem; }
 body.playing .stage-dark .stage-chapter { font-size: 1.1rem; }
 body.playing .stage-dark .mode-pill { font-size: 1.45rem; }
 body.playing .stage-dark .coach-actions .btn { font-size: 1.05rem; padding: 10px 22px; }
+
+/* keep tall results (misses, notes, move list) inside the window instead of spilling over the banner */
+.coach-nav .eval-toggle { margin: 0 0 0 auto; align-self: center; }
+body.playing .stage-body { align-items: stretch; }
+body.playing .stage-dark .coach { align-self: stretch; justify-content: safe center; gap: 10px; min-height: 0; }
+body.playing .stage-dark .coach-bubble { min-height: 0; padding: 14px 20px; }
+body.playing .stage-dark .coach-text { font-size: 1.2rem; }
+body.playing .stage-dark .result { padding: 10px 14px; }
+body.playing .stage-dark .result strong { font-size: 1.05rem; }
+body.playing .stage-dark .moves-line { font-size: .8rem; padding: 8px 12px; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+body.playing .stage-dark .last-note { padding: 8px 14px; font-size: .95rem; }
+body.playing .stage-dark .coach-actions { margin-top: 4px; padding-top: 0; }
