@@ -38,5 +38,11 @@ module.exports = {
   "d4 e5 dxe5": "Take the pawn. Black will try to regain it with quick development, so be ready to defend e5.",
   "d4 e5 dxe5 d5": "Black fights for the centre and aims to regain the e5 pawn. Develop with Nf3, which defends e5.",
   "d4 e5 dxe5 d5 Nf3": "Develop the knight and defend the pawn on e5. You can add Bf4 later to defend it again.",
-  "d4 e5 dxe5 d5 Nf3 Nc6": "Black attacks e5 with a knight. Add a second defender with Bf4, which also develops the bishop."
+  "d4 e5 dxe5 d5 Nf3 Nc6": "Black attacks e5 with a knight. Add a second defender with Bf4, which also develops the bishop.",
+  "d4 e5 dxe5 d5 Nf3 Nc6 Bf4": "Add a second defender to e5 and develop the bishop. Black may try to dislodge the knight on f3 with ...Bg4, or attack the bishop with ...g5, so stay alert.",
+  "d4 d5 e3 Nf6 Bd3 e6 Nd2 Be7 f4 c5 c3 cxd4": "Black opens the c-file by taking on d4. You can recapture with the e-pawn, and the d4 pawn stays supported by c3.",
+  "d4 d5 e3 Nf6 Bd3 e6 Nd2 Be7 f4 c5 c3 cxd4 exd4": "Recapture with the e-pawn. The pawns on c3, d4 and f4 still control e5. The e-file is now half open for you, so castle soon to keep your king safe.",
+  "d4 d5 e3 Nf6 Bd3 e6 Nd2 Be7 f4 O-O Ngf3 Nc6 O-O": "Castle and get your king safe. The pawn on e3 holds d4, and the knight on f3 is ready to jump to e5, which the f4 and d4 pawns support.",
+  "d4 d5 e3 Nf6 Bd3 c5 c3 Nc6 f4 Bg4 Nf3 e6": "Black supports d5 and opens the f8 bishop. Your knight on f3 is pinned against the queen, so castle to finish your development.",
+  "d4 d5 e3 Nf6 Bd3 c5 c3 Nc6 f4 Bg4 Nf3 e6 O-O": "Castle to put your king on a safe square. If Black takes on f3, you can recapture with the queen or the rook. Your pawn wall on c3, d4, e3 and f4 is complete."
 };
