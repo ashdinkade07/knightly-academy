@@ -561,6 +561,64 @@
     ]
   };
 
+  /* IDEAS_APPLIED: idea notes from tools/ideas, matched by the moves played so far. They replace empty or generic notes. */
+  const IDEAS = {
+   "d4": "You take space in the centre and open lines for your queen and the c1 bishop. The London plan starts with this pawn.",
+   "d4 d5": "Black claims the centre too and stops you from playing e4 for free. You will not fight it head on, you will build a solid set-up.",
+   "d4 d5 Bf4": "Bring the bishop out before you play e3. This is the key idea of the London, because the bishop sits outside the pawn chain instead of being locked in. It also eyes the c7 square and the b8 to h2 diagonal.",
+   "d4 d5 Bf4 Nf6": "Black develops a knight and watches e4, so a quick e4 from you is not realistic. Keep building your solid set-up with e3 and Nf3.",
+   "d4 d5 Bf4 Nf6 e3": "Support the d4 pawn and open the diagonal for the f1 bishop. Your bishop is already outside the chain, so e3 does not shut it in. This is the core of the London pawn structure.",
+   "d4 d5 Bf4 Nf6 e3 e6": "Black supports d5 and opens the f8 bishop. It is a solid choice, and Black will often aim for ...Bd6 to challenge your bishop, or for ...c5 to hit d4.",
+   "d4 d5 Bf4 Nf6 e3 e6 Nf3": "Develop the knight. It guards d4 and covers e5, and it clears the way for Bd3 and castling. Your normal set-up is almost complete.",
+   "d4 d5 Bf4 Nf6 e3 e6 Nf3 Bd6": "Black's bishop eyes your bishop on f4 and offers a trade. You can step back with Bg3 and keep your bishop, or allow the exchange and recapture with the e-pawn.",
+   "d4 d5 Bf4 Nf6 e3 e6 Nf3 Bd6 Bg3": "Keep the bishop by retreating. If Black trades on g3, you recapture with the h-pawn and your rook gets the open h-file. Your bishop stays on the long diagonal aiming at the kingside.",
+   "d4 d5 Bf4 Nf6 e3 e6 Nf3 Bd6 Bg3 O-O": "Black castles and is ready for ...c5. You continue development with Nbd2 and prepare c3 and Bd3.",
+   "d4 d5 Bf4 Nf6 e3 e6 Nf3 Bd6 Bg3 O-O Nbd2": "Bring the last minor piece out. The knight supports a later e4 break and leaves the c-pawn free to go to c3.",
+   "d4 d5 Bf4 Nf6 e3 e6 Nf3 Bd6 Bg3 O-O Nbd2 c5": "Black strikes at d4 to open the position. You do not need to panic, because the d4 pawn is well supported. Keep the structure solid with c3.",
+   "d4 d5 Bf4 Nf6 e3 e6 Nf3 Bd6 Bg3 O-O Nbd2 c5 c3": "Support d4 with a pawn, so the chain c3, d4 and e3 holds the centre firmly. It also takes b4 away from Black's pieces.",
+   "d4 d5 Bf4 Nf6 e3 e6 Nf3 Bd6 Bg3 O-O Nbd2 c5 c3 Nc6": "Black adds a second attacker on d4. The pawn is still defended enough, so you can finish development with Bd3 and castling.",
+   "d4 d5 Bf4 Nf6 e3 e6 Nf3 Bd6 Bg3 O-O Nbd2 c5 c3 Nc6 Bd3": "Develop the bishop on the diagonal that points at h7, and get ready to castle. It also protects the e4 square, which supports your plan of playing e4 later.",
+   "d4 d5 Bf4 Nf6 e3 e6 Nf3 Bd6 Bg3 O-O Nbd2 c5 c3 Nc6 Bd3 b6": "Black prepares ...Bb7 to develop the last minor piece. Later ...c4 may follow to gain space and hit your bishop. Castle and keep an eye on that push.",
+   "d4 d5 Bf4 Nf6 e3 e6 Nf3 Bd6 Bg3 O-O Nbd2 c5 c3 Nc6 Bd3 b6 O-O": "Castle and finish your king's safety. Your plan from here is Qe2 and a central break with e4.",
+   "d4 d5 Bf4 Nf6 e3 e6 Nf3 Bd6 Bg3 O-O Nbd2 c5 c3 Nc6 Bd3 b6 O-O Bb7": "Black completes development. The bishop on b7 looks along the long diagonal, although the d5 pawn is in its way for now.",
+   "d4 d5 Bf4 Nf6 e3 e6 Nf3 Bd6 Bg3 O-O Nbd2 c5 c3 Nc6 Bd3 b6 O-O Bb7 Qe2": "The queen steps to e2 to back up the e4 break. With Nd2, Nf3 and Bd3 all aiming at e4, the push becomes your main idea.",
+   "d4 d5 Bf4 Nf6 e3 e6 Nf3 Bd6 Bg3 O-O Nbd2 c5 c3 Nc6 Bd3 b6 O-O Bb7 Qe2 Qc7": "Black puts the queen on c7, backing the bishop on d6 and preparing ...e5 as a counter in the centre. Be ready to meet that break with the e4 push of your own.",
+   "d4 d5 Bf4 Nf6 e3 c5": "Black hits d4 at once, before developing the f8 bishop. Do not worry, because d4 is easy to support. Develop with Nf3 and follow up with c3.",
+   "d4 d5 Bf4 Nf6 e3 c5 Nf3": "Develop and defend d4 again. If Black takes on d4, you recapture with the e-pawn and your bishop stays active outside the chain.",
+   "d4 d5 Bf4 Nf6 e3 c5 Nf3 Nc6": "Black attacks d4 a second time. The pawn is defended by e3 and by the knight, so you can calmly bring the other knight out.",
+   "d4 d5 Bf4 Nf6 e3 c5 Nf3 Nc6 Nbd2": "Develop the knight while d4 stays defended twice. The c-pawn is free to support the centre with c3 next.",
+   "d4 d5 Bf4 Nf6 e3 Bf5": "Black copies your idea and puts the bishop outside the pawn chain. Its bishop eyes c2, which your queen guards, so you can keep developing with Nf3 and Nbd2.",
+   "d4 d5 Bf4 Nf6 e3 e6 Nf3 Nc6": "Black develops the knight to pressure d4, and it also eyes b4. Support the centre with c3, which stops both ...Nb4 and ...Bb4.",
+   "d4 d5 Bf4 Nf6 e3 e6 Nf3 Nc6 c3": "Support d4 and take b4 away from Black's knight and bishop. It is the standard solid move in this set-up.",
+   "d4 d5 Bf4 Nf6 e3 e6 Nf3 Nc6 c3 Be7": "Black develops the bishop and prepares to castle. You follow with Bd3 and Nbd2.",
+   "d4 d5 Bf4 c5": "Black hits d4 straight away before developing. You do not need to take on c5. Support the pawn with e3 and keep a solid centre.",
+   "d4 d5 Bf4 c5 e3": "Support d4 and open the bishop on f1. If Black takes on d4, you recapture with the e-pawn and get active piece play.",
+   "d4 d5 Bf4 c5 e3 Nc6": "Black adds a second attacker on d4. Reply with c3, which holds the centre and prepares to meet queen moves calmly.",
+   "d4 d5 Bf4 c5 e3 Nc6 c3": "Support d4 with a pawn. The chain c3, d4 and e3 is solid, and you can develop with Nf3 and Nbd2 next.",
+   "d4 d5 Bf4 c5 e3 Nc6 c3 Qb6": "Black attacks the b2 pawn with the queen. You can defend with Qb3, offering a queen trade that gets you out of trouble.",
+   "d4 d5 Bf4 c5 e3 Nc6 c3 Qb6 Qb3": "Defend b2 and challenge the queen. Your queen also hits b7. If Black trades queens, you recapture with the a-pawn and get an open a-file.",
+   "d4 Nf6": "Black develops the knight first and keeps the choice between ...d5 and other set-ups. Your setup does not change, so play Bf4 next.",
+   "d4 Nf6 Bf4": "The same London bishop move. Your bishop gets out first and Black has not committed the centre pawns yet."
+  };
+  (function applyIdeas() {
+    const seen = new Set();
+    const strip = t => t.replace(/[+#!?]/g, "");
+    const fix = l => {
+      if (seen.has(l)) return;
+      seen.add(l);
+      const path = [];
+      l.forEach(it => {
+        path.push(strip(it.san));
+        const idea = IDEAS[path.join(" ")];
+        if (idea && (!it.note || /^A natural London move here\.$/.test(it.note) || it.note === NOTE[it.san])) it.note = idea;
+      });
+    };
+    globalThis.COURSE_DATA.london.chapters.forEach(ch => {
+      ch.lessons.forEach(L => { L.runs.forEach(r => fix(r.line)); L.teach.forEach(sl => { if (sl.line) fix(sl.line); }); });
+      ch.quiz.pool.forEach(v => fix(v.line));
+    });
+  })();
+
   /* Make sure every White move has a note and a hint */
   (function complete() {
     const seen = new Set();
