@@ -906,3 +906,20 @@ body.playing .stage-dark .result strong { font-size: 1.05rem; }
 body.playing .stage-dark .moves-line { font-size: .8rem; padding: 8px 12px; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
 body.playing .stage-dark .last-note { padding: 8px 14px; font-size: .95rem; }
 body.playing .stage-dark .coach-actions { margin-top: 4px; padding-top: 0; }
+
+/* ---------- Skill and Tactics lesson pages: same dark stage as the study page ---------- */
+.plain-stage { margin-top: 12px; }
+.plain-stage .stage-head { justify-content: space-between; }
+.plain-stage .xp { background: #1d2430; color: #cfe9f2; border-color: #2a3342; }
+.plain-stage .stage-banner { margin-bottom: 14px; }
+.plain-stage .stage-meta { margin: 0 0 0 auto; }
+.plain-stage .cc-eyebrow { color: #6fe3ff; }
+.plain-stage .progress { background: #2b3444; border: 0; height: 8px; margin-bottom: 16px; }
+.plain-stage .progress-bar { background: linear-gradient(90deg, #14a5c7, #6fe3ff); }
+.plain-stage .skill-chapter { margin: 0 0 16px; padding: 0; background: none; border: 0; color: #cfd6e2; }
+.plain-stage .skill-chapter p { margin: 0; line-height: 1.6; }
+.plain-stage .plain-title { margin: 0 0 8px; font-size: 1.15rem; color: #fff; }
+.plain-stage .achievement { background: #1d2430; border-left-color: #6fe3ff; color: #eef0f4; }
+.plain-stage .card.done { background: #1d2430; border: 1px solid #2a3342; color: #eef0f4; margin-top: 16px; }
+.plain-stage .coach-sub:empty { display: none; }
+.lesson-dark { max-width: 1100px; }

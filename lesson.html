@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Tactics Level 1 Lesson - Knightly Academy</title>
   <meta name="description" content="A playable lesson: hanging pieces, forks, pins and skewers.">
-  <link rel="stylesheet" href="styles.css?v=45">
+  <link rel="stylesheet" href="styles.css?v=46">
 </head>
 <body>
   <header class="site-header">
@@ -19,32 +19,39 @@
     </nav>
   </header>
 
-  <main class="lesson">
+  <main class="lesson lesson-dark">
     <p class="eyebrow"><a href="index.html#courses">Courses</a> / Tactics Level 1</p>
-    <div class="lesson-head">
-      <h1 id="lesson-title">Tactics Level 1</h1>
-      <div class="xp"><span>XP</span><strong id="xp-count">0</strong></div>
-    </div>
-
-    <div class="progress" role="progressbar" aria-label="Lesson progress" aria-valuemin="0" aria-valuemax="5" aria-valuenow="0" id="progress">
-      <div id="progress-bar" class="progress-bar"></div>
-    </div>
-    <p id="step-count" class="section-lead"></p>
-
-    <div id="lesson-body" class="puzzle">
-      <div class="board-stack"><div id="board" class="board" role="application" aria-label="Lesson board"></div></div>
-      <div class="puzzle-side">
-        <h2 id="step-title"></h2>
-        <p id="step-text"></p>
-        <p id="step-status" class="puzzle-status" role="status" aria-live="polite"></p>
-        <p id="step-why" class="achievement" hidden></p>
-        <div class="cta-row">
-          <button id="btn-hint" class="btn btn-ghost">Hint</button>
-          <button id="btn-reset" class="btn btn-ghost">Reset</button>
-          <button id="btn-next" class="btn" disabled>Next</button>
+    <section class="stage stage-dark plain-stage" aria-labelledby="lesson-title">
+      <header class="stage-head">
+        <div class="stage-titles">
+          <h1 id="lesson-title" class="stage-course">Tactics Level 1</h1>
+          <p class="stage-chapter">Hanging pieces, forks, pins and skewers</p>
+        </div>
+        <div class="xp"><span>XP</span><strong id="xp-count">0</strong></div>
+      </header>
+      <div class="stage-banner">
+        <span class="mode-pill">Lesson</span>
+        <p id="step-count" class="stage-meta"></p>
+      </div>
+      <div class="progress" role="progressbar" aria-label="Lesson progress" aria-valuemin="0" aria-valuemax="5" aria-valuenow="0" id="progress">
+        <div id="progress-bar" class="progress-bar"></div>
+      </div>
+      <div id="lesson-body" class="stage-body">
+        <div class="board-stack"><div id="board" class="board" role="application" aria-label="Lesson board"></div></div>
+        <div class="coach">
+          <div class="coach-bubble">
+            <h2 id="step-title" class="plain-title"></h2>
+            <p id="step-text" class="coach-text"></p>
+          </div>
+          <p id="step-status" class="coach-sub" role="status" aria-live="polite"></p>
+          <p id="step-why" class="achievement" hidden></p>
+          <div class="coach-actions">
+            <button id="btn-hint" class="btn btn-ghost">Hint</button>
+            <button id="btn-reset" class="btn btn-ghost">Reset</button>
+            <button id="btn-next" class="btn" disabled>Next</button>
+          </div>
         </div>
       </div>
-    </div>
 
     <section id="lesson-done" class="card done" hidden>
       <h2>Lesson complete!</h2>
@@ -53,6 +60,7 @@
         <button id="btn-restart" class="btn btn-ghost">Play again</button>
         <a class="btn" href="index.html#courses">Back to courses</a>
       </div>
+    </section>
     </section>
   </main>
 
