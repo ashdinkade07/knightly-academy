@@ -923,3 +923,21 @@ body.playing .stage-dark .coach-actions { margin-top: 4px; padding-top: 0; }
 .plain-stage .card.done { background: #1d2430; border: 1px solid #2a3342; color: #eef0f4; margin-top: 16px; }
 .plain-stage .coach-sub:empty { display: none; }
 .lesson-dark { max-width: 1100px; }
+
+/* Skill and lesson pages on a computer: fit the window without scrolling */
+@media (min-width: 961px) {
+  body:has(.lesson-dark), body:has(#view-solve:not([hidden])) { overflow: hidden; height: 100dvh; display: flex; flex-direction: column; }
+  body:has(.lesson-dark) .site-footer, body:has(#view-solve:not([hidden])) .site-footer { display: none; }
+  body:has(.lesson-dark) .site-header, body:has(#view-solve:not([hidden])) .site-header { flex: none; }
+  body:has(.lesson-dark) main, body:has(#view-solve:not([hidden])) main { flex: 1; min-height: 0; width: 100%; max-width: 1400px; padding: 8px 28px 14px; display: flex; flex-direction: column; margin: 0 auto; }
+  body:has(#view-solve:not([hidden])) .course-bar, body:has(.lesson-dark) main > .eyebrow { display: none; }
+  body:has(#view-solve:not([hidden])) #view-solve { flex: 1; min-height: 0; display: flex; flex-direction: column; gap: 6px; }
+  body:has(.lesson-dark) .plain-stage, body:has(#view-solve:not([hidden])) .plain-stage { flex: 1; min-height: 0; display: flex; flex-direction: column; margin-top: 0; padding: 16px 26px 18px; --bs: clamp(300px, calc(100dvh - 350px), 780px); }
+  .plain-stage .stage-body { flex: 1; min-height: 0; grid-template-columns: auto minmax(340px, 520px); justify-content: center; align-items: center; gap: 36px; }
+  .plain-stage .stage-body .board { width: var(--bs); max-width: none; }
+  .plain-stage .stage-head { margin-bottom: 8px; }
+  .plain-stage .stage-banner { padding: 10px 22px; margin-bottom: 10px; }
+  .plain-stage .progress { margin-bottom: 10px; }
+  .plain-stage .skill-chapter { margin-bottom: 8px; font-size: .95rem; }
+  .plain-stage .coach-text { font-size: 1.15rem; }
+}
