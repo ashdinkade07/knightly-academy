@@ -59,7 +59,7 @@ module.exports = {
   "e4 c5 d4 cxd4 Qxd4 Nc6": "The knight develops and attacks the queen. White will usually retreat with Qd3, and Black can then attack e4 with ...Nf6.",
   "e4 c5 d4 cxd4 Qxd4 Nc6 Qd3": "The queen retreats and defends the e4 pawn. Develop with ...Nf6, which attacks e4 and adds a piece.",
   "e4 c5 Bc4 e6 Nc3": "White develops a piece and supports the e4 pawn. The course strikes with ...d5, which attacks both the bishop on c4 and the e4 pawn, though it is a risky try.",
-  "e4 c5 Bc4 e6 Nc3 d5": "The pawn attacks both the bishop on c4 and the e4 pawn. White can simply take on d5, and Black has trouble regaining the pawn, so ...a6 is a calmer option. After the exchanges, develop with ...Nf6.",
+  "e4 c5 Bc4 e6 Nc3 d5": "The pawn attacks both the bishop on c4 and the e4 pawn. This is the thematic break, but it is a risky one here: after exd5 exd5 Bxd5 White has won a pawn and Black gets little back for it. Many players prefer the calmer ...a6 first. If you do play ...d5, recapture and develop with ...Nf6.",
   "e4 c5 b3 g6 Bb2": "White aims the bishop along the long diagonal at g7. Develop with ...Nf6, which attacks the e4 pawn and blocks the diagonal.",
   "e4 c5 b3 g6 Bb2 Nf6": "The knight blocks the long diagonal and attacks e4. White will usually push with e5, and ...Nd5 is the answer.",
   "e4 c5 b3 g6 Bb2 Nf6 e5": "White pushes the pawn to attack the f6 knight. Move it to d5 with ...Nd5, which centralises it and gets out of the pawn's way.",

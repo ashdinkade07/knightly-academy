@@ -70,7 +70,7 @@ module.exports = {
     "e4 c5 c3 Nf6": "The other option: hit e4 with the knight.",
     "e4 c5 c3 Nf6 e5 Nd5": "The knight jumps to the middle. Develop around it.",
     "e4 c5 Bc4 e6": "Bc4 is rarely good: push ...e6...",
-    "e4 c5 Bc4 e6 Nc3 d5": "...and ...d5, hitting the bishop and fighting for the centre.",
+    "e4 c5 Bc4 e6 Nc3 d5": "...and ...d5, hitting the bishop and fighting for the centre. It is the thematic break, but it is risky here: White can play exd5 exd5 Bxd5 and win a pawn, so many players prefer the calmer ...a6 first.",
     "e4 c5 d4 cxd4": "The Smith-Morra Gambit.",
     "e4 c5 d4 cxd4 c3 dxc3": "Taking two pawns is allowed, but White develops very fast. Learn a line against it.",
     "e4 c5 b3 g6": "Against 2.b3, ...g6 is fine."
