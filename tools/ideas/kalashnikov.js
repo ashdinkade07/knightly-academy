@@ -43,7 +43,7 @@ module.exports = {
   "e4 c5 Nf3 Nc6 d4 cxd4 Nxd4 e5 Nb5 d6 c4 Be7 N1c3 a6 Na3 Be6 Nc2 Bg5": "The bishop attacks the bishop on c1. If White ignores it, ...Bxc1 trades the dark-squared bishops.",
   "e4 c5 Nf3 Nc6 d4 cxd4 Nxd4 e5 Nb5 d6 c4 Be7 N1c3 a6 Na3 Be6 Be2 Bg5": "The bishop attacks the bishop on c1. If White ignores it, ...Bxc1 trades the dark-squared bishops.",
   "e4 c5 Nf3 Nc6 d4 cxd4 Nxd4 e5 Nb5 d6 c4 Be7 Be2 Be6 O-O Nf6 N1c3 a6": "The pawn attacks the knight on b5. It will usually retreat to a3, and you can then castle and keep covering d5 with your pieces.",
-  "e4 c5 Nf3 Nc6 d4 cxd4 Nxd4 e5 Nb5 d6 c4 Be7 b3 Nf6 Bd3 O-O O-O Bg4": "Bg4 develops the bishop with an attack on the queen. White will usually move the queen or block the diagonal with f3.",
+  "e4 c5 Nf3 Nc6 d4 cxd4 Nxd4 e5 Nb5 d6 c4 Be7 b3 Nf6 Bd3 O-O O-O Bg4": "Bg4 develops the bishop with an attack on the queen. White will usually move the queen or block the diagonal with f3 or Be2.",
   "e4 c5 Nf3 Nc6 d4 cxd4 Nxd4 e5 Nb5 d6 N1c3 a6 Na3 b5 Nd5 Nge7 Bg5 h6 Bxb5": "White takes the b5 pawn with the bishop, which pins the knight on c6 to the king because d7 is empty. Take the bishop with the a-pawn, which removes the pinning piece.",
   "e4 c5 Nf3 Nc6 d4 cxd4 Nxd4 e5 Nb5 d6 N1c3 a6 Na3 b5 Nd5 Nge7 c4 Nd4 Be3": "Be3 attacks the knight on d4, which the e5 pawn guards. Trade on d5 with ...Nxd5 to remove the knight that has been sitting on your d5 hole.",
   "e4 c5 Nf3 Nc6 d4 cxd4 Nxd4 e5 Nb5 d6 N1c3 a6 Na3 b5 Nd5 Nge7 c4 Nd4 cxb5": "The c-pawn takes on b5 and no longer supports the knight on d5. Trade that knight with ...Nxd5, and the knight on d4 attacks the b5 pawn.",
@@ -52,6 +52,6 @@ module.exports = {
   "e4 c5 Nf3 Nc6 d4 cxd4 Nxd4 e5 Nb5 d6 c4 Be7 N1c3 a6 Na3 Be6 Be2 Bg5 O-O": "White castles and the bishop on c1 is still attacked. ...Bxc1 trades the dark-squared bishops.",
   "e4 c5 Nf3 Nc6 d4 cxd4 Nxd4 e5 Nb5 d6 c4 Be7 Be2 Be6 O-O Nf6 N1c3 a6 Na3": "The knight retreats to a3. Castle now, and keep your bishop on e6 and your knight on f6 covering the d5 square.",
   "e4 c5 Nf3 Nc6 d4 cxd4 Nxd4 e5 Nb5 d6 N1c3 a6 Na3 b5 Nd5 Nge7 Bg5 h6 Bxb5 axb5": "The a-pawn takes the bishop and half-opens the a-file for your rook. The pawn on b5 is attacked by the knight on a3, so keep an eye on it.",
-  "e4 c5 Nf3 Nc6 d4 cxd4 Nxd4 e5 Nb5 d6 N1c3 a6 Na3 b5 Nd5 Nge7 c4 Nd4 Be3 Nxd5": "Trade the knight on d5 with ...Nxd5. White will recapture with the c-pawn, and your knight on d4 is guarded by the e5 pawn.",
+  "e4 c5 Nf3 Nc6 d4 cxd4 Nxd4 e5 Nb5 d6 N1c3 a6 Na3 b5 Nd5 Nge7 c4 Nd4 Be3 Nxd5": "Trade the knight on d5 with ...Nxd5. White will usually recapture with the c-pawn, and your knight on d4 is guarded by the e5 pawn.",
   "e4 c5 Nf3 Nc6 d4 cxd4 Nxd4 e5 Nb5 d6 N1c3 a6 Na3 b5 Nd5 Nge7 c4 Nd4 cxb5 Nxd5": "Take the knight that was sitting on d5. White will recapture with the e-pawn, and your knight on d4 also attacks the pawn on b5.",
 };

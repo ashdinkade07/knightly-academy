@@ -45,7 +45,7 @@ module.exports = {
   "e4 e5 Nf3 d6 Bc4 h6": "Black plays a slow move, so build the centre with c3, planning d4.",
   "e4 e5 Nf3 d6 Bc4 h6 c3": "The c3 pawn prepares d4. Black will usually develop with ...Nf6, and you can then play d4 anyway.",
   "e4 e5 Nf3 d6 Bc4 h6 c3 Nf6": "Black develops and attacks the e4 pawn. White takes space in the centre with d4, aiming at the e5 pawn.",
-  "e4 e5 Nf3 d6 Bc4 h6 c3 Nf6 d4": "White takes the centre with d4 and attacks e5. This is the main point of c3, and the pawn pair supported by c3 gives White a strong centre.",
+  "e4 e5 Nf3 d6 Bc4 h6 c3 Nf6 d4": "White takes the centre with d4 and attacks e5. This is the main point of c3, and the pawn pair supported by c3 gives White a big centre.",
   "e4 e5 Nf3 d6 Bc4 Be7": "Black develops quietly. Strike at the centre with d4, which attacks the e5 pawn.",
   "e4 e5 Nf3 d6 Bc4 Be7 d4": "The pawn attacks e5 and opens lines for the pieces. If Black captures with ...exd4, recapture with the knight.",
   "e4 e5 Nf3 d6 Bc4 Be7 d4 exd4": "Black takes the pawn. Recapture with the knight, which centralises it and keeps the bishop aimed at f7.",
@@ -53,7 +53,7 @@ module.exports = {
   "e4 e5 Nf3 d6 Bc4 Nf6": "Black attacks the e4 pawn. Defend it with d3, which also opens the diagonal for the c1 bishop.",
   "e4 e5 Nf3 d6 Bc4 Nf6 d3": "The d3 pawn defends e4 and frees the c1 bishop. Black will usually develop with ...Be7, and you can castle soon.",
   "e4 e5 Nf3 d6 Bc4 Nf6 d3 Be7": "Black develops the bishop and prepares to castle. Castle too, and bring the king to safety.",
-  "e4 e5 Nf3 d6 Bc4 Nf6 d3 Be7 O-O": "The king is safe and the rook is connected. Black will usually castle as well, and then you can plan c3 and a later d4.",
-  "e4 e5 Nf3 d6 Bc4 Bg4 d4 exd4": "Black takes the pawn. Play c3, which offers a pawn to open lines and gain time for development.",
+  "e4 e5 Nf3 d6 Bc4 Nf6 d3 Be7 O-O": "The king is safe and the rook has left the corner. Black will usually castle as well, and then you can plan c3 and a later d4.",
+  "e4 e5 Nf3 d6 Bc4 Bg4 d4 exd4": "Black takes the pawn. Play c3, which offers a pawn to open lines for development.",
   "e4 e5 Nf3 d6 Bc4 Bg4 d4 Bxf3": "Black trades the bishop for the knight. Recapture with the queen, which keeps the pawn structure and aims at f7 together with the bishop."
 };

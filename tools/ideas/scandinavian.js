@@ -27,7 +27,7 @@ module.exports = {
   "e4 d5 exd5 Qxd5 Nf3 Nf6 Be2": "White develops quietly and prepares to castle. Develop with ...Bg4, which attacks the knight on f3. The bishop stands outside the pawn chain before ...e6 is played.",
   "e4 d5 exd5 Qxd5 Nc3 Qa5 Bc4 Nf6": "Black develops the knight and now White has Bc4 and Nc3 out. White will probably support the centre with d3. Follow with ...c6 and ...Bf5.",
   "e4 d5 exd5 Qxd5 Nf3 Nf6 d4 c6": "The pawn supports the queen on d5 and takes the b5 square. It also prepares ...Bg4 or ...Bf5. White will probably play Be2 and castle.",
-  "e4 d5 exd5 Qxd5 Nf3 Nf6 Nc3 Qa5": "The queen steps back to a5 with the knight on c3 attacked. It is safe there and keeps an eye on the knight. White will probably take the centre with d4.",
+  "e4 d5 exd5 Qxd5 Nf3 Nf6 Nc3 Qa5": "The queen steps back to a5, out of reach of the knight on c3. It is safe there and keeps an eye on the knight. White will probably take the centre with d4.",
   "e4 d5 exd5 Qxd5 Nf3 Nf6 Be2 Bg4": "The bishop develops outside the pawn chain and attacks the knight on f3. White will probably play d4. After that, ...c6 supports the queen on d5.",
   "e4 d5 exd5 Qxd5 Nc3 Qa5 d4 Nf6 Bd2": "White's bishop breaks the pin that your queen put on the knight on c3. Continue developing with ...c6, which prepares ...Bf5. The queen on a5 is still active and safe.",
   "e4 d5 exd5 Qxd5 Nc3 Qa5 Bc4 Nf6 d3": "White supports the centre and opens the c1 bishop. Continue with ...c6, which prepares ...Bf5 and covers the b5 square. Your queen on a5 stays safe.",
@@ -48,5 +48,5 @@ module.exports = {
   "e4 d5 exd5 Qxd5 Nc3 Qa5 d4 Nf6 Bc4 c6 Ne2": "The knight adds protection to the pinned knight on c3. Develop with ...Bf5, which attacks the c2 pawn. The bishop stays outside the pawn chain before ...e6.",
   "e4 d5 exd5 Qxd5 Nc3 Qa5 d4 Nf6 Bd2 c6 Bc4": "White develops the bishop to c4, eyeing the f7 square. Play ...Bf5, which develops and attacks the c2 pawn. After ...e6 your position will be solid.",
   "e4 d5 exd5 Qxd5 Nc3 Qa5 Bc4 Nf6 d3 c6 Bd2": "White develops the bishop to d2, where it supports the knight on c3. Retreat the queen with ...Qc7, which keeps it safe and ready for ...Bf5 and ...e6.",
-  "e4 d5 exd5 Qxd5 Nc3 Qa5 Nf3 Nf6 Be2 c6 O-O": "White castles to put the king safe. Develop with ...Bf5, which puts the bishop outside the pawn chain. After ...e6 you can castle."
+  "e4 d5 exd5 Qxd5 Nc3 Qa5 Nf3 Nf6 Be2 c6 O-O": "White castles to make the king safe. Develop with ...Bf5, which puts the bishop outside the pawn chain. After ...e6 and ...Be7 you can castle."
 };

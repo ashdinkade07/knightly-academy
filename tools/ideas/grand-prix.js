@@ -52,7 +52,7 @@ module.exports = {
   "e4 c5 Nc3 Nc6 f4 d6 Nf3 Bg4": "Black pins your knight on f3 against the queen. You answer with Bb5, which pins the c6 knight against the king, and you can then castle.",
   "e4 c5 Nc3 Nc6 f4 g6 Nf3 d6": "Black supports e5 and opens the c8 bishop. You can develop your bishop to c4, aiming at f7, and then castle.",
   "e4 c5 Nc3 Nc6 f4 e6 Nf3 a6": "Black prepares ...b5 on the queenside. You can prepare a fianchetto with g3, which keeps your king safe and your pieces flexible.",
-  "e4 c5 Nc3 Nc6 f4 e6 Nf3 Nge7": "Black develops the knight to e7 and avoids ...d5 for now. You can strike in the centre with d4. If Black takes, you recapture with the knight and use the open lines.",
+  "e4 c5 Nc3 Nc6 f4 e6 Nf3 Nge7": "Black develops the knight to e7 instead of f6, so e4 is not attacked. You can strike in the centre with d4. If Black takes, you recapture with the knight and use the open lines.",
   "e4 c5 Nc3 a6 f4 b5 Nf3 Bb7": "Black's bishop attacks e4, which your knight on c3 defends. You can add a second defender with d3, which also opens your c1 bishop.",
   "e4 c5 Nc3 d6 f4 g6 Nf3 Bg7": "Black's bishop eyes your knight on c3, which the b2 and d2 pawns guard. You develop with Bc4, aiming at f7, and then castle.",
   "e4 c5 Nc3 g6 f4 Bg7 Nf3 Nc6": "Black develops the knight. You can attack it with Bb5. The knight is not pinned, because the d7 pawn is still behind it, but a trade on c6 would double Black's pawns.",

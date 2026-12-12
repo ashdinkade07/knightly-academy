@@ -35,7 +35,7 @@ module.exports = {
   "Nf3 g6 d4 Bg7 g3": "White prepares to fianchetto a bishop on g2, which would then look along the long diagonal at your queenside. You play ...d6, which controls e5 and opens the diagonal for your c8 bishop.",
   "Nf3 g6 d4 Bg7 g3 d6": "Control e5 and open the c8 bishop's diagonal. You will follow with ...Nd7 or ...Nf6 and castle, and then pick a pawn break such as ...e5 or ...c5.",
   "Nf3 g6 d4 Bg7 g3 d6 Bg2": "White completes the fianchetto and will castle next. The bishop on g2 is blocked by its own knight on f3 for now, so you have time to develop with ...Nd7, which prepares ...e5.",
-  "Nf3 g6 d4 Bg7 g3 d6 Bg2 Nd7 O-O": "White castles, and the king is safe on g1. You finish developing with ...Ngf6 and then castle yourself. The knight on d7 covers both e5 and c5, so either break stays available.",
+  "Nf3 g6 d4 Bg7 g3 d6 Bg2 Nd7 O-O": "White castles, tucking the king away on g1. You finish developing with ...Ngf6 and then castle yourself. The knight on d7 covers both e5 and c5, so either break stays available.",
   "Nf3 g6 d4 Bg7 g3 d6 Bg2 Nd7 O-O Ngf6": "Develop the second knight, which eyes e4 and d5, and get ready to castle. After castling you can challenge White's centre with ...e5 or ...c5.",
   "Nf3 g6 d4 Bg7 g3 d6 Bg2 Nd7 O-O Ngf6 c4": "White adds the c-pawn to the centre, which also controls d5. You castle now, and later challenge the pawns on c4 and d4 with ...e5 or ...c5.",
   "Nf3 g6 d4 Bg7 g3 d6 Bg2 Nd7 O-O Ngf6 c4 O-O": "Castle to tuck your king behind the g7 bishop and the fianchetto pawns. Your next job is to choose a central break, usually ...e5 or ...c5, once your pieces are ready.",
@@ -58,6 +58,6 @@ module.exports = {
   "Nf3 g6 g3 Bg7 Bg2 e5": "Grab central space straight away. The e5 pawn is guarded by the bishop on g7, so Nxe5 would just give White a knight for a pawn. Develop with ...d6, ...Ne7 and castling.",
   "e4 g6 d4 Bg7 Nc3 d6 f4": "White adds f4, which takes more space and backs up a later e5 push. You play ...a6, which stops Nb5 and prepares ...b5. Keep ...Nf6 and ...c5 in mind to hit the centre.",
   "e4 g6 d4 Bg7 Nf3 d6 Bc4": "White develops the bishop toward f7, which your king defends. You play ...a6, preparing ...b5 so the bishop has to move and you gain queenside space.",
-  "e4 g6 d4 Bg7 Nf3 d6 Be2": "White develops the bishop calmly and prepares to castle. You play ...Nd7, which adds a defender to e5 and prepares ...e5.",
+  "e4 g6 d4 Bg7 Nf3 d6 Be2": "White develops the bishop calmly and prepares to castle. You play ...Nd7, which backs up the ...e5 break.",
   "e4 g6 d4 Bg7 Nf3 d6 c3": "White supports d4 with a solid pawn move. You develop with ...Nf6, which attacks the e4 pawn. White will usually defend it with Nbd2 or Qc2, or push e5."
 };

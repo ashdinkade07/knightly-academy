@@ -30,7 +30,7 @@ module.exports = {
   "d4 f5 Nc3": "White develops the knight and prepares e4 ideas. You can play ...Nf6 and meet a bishop on g5 with ...d5.",
   "d4 f5 Nc3 Nf6 Bg5": "White eyes the knight on f6 with the bishop. You can strike in the centre with ...d5.",
   "d4 f5 Nc3 Nf6 Bg5 d5": "Claim the centre and free the c8 bishop, which can now go to d7 or e6. The pawn on d5 also controls e4 and c4 and gives you space.",
-  "d4 f5 Nf3 Nf6": "Develop the knight. It covers e4 together with the f5 pawn and prepares ...g6 and ...Bg7, so you can reach the Leningrad set-up whatever White does next.",
+  "d4 f5 Nf3 Nf6": "Develop the knight. It covers e4 together with the f5 pawn and prepares ...g6 and ...Bg7, so you can reach the Leningrad set-up against most White set-ups.",
   "d4 f5 g3 Nf6 Bg2 g6 Nf3 Bg7 O-O": "White castles to safety. Castle as well, and then work on ...d6, ...Qe8 and the ...e5 break.",
   "d4 f5 c4 Nf6 Nc3": "White develops the knight and adds control of d5 and e4. Continue with ...g6 and ...Bg7 as in the other Leningrad lines.",
   "d4 f5 g3 Nf6 Bg2 g6 c3": "White supports the d4 pawn and may follow with Qb3. Develop with ...Bg7, then castle and carry on with your normal plan.",

@@ -38,7 +38,7 @@ module.exports = {
   "b3 e5 Bb2 Nc6 e3 Nf6 Bb5 Bd6": "Black develops the bishop to d6, which defends the e5 pawn and prepares castling. You can bring the knight out to a3, where it protects the bishop on b5 and heads for c4.",
   "b3 e5 Bb2 Nc6 e3 Nf6 Bb5 Bd6 Na3": "Develop the knight and protect the bishop on b5. The knight can head for c4, where it will hit the d6 bishop and the e5 pawn. Black will usually chase the bishop with ...a6 or ...Na5.",
   "b3 e5 Bb2 d6": "Black defends the e5 pawn with a pawn. You can play e3, open the f1 bishop and keep a solid set-up.",
-  "b3 d5 Bb2 Nc6": "Black develops the knight and adds control of e5 and d4. You can continue with e3, which opens the f1 bishop and supports a later Nf3.",
+  "b3 d5 Bb2 Nc6": "Black develops the knight and adds control of e5 and d4. You can continue with e3, which opens the f1 bishop and keeps the centre solid.",
   "b3 d5 Bb2 Bf5": "Black develops the bishop outside the pawn chain. You can bring the knight out with Nf3, which covers e5 and d4 and keeps the centre under control.",
   "b3 Nf6 Bb2 e6": "Black prepares ...d5 or ...b6 in a solid way. You can play e3, open the f1 bishop and keep your set-up flexible.",
   "b3 e5 Bb2 d6 e3": "Open the f1 bishop and support the centre. With e3 played, you can bring the knight to f3 and castle soon after.",

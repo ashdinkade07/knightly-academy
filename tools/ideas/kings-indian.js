@@ -32,7 +32,7 @@ module.exports = {
   "d4 Nf6 Nf3 g6 c4 Bg7 Nc3": "White develops the knight to a natural square. You can castle now and plan ...d6 and ...e5.",
   "d4 Nf6 c4 g6 Nc3": "White develops the knight and adds control of d5 and e4. Play ...Bg7 to bring the bishop onto its long diagonal and prepare to castle.",
   "e4 d6 d4 Nf6 Nc3 g6 Nf3 Bg7 Be2": "White develops the bishop and prepares to castle. Castle too, and then you can choose between ...e5 and ...c5 to challenge the centre.",
-  "e4 d6 d4 Nf6 Nc3 g6 Nf3 Bg7 Be2 O-O O-O": "White castles. Play ...Bg4 to pin down the knight on f3, which guards d4 and e5, before you start your central break.",
+  "e4 d6 d4 Nf6 Nc3 g6 Nf3 Bg7 Be2 O-O O-O": "White castles. Play ...Bg4 to put pressure on the knight on f3, which guards d4 and e5, before you start your central break.",
   "e4 d6 Nf3": "White develops the knight and prepares d4. Play ...Nf6, which hits e4 and develops a piece.",
   "d4 Nf6 Nf3": "White develops the knight and keeps the choice of set-up open. Play ...g6 and head for the King's Indian set-up.",
   "e4 d6 Nf3 Nf6": "The knight attacks the e4 pawn. White will usually defend it with Nc3, and you can then take your share of the centre with ...e5.",
@@ -54,9 +54,9 @@ module.exports = {
   "d4 Nf6 Nf3 g6 c4 Bg7 Nc3 O-O e4": "White builds the big centre. Play ...d6, which controls e5 and prepares your own central break with ...e5.",
   "e4 d6 d4 Nf6 Nc3 g6 Nf3 Bg7 Bc4": "White develops the bishop with an eye on f7. Castle, and your king will cover that pawn.",
   "e4 d6 d4 Nf6 Nc3 g6 Nf3 Bg7 h3": "White prevents ...Bg4 and prepares to build a safe position. Castle, and play ...c5 or ...e5 when you are ready to hit the centre.",
-  "e4 d6 d4 Nf6 Nc3 g6 Be3 c6 Qd2": "White connects the queen and the bishop and may play Bh6 to trade your fianchetto bishop. Push ...b5 and gain queenside space.",
+  "e4 d6 d4 Nf6 Nc3 g6 Be3 c6 Qd2": "White lines up the queen and the bishop and may play Bh6 to trade your bishop once it reaches g7. Push ...b5 and gain queenside space.",
   "e4 d6 d4 Nf6 Nc3 g6 Be3 c6 h3": "White stops ...Ng4 from hitting the bishop on e3. Develop with ...Nbd7, and keep both ...e5 and ...b5 available.",
   "e4 d6 d4 Nf6 Nc3 g6 f4 Bg7 Nf3": "White develops the knight and protects the centre pawns. Castle, then look at ...c5 to attack d4.",
-  "e4 d6 d4 Nf6 Bd3 e5 c3 d5 dxe5": "White opens the d-file and attacks the knight on f6. Take on e4 with the knight, and your d5 pawn can recapture if White trades on e4.",
+  "e4 d6 d4 Nf6 Bd3 e5 c3 d5 dxe5": "White takes on e5 and attacks the knight on f6. Take on e4 with the knight, and your d5 pawn can recapture if White trades on e4.",
   "e4 d6 d4 Nf6 Nc3 g6 Nf3 Bg7 Bc4 O-O": "Castle and get the king to safety. The bishop on c4 still looks at f7, but the king and rook now cover it."
 };

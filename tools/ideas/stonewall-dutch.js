@@ -41,7 +41,7 @@ module.exports = {
   "c4 e6 Nf3 d5 g3 Nf6 Bg2": "The bishop comes out, though its diagonal is blocked by its own knight on f3 for now. Develop with ...Be7 and then castle. The d5 pawn is defended by the e6 pawn and the knight on f6.",
   "c4 e6 g3 d5 Bg2 Nf6 Nf3": "The knight develops and prepares to castle. Play ...Be7 and then castle. The d5 pawn is defended by the e6 pawn and the knight on f6.",
   "d4 d5 c4 e6 Nf3 c6 Qc2 Nf6": "The knight develops and adds a defender to d5. It also prepares ...dxc4, after which White's queen takes on c4 and you can gain a tempo with ...b5, because the c6 pawn defends it.",
-  "d4 d5 c4 e6 Nf3 c6 Nc3 Nf6": "The knight develops and defends d5 a second time. You have set up the Semi-Slav structure with pawns on c6, d5 and e6. White will often play Bg5, and you can answer with ...h6.",
+  "d4 d5 c4 e6 Nf3 c6 Nc3 Nf6": "The knight develops and adds another defender to d5. You have set up the Semi-Slav structure with pawns on c6, d5 and e6. White will often play Bg5, and you can answer with ...h6.",
   "d4 d5 c4 e6 Nc3 Nf6 cxd5 exd5": "The e-pawn recaptures, keeping the centre and opening the f8 bishop. Black's c8 bishop is still free to develop. Expect Bg5 and be ready for ...c6 or ...Be7.",
   "d4 d5 Bf4 Nf6 e3 c5 c3 Nc6": "The knight attacks the d4 pawn a second time, together with the c5 pawn. d4 is defended by e3, c3 and the queen. You can follow with ...Bf5 and a calm development.",
   "d4 d5 Nf3 Nf6 c4 e6 Nc3 Be7": "The bishop develops and prepares castling. It also puts a piece behind the knight on f6, so Bg5 would not be a pin against the queen. White will usually play Bg5.",

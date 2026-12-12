@@ -36,7 +36,7 @@ module.exports = {
   "e4 e5 Nf3 Nc6 c3 Bc5 d4 exd4 cxd4 Bb6 Nc3": "The knight develops and protects e4. The d4 pawn is guarded by the knight on f3 and the queen, and you can follow up with Be3 or Bd3.",
   "e4 e5 Nf3 Nc6 c3 Nf6 d4 Nxe4 d5 Nb8": "The knight retreats and no longer defends e5. Take the pawn with Nxe5. The d5 pawn gives your pieces extra space in the centre.",
   "e4 e5 Nf3 Nc6 c3 Nf6 d4 Nxe4 d5 Bc5": "Black develops the bishop and leaves the knight on c6 attacked. Take it with dxc6, and watch for ...Bxf2+ in reply.",
-  "e4 e5 Nf3 Nc6 c3 Nf6 d4 exd4 e5 Nd5": "The knight jumps to d5 and blocks the e5 pawn from attacking it. Recapture the pawn with cxd4 to rebuild the centre.",
+  "e4 e5 Nf3 Nc6 c3 Nf6 d4 exd4 e5 Nd5": "The knight jumps out of the way of the e5 pawn and lands on d5. Recapture the pawn with cxd4 to rebuild the centre.",
   "e4 e5 Nf3 Nc6 c3 Nf6 d4 exd4 e5 Nd5 cxd4": "Recapture and rebuild a broad centre. The d4 pawn also guards e5. Black will probably give check with ...Bb4+, which you can meet with Bd2.",
   "e4 e5 Nf3 Nc6 c3 Nf6 d4 d6 Bb5 Bd7": "Black unpins the knight by putting the bishop on d7. Castle and keep your solid centre, which still has more space.",
   "e4 e5 Nf3 Nc6 c3 Nf6 d4 d6 Bb5 Bd7 O-O": "White castles and completes development of the kingside. Black can develop with ...Be7, and you can then play Re1 to support the e4 pawn.",
@@ -59,7 +59,7 @@ module.exports = {
   "e4 e5 Nf3 Nc6 c3 Nf6 d4 Nxe4 d5 Bc5 dxc6 Bxf2": "Black checks on f2 and the bishop is guarded by the knight on e4. The king steps to e2 rather than recapturing.",
   "e4 e5 Nf3 Nc6 c3 Nf6 d4 exd4 e5 Nd5 cxd4 Bb4": "Black gives check with the bishop. Block with Bd2, which develops a piece and offers to trade bishops.",
   "e4 e5 Nf3 Nc6 c3 Nf6 d4 exd4 e5 Ne4 Qe2 f5": "Black defends the knight on e4 with a pawn. Take en passant with exf6, which removes the pawn that defended the knight on e4.",
-  "e4 e5 Nf3 Nc6 c3 Bc5 d4 exd4 cxd4 Bb4 Nc3 Bxc3": "Black takes the knight with check. Recapture with the b-pawn, which keeps your pawns on d4 and e4 in the centre and opens the b-file.",
+  "e4 e5 Nf3 Nc6 c3 Bc5 d4 exd4 cxd4 Bb4 Nc3 Bxc3": "Black takes the knight with check. Recapture with the b-pawn, which keeps your pawns on d4 and e4 in the centre and half-opens the b-file.",
   "e4 e5 Nf3 Nc6 c3 Nf6 d4 Nxe4 d5 Ne7 Nxe5 d6": "Black attacks the knight on e5 with the pawn. Play Bb5+, which gives check along the diagonal because both c6 and d7 are empty.",
   "e4 e5 Nf3 Nc6 c3 Nf6 d4 Nxe4 d5 Ne7 Nxe5 Ng6": "The knight on g6 attacks your knight on e5. Trade it off with Nxg6, which keeps your pieces active.",
   "e4 e5 Nf3 Nc6 c3 Bc5 d4 exd4 cxd4 Bb6 Nc3 Nge7": "Black develops the knight and adds a defender to c6. Push d5 to gain space and attack the knight on c6."

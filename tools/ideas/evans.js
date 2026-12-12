@@ -50,7 +50,7 @@ module.exports = {
   "e4 e5 Nf3 Nc6 Bc4 Bc5 b4 Nxb4 c3 Nc6 d4 exd4 cxd4": "The pawn recaptures and attacks the bishop again, leaving you with pawns on d4 and e4. Watch for a check on b4, and have your reply ready.",
   "e4 e5 Nf3 Nc6 Bc4 Bc5 b4 Bb6 a4 Nxb4": "Black takes the b4 pawn with the knight. The pawn push a5 attacks the bishop on b6 and gains time for your development.",
   "e4 e5 Nf3 Nc6 Bc4 Bc5 b4 Bb6 a4 Nxb4 a5": "The pawn attacks the bishop on b6 and asks it to move. It will usually go back to c5, and then c3 attacks the knight on b4.",
-  "e4 e5 Nf3 Nc6 Bc4 Bc5 b4 Bb6 a4 Nxb4 a5 Bc5": "The bishop retreats to c5 and the knight on b4 is left with little support. Now c3 attacks it and prepares d4.",
+  "e4 e5 Nf3 Nc6 Bc4 Bc5 b4 Bb6 a4 Nxb4 a5 Bc5": "The bishop retreats to c5, where it still guards the knight on b4. Now c3 attacks the knight and prepares d4.",
   "e4 e5 Nf3 Nc6 Bc4 Bc5 b4 Bb6 a4 Nxb4 a5 Bc5 c3": "The pawn attacks the knight on b4, which will usually return to c6. After that d4 builds the big centre, with your a5 pawn gaining space on the queenside.",
   "e4 e5 Nf3 Nc6 Bc4 Bc5 b4 Bb6 a4 a6": "Black plays a6, which stops your pieces landing on b5. A simple developing move, Nc3, guards the e4 pawn and heads for d5.",
   "e4 e5 Nf3 Nc6 Bc4 Bc5 b4 Bb6 a4 a6 Nc3": "The knight develops and protects the e4 pawn. From c3 it can jump to d5, where it eyes the bishop on b6.",
@@ -58,10 +58,10 @@ module.exports = {
   "e4 e5 Nf3 Nc6 Bc4 Bc5 b4 Bb6 a4 a6 Nc3 Nf6 Nd5": "The knight reaches the centre and attacks both the f6 knight and the b6 bishop. Black will usually trade on d5, and after exd5 your pawn attacks the knight on c6.",
   "e4 e5 Nf3 Nc6 Bc4 Nf6 d4 exd4 O-O d5": "Black strikes back with d5, attacking the bishop on c4 and the e4 pawn. Taking on d5 opens the e-file towards Black's king.",
   "e4 e5 Nf3 Nc6 Bc4 Nf6 d4 exd4 O-O d5 exd5": "The pawn takes on d5 and now attacks the knight on c6. Black will usually recapture with the f6 knight, so Ng5 is the idea to have ready.",
-  "e4 e5 Nf3 Nc6 Bc4 Nf6 d4 exd4 O-O d5 exd5 Nxd5": "Black recaptures with the knight, which now stands on d5 in front of the f7 pawn. Ng5 attacks f7 and adds to the pressure from the bishop on c4.",
-  "e4 e5 Nf3 Nc6 Bc4 Nf6 d4 exd4 O-O d5 exd5 Nxd5 Ng5": "The knight attacks the f7 pawn, which only the king defends. Your bishop on c4 also presses on the d5 knight, so Black has to deal with several threats at once.",
-  "e4 e5 Nf3 Nc6 Bc4 Bc5 b4 Bxb4 c3 Ba5 d4 Nf6": "Black develops the knight and attacks the e4 pawn. Castling gets the king safe and the rook will come to e1 to support the centre.",
+  "e4 e5 Nf3 Nc6 Bc4 Nf6 d4 exd4 O-O d5 exd5 Nxd5": "Black recaptures with the knight, which now blocks the c4 bishop's diagonal to f7. Ng5 attacks f7, and the bishop on c4 already presses on the d5 knight.",
+  "e4 e5 Nf3 Nc6 Bc4 Nf6 d4 exd4 O-O d5 exd5 Nxd5 Ng5": "The knight attacks the f7 pawn, which only the king defends. Your bishop on c4 also presses on the d5 knight, so Black has to watch f7 and d5 at once.",
+  "e4 e5 Nf3 Nc6 Bc4 Bc5 b4 Bxb4 c3 Ba5 d4 Nf6": "Black develops the knight and attacks the e4 pawn, which has no defender at the moment. Castling gets the king safe and the rook can come to e1 next.",
   "e4 e5 Nf3 Nc6 Bc4 Bc5 b4 Bxb4 c3 Ba5 d4 d6": "Black supports the e5 pawn with d6 and keeps the bishop on a5, which pins your c3 pawn to the king. Qb3 adds pressure on b7 and, behind the bishop, on f7.",
-  "e4 e5 Nf3 Nc6 Bc4 Bc5 b4 Bxb4 c3 Ba5 d4 d6 Qb3": "The queen eyes the b7 pawn and lines up behind the bishop on c4 towards f7. Black will usually answer with Qd7 to cover both b7 and f7.",
+  "e4 e5 Nf3 Nc6 Bc4 Bc5 b4 Bxb4 c3 Ba5 d4 d6 Qb3": "The queen eyes the b7 pawn and lines up behind the bishop on c4 towards f7. Black will usually answer with Qd7, which defends f7 while the c8 bishop already covers b7.",
   "e4 e5 Nf3 Nc6 Bc4 Bc5 b4 Bxb4 c3 Ba5 d4 exd4 O-O dxc3": "Black takes the c3 pawn, leaving a pawn deep in your camp. Qb3 attacks the c3 pawn and lines up on f7 behind the bishop, and your pieces develop with tempo."
 };

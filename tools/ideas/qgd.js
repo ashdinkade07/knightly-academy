@@ -51,7 +51,7 @@ module.exports = {
   "d4 d5 c4 e6 Nc3 Nf6 Bg5 Be7 Nf3 O-O e3": "White supports the centre and opens the f1 bishop. You continue with ...h6, which asks the bishop on g5 what it wants to do.",
   "d4 d5 c4 e6 Nc3 Nf6 cxd5 exd5 Nf3 Be7 Bf4 O-O": "Castle and keep your structure solid. White will support the centre with e3, and your bishop can then go to f5, outside the pawn chain.",
   "d4 d5 c4 e6 Nc3 Nf6 cxd5 exd5 Nf3 Be7 Bg5 O-O": "Castle to get the king safe. White will probably play e3, and you can then ask the bishop what it wants with ...h6.",
-  "d4 d5 c4 e6 Nc3 Nf6 cxd5 exd5 Bg5 Be7 e3 O-O": "Castle. Your king is safe, and White will develop the other pieces, probably with Bd3. Keep your pawn on d5 solid.",
+  "d4 d5 c4 e6 Nc3 Nf6 cxd5 exd5 Bg5 Be7 e3 O-O": "Castle. Your king is tucked away, and White will develop the other pieces, probably with Bd3. Keep your pawn on d5 solid.",
   "d4 d5 c4 e6 Nc3 Nf6 Bg5 Be7 e3 O-O Rc1 h6": "Ask the bishop to decide. If it retreats to h4, you can continue with ...b6, the Tartakower setup.",
   "d4 d5 c4 e6 Nc3 Nf6 Bg5 Be7 Nf3 O-O e3 h6": "Ask the bishop to decide. If it retreats to h4, you can continue with ...b6, the Tartakower setup.",
   "d4 d5 c4 e6 Nc3 Nf6 cxd5 exd5 Nf3 Be7 Bf4 O-O e3": "White supports the centre. You develop the bishop to f5, outside the pawn chain, where it faces White's bishop on f4.",

@@ -54,6 +54,6 @@ module.exports = {
   "d4 Nf6 c4 e5 dxe5 Ng4 e4 Nxe5 f4 Nec6 Nf3": "White develops the knight and prepares to castle. Play ...Bc5, which controls the g1 square, so White cannot castle short for now.",
   "d4 Nf6 c4 e5 dxe5 Ng4 Bf4 Nc6 Nf3 Bb4 Nc3": "White blocks the check with the other knight, which is now pinned to the king. Add a third attacker to e5 with ...Qe7.",
   "d4 Nf6 c4 e5 d5 Bc5 Bg5 Bxf2 Kxf2 Ng4 Ke1": "White takes the king back to e1. The bishop on g5 has no defender, so take it with ...Qxg5.",
-  "d4 Nf6 c4 e5 Nc3 exd4 Qxd4 Nc6 Qh4 Nb4 Kd1": "The king guards c2 and stops the fork. Develop with ...Be7, which also adds a defender to the knight on f6 that the queen eyes.",
+  "d4 Nf6 c4 e5 Nc3 exd4 Qxd4 Nc6 Qh4 Nb4 Kd1": "The king guards c2 and stops the fork. Develop with ...Be7, which also protects the knight on f6 that the queen eyes.",
   "d4 Nf6 c4 e5 dxe5 Ng4 Nf3 Nc6 Bg5 Be7 Bxe7 Qxe7": "Recapture with the queen, so e5 is attacked three times and defended only by the knight on f3. White will usually continue with Nc3, and you can then regain the pawn."
 };

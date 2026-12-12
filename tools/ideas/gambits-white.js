@@ -54,11 +54,11 @@ module.exports = {
   "e4 d5 Nf3 dxe4 Ng5 Bf5 Nc3 Nf6": "Black adds a second defender to the e4 pawn. You can bring the queen to e2, adding a third attacker, and keep developing.",
   "c4 f5": "Black plays the Dutch type move ...f5. You can offer a pawn with e4, planning to meet ...fxe4 with Nc3 and develop quickly.",
   "d4 d5": "Black takes a share of the centre. You can play c4, the Queen's Gambit, to pull the d5 pawn away from the centre.",
-  "d4 e5": "Black offers a pawn in the Englund Gambit. You can take it with dxe5, and then develop with Nf3 and Bf4 to keep the extra pawn.",
+  "d4 e5": "Black offers a pawn in the Englund Gambit. You can take it with dxe5, and then develop with Nf3 and Bf4 to support the pawn.",
   "e4 c5 a3": "Prepare b4 by guarding it with the a-pawn. After ...Nc6, you can offer the pawn with b4 and recapture on b4 with the a-pawn, opening the a-file.",
   "e4 e6 b3": "Prepare Bb2, so the bishop looks down the long diagonal. If Black plays ...d5, you can develop the bishop, and after ...dxe4 you can attack the pawn with Nc3 and Qe2.",
   "e4 d5 d4": "Build a full centre. If Black takes on e4, you can develop with Nc3 and then play f3, as in the Blackmar-Diemer Gambit.",
   "e4 c6 d4": "Build a full centre. Black will usually play ...d5, and after Nc3 dxe4 you can offer a pawn with f3 for quick development.",
-  "e4 c6 Bc4": "Aim the bishop at f7 straight away. If Black plays ...d5, the bishop can go back to b3, keeping the pressure on f7 while the queen joins in with Qh5.",
+  "e4 c6 Bc4": "Aim the bishop at f7 straight away. If Black plays ...d5, the bishop can retreat to b3, where it stays safe and eyes the d5 pawn.",
   "d4 e5 dxe5": "Take the pawn. Black may fight back with ...d5 or ...Nc6, so develop with Nf3 and Bf4 and keep the e5 pawn guarded.",
 };

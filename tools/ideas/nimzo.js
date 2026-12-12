@@ -57,7 +57,7 @@ module.exports = {
   "d4 Nf6 c4 e6 Nc3 Bb4 f3 Nc6 e4": "White gets the big centre in. Strike at it with ...d5, which attacks both c4 and e4.",
   "d4 Nf6 c4 e6 Nc3 Bb4 Nf3 b6 Bg5": "The bishop pins your knight on f6 to the queen. Ask it a question with ...h6, which gains time before you bring out the bishop on b7.",
   "d4 Nf6 c4 e6 Nc3 Bb4 Bg5 h6 Bh4": "The bishop keeps the pin on the f6 knight. Strike at the centre with ...c5, which attacks the d4 pawn.",
-  "d4 Nf6 c4 e6 Nc3 Bb4 g3 O-O Bg2": "The bishop takes its place on the long diagonal and eyes the queenside. Challenge the centre with ...d5, which also controls e4.",
+  "d4 Nf6 c4 e6 Nc3 Bb4 g3 O-O Bg2": "The bishop takes its place on the long diagonal and eyes the b7 and a8 squares. Challenge the centre with ...d5, which also controls e4.",
   "d4 Nf6 c4 e6 Nc3 Bb4 Bd2 O-O Nf3": "White develops and supports the centre. Play ...b6, preparing ...Bb7 to fight for the e4 square.",
   "d4 Nf6 c4 e6 Nc3 Bb4 Qb3 c5 dxc5": "White takes the pawn, and the bishop on b4 is attacked by the queen. Play ...Nc6, which defends the bishop and adds pressure."
 };

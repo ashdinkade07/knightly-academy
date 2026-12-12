@@ -29,5 +29,5 @@ module.exports = {
   "e4 c6 Bc4 d5 exd5 cxd5 Bb3 Nc6 d4 Nf6 Nf3": "Develop the knight and prepare to castle. Your bishop on b3 still pressures d5, and you have a healthy centre pawn. Play solid, simple moves and complete your development.",
   "e4 c6 Bc4 d5 exd5 cxd5 Bb3 Nf6": "Black develops the knight and defends the d5 pawn. Take the centre with d4, then bring out your other pieces.",
   "e4 c6 Bc4 d5 exd5 cxd5 Bb3 Nf6 d4": "Take the centre with a pawn. It gives you space and opens the c1 bishop. Follow with Nf3 and castling.",
-  "e4 c6 Bc4 d5 Bb3 dxe4 Qh5 g6 Qh4 Nf6 Nc3": "The knight develops and attacks the e4 pawn a second time, together with the queen on h4. Black has to keep guarding e4, so look for the chance to trade on e4 and open lines against the king."
+  "e4 c6 Bc4 d5 Bb3 dxe4 Qh5 g6 Qh4 Nf6 Nc3": "The knight develops and attacks the e4 pawn a second time, together with the queen on h4. The f6 knight is the only defender of e4, so look for a chance to take on e4 and open the centre before Black castles."
 };

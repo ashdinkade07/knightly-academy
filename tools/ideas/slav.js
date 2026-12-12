@@ -45,7 +45,7 @@ module.exports = {
   "c4 c6 e4 d5 exd5 cxd5 cxd5": "White takes the second pawn. You can develop with ...Nf6, attack the d5 pawn and regain it with ...Nxd5.",
   "d4 d5 c4 c6 Nf3 Nf6 Nc3 dxc4": "Take the pawn and give your light squared bishop a free road to f5 or g4. White will usually play a4 to stop ...b5, and you can develop with ...Bf5.",
   "d4 d5 c4 c6 Nf3 Nf6 Nc3 a6": "This is the Chebanenko Slav. The pawn prepares ...b5 and keeps your options open, and you can watch for White's c5 grabbing space.",
-  "d4 d5 c4 c6 Nf3 Nf6 Nc3 g6": "Prepare ...Bg7, which will look at the centre. It is a flexible set-up, and you can answer cxd5 with ...cxd5, then castle.",
+  "d4 d5 c4 c6 Nf3 Nf6 Nc3 g6": "Prepare ...Bg7 and castling. It is a flexible set-up, and you can answer cxd5 with ...cxd5, then castle.",
   "d4 d5 c4 c6 Nf3 Nf6 e3 Bf5": "Develop the bishop outside the pawn chain, before ...e6 closes it in. It also eyes the b1 knight along the diagonal, and you can follow with ...e6 and ...Nbd7.",
   "d4 d5 c4 c6 Nc3 Nf6 e3 e6": "This is the Semi-Slav. The e6 pawn supports d5 and prepares ...Nbd7 and ...Bd6. The c8 bishop is blocked in for now, so plan ...dxc4 and ...b5 or ...c5 to free it.",
   "d4 d5 Bf4 Nf6 e3 c5 c3 Nc6": "Add pressure on d4 and develop the knight. It also eyes e5, and you can follow with ...e6 and ...Bd6.",
