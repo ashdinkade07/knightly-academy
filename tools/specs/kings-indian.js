@@ -13,7 +13,7 @@ module.exports = {
   blurb: "One setup against almost anything: ...Nf6, ...g6, ...Bg7, ...d6 and castle, then strike with ...e5 and attack with the f-pawn.",
   videos: [{ id: "kK0cq6UBt1Y", title: "Learn the King's Indian Setup | 10-Minute Chess Openings" }],
   pgn: `1. e4 d6 2. d4 Nf6 3. Nc3 (3. e5 dxe5 4. dxe5 Qxd1+) 3... g6 4. Nf3 (4. Be3 c6 5. Qd2 b5) 4... Bg7 5. Be2 O-O 6. O-O Bg4 7. h3 Bxf3 8. Bxf3 Nc6 9. Be3 e5 *`,
-  extraLines: [K + " e3 d6 Nf3 O-O Be2 Bg4 O-O Nfd7 h3 e5"],
+  extraLines: [K + " e3 d6 Nf3 O-O Be2 Bg4 O-O Nc6 h3 Bxf3 Bxf3 e5"],
   intro: "The King's Indian setup: knight to f6, fianchetto with ...g6 and ...Bg7, castle and ...d6. Then strike in the centre with ...e5, close it, and attack the king with ...f5. Against 1.e4, play ...d6 first (the Pirc), or ...Nf6 gets kicked by e5.",
   names: {
     [P]: "Against 1.e4: the Pirc setup",
@@ -43,6 +43,6 @@ module.exports = {
     [K + " e3 d6 Nf3 O-O"]: "Castle.",
     [K + " e3 d6 Nf3 O-O Be2 Bg4"]: "The bishop comes out. You don't need to take on f3 unless you are attacked.",
     [K + " e3 d6 Nf3 O-O Be2 Bg4 O-O Nfd7"]: "Slide the knight back to d7: the bishop on g7 sees the centre, and ...e5 is ready.",
-    [K + " e3 d6 Nf3 O-O Be2 Bg4 O-O Nfd7 h3 e5"]: "...e5. Close the centre, then attack with ...f5. Never ...f5 on its own before the centre is closed."
+    [K + " e3 d6 Nf3 O-O Be2 Bg4 O-O Nc6 h3 Bxf3 Bxf3 e5"]: "...e5. Close the centre, then attack with ...f5. Never ...f5 on its own before the centre is closed."
   }
 };
