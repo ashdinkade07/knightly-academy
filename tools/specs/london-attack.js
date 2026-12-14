@@ -1,7 +1,7 @@
 /* Source: GothamChess, "Learn the London System | 10-Minute Chess Openings" (49H728S_VjM).
    The video has no move list: every line is built from moves spoken in it. Black's 7...b6 in the main line and
    Black's 3...e6 and 4...Nf6 in the ...Bf5 line are my choice of normal moves. In the ...Qb6 trap the caption says
-   "knight d5", but the only knight jump that threatens Nc7+ is 5.Nb5, which is used here. Notes: my own words. */
+   "knight d5", but 5.Nxd5 (engine: about +6 here) is used rather than 5.Nb5. Notes: my own words. */
 const M = "d4 d5 Bf4 Nf6 e3 e6 Nf3 Bd6 Bg3 O-O Bd3 Nc6 c3";
 const G = "d4 Nf6 Bf4 g6 Nc3";
 module.exports = {
@@ -12,7 +12,7 @@ module.exports = {
   art: "Bf4 Nc3 h4",
   blurb: "A sharper London: the Ne5 clamp, Nc3 tricks against ...Qb6, Qb3 against an early ...Bf5, h4-h5 against the fianchetto and the Vaganian Gambit.",
   videos: [{ id: "49H728S_VjM", title: "Learn the London System | 10-Minute Chess Openings" }],
-  pgn: `1. d4 d5 (1... Nf6 2. Bf4 g6 (2... c5 3. d5 Qb6 (3... d6 4. Nc3) 4. Nc3 Qxb2 5. Bd2) 3. Nc3 d5 (3... Bg7 4. e4 d6 5. Qd2) 4. e3 Bg7 5. h4 O-O (5... h5 6. Nf3) 6. h5) 2. Bf4 Nf6 (2... c5 3. e3 Qb6 4. Nc3 Qxb2 5. Nb5) (2... Bf5 3. c4 e6 4. Nc3 Nf6 5. Qb3) 3. e3 e6 4. Nf3 Bd6 5. Bg3 O-O 6. Bd3 Nc6 7. c3 b6 8. Nbd2 Qe7 9. Ne5 *`,
+  pgn: `1. d4 d5 (1... Nf6 2. Bf4 g6 (2... c5 3. d5 Qb6 (3... d6 4. Nc3) 4. Nc3 Qxb2 5. Bd2) 3. Nc3 d5 (3... Bg7 4. e4 d6 5. Qd2) 4. e3 Bg7 5. h4 O-O (5... h5 6. Nf3) 6. h5) 2. Bf4 Nf6 (2... c5 3. e3 Qb6 4. Nc3 Qxb2 5. Nxd5) (2... Bf5 3. c4 e6 4. Nc3 Nf6 5. Qb3) 3. e3 e6 4. Nf3 Bd6 5. Bg3 O-O 6. Bd3 Nc6 7. c3 b6 8. Nbd2 Qe7 9. Ne5 *`,
   intro: "The London has a lazy reputation, but you can put real pressure on your opponent. Watch how Black sets up: does ...c5 come, does the light-squared bishop come out early, does Black fianchetto? Each one has an aggressive answer.",
   chapterRoots: ["d4 d5 Bf4 Nf6", "d4 Nf6 Bf4 g6", "d4 Nf6 Bf4 c5"],
   names: {
@@ -36,7 +36,7 @@ module.exports = {
     [M + " b6 Nbd2 Qe7 Ne5"]: "...Qe7 prepares ...e5, the million-dollar square. Hop in there first: the knight on e5 is backed by the pawn and the bishop. Next f4, and the queen goes to h5, f3 or h3.",
     "d4 d5 Bf4 c5 e3": "Against ...c5, e3 is always good. Don't take on c5.",
     "d4 d5 Bf4 c5 e3 Qb6 Nc3": "Against ...Qb6, the tricky Nc3. Taking on b2 is too dangerous.",
-    "d4 d5 Bf4 c5 e3 Qb6 Nc3 Qxb2 Nb5": "Nb5! Nc7+ is coming, and the queen can get trapped. If Black does not take b2, play Rb1.",
+    "d4 d5 Bf4 c5 e3 Qb6 Nc3 Qxb2 Nxd5": "Nxd5! The knight takes a free centre pawn and threatens Nc7+ forking king and rook, and Black's queen is far from home. Nb5 also keeps an edge, but this wins a pawn and keeps every threat.",
     "d4 d5 Bf4 Bf5 c4": "Against an early ...Bf5, switch into a Queen's Gambit: c4.",
     "d4 d5 Bf4 Bf5 c4 e6 Nc3": "Develop.",
     "d4 d5 Bf4 Bf5 c4 e6 Nc3 Nf6 Qb3": "Qb3 hits b7, which the bishop left behind.",

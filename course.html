@@ -184,13 +184,13 @@
     /* Load only the course named in the address, for example course.html?c=vienna */
     (function () {
       var id = (new URLSearchParams(location.search).get("c") || "london").replace(/[^a-z0-9-]/g, "");
-      document.write('<script src="course-' + id + '.js?v=29"><\/script>');
+      document.write('<script src="course-' + id + '.js?v=30"><\/script>');
     })();
   </script>
   <script src="srs.js?v=1"></script>
   <script src="progress.js?v=14"></script>
   <script src="eval.js?v=3"></script>
   <script src="history.js?v=3"></script>
-  <script src="course.js?v=29"></script>
+  <script src="course.js?v=30"></script>
 </body>
 </html>

@@ -15,7 +15,7 @@ module.exports = {
   extraLines: [
     P + " Na5 b4",
     P + " Nb8 Nxe5 d6 Bb5+ c6 dxc6 dxe5 cxb7+ Bd7 bxa8=Q",
-    P + " Nb8 Nxe5 d6 Bb5+ Nd7 Nc6",
+    P + " Nb8 Nxe5 d6 Bb5+ Nd7 Nxd7 Bxd7 Qe2",
     F + " Ke6 Nc3",
     F + " Kg8 Qxd5+ Be6 Qxe6#"
   ],
@@ -60,7 +60,8 @@ module.exports = {
     [P + " Nb8 Nxe5 d6 Bb5+ c6 dxc6"]: "If Black blocks with the pawn, take it.",
     [P + " Nb8 Nxe5 d6 Bb5+ c6 dxc6 dxe5 cxb7+"]: "If Black takes your knight, cxb7 is a discovered check from the bishop...",
     [P + " Nb8 Nxe5 d6 Bb5+ c6 dxc6 dxe5 cxb7+ Bd7 bxa8=Q"]: "...and you take the rook and make a new queen.",
-    [P + " Nb8 Nxe5 d6 Bb5+ Nd7 Nc6"]: "If Black blocks with the knight, Nc6 attacks the queen, which has no squares. You win it.",
+    [P + " Nb8 Nxe5 d6 Bb5+ Nd7 Nxd7"]: "If Black blocks with the knight, take it. Nc6 looks like it traps the queen, but ...bxc6 simply takes the knight.",
+    [P + " Nb8 Nxe5 d6 Bb5+ Nd7 Nxd7 Bxd7 Qe2"]: "Qe2 pins the knight on e4 to the king, and gives you a clear edge.",
     "e4 e5 Nf3 Nc6 Bc4": "The Fried Liver: bishop to c4, aiming at f7.",
     "e4 e5 Nf3 Nc6 Bc4 Nf6 Ng5": "Once Black plays ...Nf6, the knight jumps to g5 and attacks f7.",
     "e4 e5 Nf3 Nc6 Bc4 Nf6 Ng5 d5 exd5": "Take on d5.",

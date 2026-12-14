@@ -37,7 +37,7 @@ module.exports = {
     [M + " a6 a4 g6 Bc4 Bg7 O-O Nf6 d3 O-O Qe1"]: "Qe1 is the cornerstone of the Grand Prix. With f4 played, the queen uses the dark squares to swing to h4.",
     [M + " a6 a4 g6 Bc4 Bg7 O-O Nf6 d3 O-O Qe1 Rb8 f5"]: "f5, even if it looks like it costs a pawn. It opens everything.",
     [M + " a6 a4 g6 Bc4 Bg7 O-O Nf6 d3 O-O Qe1 Rb8 f5 Nd4 Qh4"]: "Queen to h4. Let Black grab things: you have many pieces in the attack.",
-    [M + " a6 a4 g6 Bc4 Bg7 O-O Nf6 d3 O-O Qe1 Rb8 f5 Nd4 Qh4 Nxc2 Bh6"]: "Bh6. Magnus just gives up the rook on a1 and trades off the defender of the king.",
+    [M + " a6 a4 g6 Bc4 Bg7 O-O Nf6 d3 O-O Qe1 Rb8 f5 Nd4 Qh4 Nxc2 Bh6"]: "Bh6. Magnus just gives up the rook on a1 and trades off the defender of the king. This is the game move and it is very hard for Black to handle, but the engine says the quiet fxg6 is even stronger here.",
     [M + " a6 a4 g6 Bc4 Bg7 O-O Nf6 d3 O-O Qe1 Rb8 f5 Nd4 Qh4 Nxc2 Bh6 Nxa1 fxg6"]: "Open the f-file.",
     [M + " a6 a4 g6 Bc4 Bg7 O-O Nf6 d3 O-O Qe1 Rb8 f5 Nd4 Qh4 Nxc2 Bh6 Nxa1 fxg6 hxg6 Ng5"]: "Ng5 brings one more attacker, with Qh7 in the air.",
     [M + " a6 a4 g6 Bc4 Bg7 O-O Nf6 d3 O-O Qe1 Rb8 f5 Nd4 Qh4 Nxc2 Bh6 Nxa1 fxg6 hxg6 Ng5 e6 Bxg7"]: "Take on g7.",

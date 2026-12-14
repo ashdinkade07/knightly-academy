@@ -37,10 +37,10 @@
   const BRANCH_A = [
     W("f3e5", "Ne5", "The knight lands on a strong central square.", "Move the f3 knight forward to e5."),
     B("c6e5", "Nxe5", "Black trades knights."),
-    W("g3e5", "Bxe5", "The bishop recaptures and rules the long diagonal.", "Capture on e5 with your g3 bishop."),
-    B("d6e5", "Bxe5", "Black trades bishops."),
-    W("d4e5", "dxe5", "Your pawn now attacks the knight on f6.", "Capture on e5 with your d-pawn."),
-    B("f6d7", "Nd7", "Black moves the attacked knight away.")
+    W("d4e5", "dxe5", "The pawn forks the bishop on d6 and the knight on f6. Black cannot save both.", "Capture on e5 with your d-pawn."),
+    B("d6e7", "Be7", "Black saves the bishop."),
+    W("e5f6", "exf6", "You win a piece.", "Take the knight on f6."),
+    B("e7f6", "Bxf6", "Black recaptures, but you are a piece up.")
   ];
 
   /* Plan 2: castle, Qe2, then the e4 break */
@@ -334,8 +334,8 @@
             ],
             teach: [
               SM(FULL_A, 16, "Plan 1. e5 is a great square for your knight. Your d4 pawn supports it, and Black's only way to chase it is ...f6, which weakens their king. Jump in.", "Plan 1: Ne5", { lit: ["e5", "d4"] }),
-              SM(FULL_A, 18, "Black took with the knight. Recapture with your bishop on g3. This is why you kept it. It lands on the long diagonal.", "Plan 1: Ne5", { lit: ["e5", "g3"] }),
-              SM(FULL_A, 20, "Black traded bishops too. Take back with the d-pawn. It attacks the knight on f6, and Black has to move it.", "Plan 1: Ne5", { lit: ["e5", "f6"] }),
+              SM(FULL_A, 18, "Black took with the knight, but this is a mistake. Recapture with the d-pawn: it attacks the bishop on d6 and the knight on f6 at once, and Black cannot save both.", "Plan 1: Ne5", { lit: ["e5", "d6", "f6"] }),
+              SM(FULL_A, 20, "Black saved the bishop. Take the knight on f6, and you are a piece up.", "Plan 1: Ne5", { lit: ["f6", "e5"] }),
               SM(BXE5_LINE, 18, "A branch: Black takes with the bishop first. The recapture is the same, Bxe5.", "Plan 1: Ne5", { lit: ["e5", "g3"] }),
               SM(BXE5_LINE, 20, "Black's knight takes on e5 and you play dxe5. The pawn attacks f6 again. Same structure, different move order.", "Plan 1: Ne5", { lit: ["e5", "f6"] }),
               SM(FULL_B, 20, "Plan 2. King safe, everything developed: open the centre with e4. It challenges Black's pawn on d5.", "Plan 2: the e4 break", { lit: ["e4", "d5"] }),

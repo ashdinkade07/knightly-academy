@@ -31,7 +31,7 @@ module.exports = {
   "e4 e5 Nf3 Nc6 Bc4 Nf6 Ng5 d5 exd5 b5 Bf1 Nd4 c3 Nxd5 cxd4 Qxg5 Bxb5": "Take the b5 pawn with check, along the diagonal that the knight left open. Black can block with ...c6 or move the king, and any king move costs the right to castle.",
   "e4 e5": "Black answers symmetrically and claims the centre too. Nf3 develops a piece and attacks the e5 pawn.",
   "e4 e5 Nf3 Nc6 Bc4 Nf6 Ng5 d5 exd5 b5 Bf1 Nd4 c3 Nxd5 cxd4 Qxg5": "Black takes the knight on g5 with the queen. You continue with Bxb5, which gives check along the diagonal that the knight on c6 has left open.",
-  "e4 e5 Nf3 Nc6 Bc4 Nf6 Ng5 d5 exd5 b5 Bf1 Nd4 c3 Nxd5 cxd4 Qxg5 Bxb5 Kd8": "Black moves the king instead of blocking the check, and gives up castling. You can open the centre with dxe5 or bring the queen out with Qf3.",
+  "e4 e5 Nf3 Nc6 Bc4 Nf6 Ng5 d5 exd5 b5 Bf1 Nd4 c3 Nxd5 cxd4 Qxg5 Bxb5 Kd8": "Black moves the king instead of blocking the check, and gives up castling. Castle and keep your king safe. Grabbing with dxe5 lets Black play ...Qxg2.",
   "e4 e5 Nf3 Nc6 Bc4 Nf6 Ng5 Qe7": "Black defends f7 a second time with the queen. Bxf7 still comes with check, and if the queen recaptures, your knight takes it.",
   "e4 e5 Nf3 Nc6 Bc4 Nf6 Ng5 h6": "Black attacks the knight on g5 with a pawn, but f7 is still defended only by the king. Nxf7 forks the queen and the rook, and the bishop on c4 guards the knight.",
   "e4 e5 Nf3 Nc6 Bc4 Nf6 Ng5 Bc5 Bxf7": "Take the pawn with the bishop and give check. The king cannot recapture, because the knight on g5 guards f7. Black's bishop on c5 aims at f2, but your king guards that square.",
