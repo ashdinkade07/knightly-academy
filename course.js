@@ -772,7 +772,14 @@
   function tryMove(from, to, promo) {
     if (phase === "learn") return learnTry(from, to, promo);
     if (finished || !mine(ply) || (phase !== "practice" && phase !== "quiz")) return false;
-    const it = line[ply];
+    let it = line[ply];
+    /* In a quiz or drill, a move that another variation of the same position plays is also right: carry on in that variation */
+    if (phase === "quiz" && from + to + (promo || "") !== it.m && quiz.queue[quiz.qi] && quiz.queue[quiz.qi].kind === "line") {
+      const uci = from + to + (promo || "");
+      const pool = (item().quiz && item().quiz.pool) || [];
+      const alt = pool.find(v => v.line !== line && v.line[ply] && v.line[ply].m === uci && v.line.slice(0, ply).every((m, k) => m.m === line[k].m));
+      if (alt) { line = alt.line; endPly = line.length; quiz.queue[quiz.qi].v = alt; it = line[ply]; }
+    }
     if (from + to + (promo || "") === it.m) {
       shown.n = ply + 1;
       ply++; hintLevel = 0;
