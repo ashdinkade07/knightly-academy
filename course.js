@@ -46,6 +46,28 @@
     });
   });
 
+  /* Every variation starts from the opening position: Learn walks through the moves that used to be skipped
+     at the start of each variation, and Practice and the quizzes make the player play the whole line from move 1. */
+  DATA.chapters.forEach(ch => ch.studies.forEach(st => {
+    if (st.slides.fromStart) return;
+    st.slides.fromStart = true;
+    const side = DATA.side === "black" ? 1 : 0, opp = side ? "White" : "Black", out = [];
+    st.slides.forEach((sl, k) => {
+      if (sl.line && (k === 0 || st.slides[k - 1].line !== sl.line)) {
+        for (let i = side; i < sl.at; i += 2) {
+          const it = sl.line[i], prev = i > 0 ? sl.line[i - 1] : null;
+          if (!it) break;
+          out.push({ at: i, text: (prev ? opp + " played " + prev.san + ". " + (prev.note || "") + " " : "") + (it.full || it.note || ""),
+                     lit: [], arrows: [[it.m.slice(0, 2), it.m.slice(2, 4)]], line: sl.line, branch: sl.branch });
+        }
+      }
+      out.push(sl);
+    });
+    st.slides.length = 0;
+    out.forEach(x => st.slides.push(x));
+    st.slides.fromStart = true;
+  }));
+
   function load(key, fallback) {
     try { const v = localStorage.getItem(key); return v === null ? fallback : JSON.parse(v); } catch (e) { return fallback; }
   }
@@ -217,6 +239,24 @@
       seg.className = pos < at ? "seg-done" : pos === at || (i === n - 1 && at >= total - 1) ? "seg-now" : "";
       el.append(seg);
     }
+  }
+
+  /* Learn bar: one segment per variation (slides that share a line), the current one filling as you go */
+  function setVariationSteps(slides, at) {
+    const el = $("stage-steps");
+    el.textContent = "";
+    const lines = [];
+    slides.forEach(sl => { if (lines.indexOf(sl.line) === -1) lines.push(sl.line); });
+    el.hidden = !lines.length;
+    const cur = lines.indexOf(slides[at].line);
+    const inLine = slides.filter(sl => sl.line === slides[at].line);
+    const pct = Math.round(100 * (inLine.indexOf(slides[at]) + 1) / inLine.length);
+    lines.forEach((ln, i) => {
+      const seg = document.createElement("i");
+      seg.className = i < cur ? "seg-done" : i === cur ? "seg-now" : "";
+      if (i === cur) seg.style.background = "linear-gradient(90deg, #6fe3ff " + pct + "%, #2b3444 " + pct + "%)";
+      el.append(seg);
+    });
   }
 
   /* Show or hide the action buttons */
@@ -634,7 +674,7 @@
     const metaParts = s.branch ? [{ text: "Branch: " + s.branch, cls: "branch" }] : [];
     metaParts.push({ text: "Step " + (slideIdx + 1) + " of " + st.slides.length, cls: "meta-text" });
     setMeta(metaParts);
-    setSteps(st.slides.length, slideIdx);
+    setVariationSteps(st.slides, slideIdx);
     const back = { label: "Back", disabled: slideIdx === 0, run: () => { slideIdx--; renderSlide(); } };
     if (learnMove) {
       setButtons({ back: back, hint: { label: "Hint" } });
@@ -665,7 +705,7 @@
     runIdx = typeof r === "number" ? r : 0;
     const run = st.runs[runIdx];
     phase = "practice"; token++;
-    line = run.line; ply = run.prelude; endPly = line.length; hintLevel = 0; finished = false;
+    line = run.line; ply = 0; endPly = line.length; hintLevel = 0; finished = false;
     lastMine = null; showLastNote(null);
     if (review) { reviewing = true; runMisses.delete(runIdx); }
     else {
@@ -906,7 +946,7 @@
     const q = quiz.queue[quiz.qi], v = q.v;
     line = v.line; quiz.wrongHere = 0; finished = false;
     if (q.kind === "spot") { ply = q.ply; endPly = q.ply + 1; }
-    else { ply = v.prelude; endPly = line.length; }
+    else { ply = 0; endPly = line.length; }
     phase = "quiz";
     showAt(line, ply);
     hideResult();

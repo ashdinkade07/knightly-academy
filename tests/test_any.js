@@ -79,10 +79,10 @@ D.chapters.forEach((ch,ci)=>{
     ok(txt("mode-pill")==="Skill","skill mode "+st.id);
     st.runs.forEach((r,ri)=>{
       if(firstStudy&&ri===0){drag(WA.slice(0,2),WA.slice(2));ok(txt("coach-sub").startsWith("That is not the move"),"off-book rejected");click("btn-hint");ok(txt("coach-sub").startsWith("Hint: the highlighted")&&!txt("coach-sub").includes("d4"),"hint lights piece")}
-      for(let q=fst(r.prelude);q<r.line.length;q+=2) mv(r.line[q].m);
+      for(let q=SIDE;q<r.line.length;q+=2) mv(r.line[q].m);
       if(ri<st.runs.length-1){ok(txt("btn-primary")==="Next variation","manual next run");click("btn-primary")}
     });
-    if(firstStudy){ok(txt("btn-primary")==="Review misses","misses replayed");click("btn-primary");const r=st.runs[0];for(let q=fst(r.prelude);q<r.line.length;q+=2)mv(r.line[q].m)}
+    if(firstStudy){ok(txt("btn-primary")==="Review misses","misses replayed");click("btn-primary");const r=st.runs[0];for(let q=SIDE;q<r.line.length;q+=2)mv(r.line[q].m)}
     ok(txt("mode-pill")==="Skill complete","skill complete "+st.id+" got "+txt("mode-pill"));
     xpExpected+=firstStudy?15:25;ok(xp()===xpExpected,"xp after skill "+st.id+" "+xp()+" vs "+xpExpected);
     firstStudy=false;
@@ -104,12 +104,12 @@ D.chapters.forEach((ch,ci)=>{
     rnd=0.3;click("btn-primary");
     const p2=shuffleLike(ch.quiz.pool).slice(0,Math.min(ch.quiz.count,ch.quiz.pool.length));
     drag(WA.slice(0,2),WA.slice(2));
-    p2.forEach(v=>{for(let k=fst(v.prelude);k<v.line.length;k+=2)mv(v.line[k].m)});
+    p2.forEach(v=>{for(let k=SIDE;k<v.line.length;k+=2)mv(v.line[k].m)});
     ok(txt("coach-text").includes("missed"),"missed position returns");
-    mv(p2[0].line[fst(p2[0].prelude)].m);
+    mv(p2[0].line[SIDE].m);
   } else {
     click("btn-primary");
-    picks.forEach(v=>{for(let k=fst(v.prelude);k<v.line.length;k+=2)mv(v.line[k].m)});
+    picks.forEach(v=>{for(let k=SIDE;k<v.line.length;k+=2)mv(v.line[k].m)});
   }
   ok(txt("mode-pill")==="Test passed","test passed "+ch.id+" got "+txt("mode-pill"));
   xpExpected+=30;ok(xp()===xpExpected,"xp after test "+ch.id);
@@ -133,7 +133,7 @@ click("btn-primary");
   const shuffleLike=a=>{const r=a.slice();for(let i=r.length-1;i>0;i--){const j=Math.floor(rnd*(i+1));const t=r[i];r[i]=r[j];r[j]=t}return r};
   const pool=[];D.chapters.forEach(ch=>ch.studies.forEach(st=>st.runs.forEach(r=>pool.push(r))));
   const picks=shuffleLike(pool).slice(0,Math.min(5,pool.length));
-  picks.forEach(v=>{for(let k=fst(v.prelude);k<v.line.length;k+=2)mv(v.line[k].m)});
+  picks.forEach(v=>{for(let k=SIDE;k<v.line.length;k+=2)mv(v.line[k].m)});
   ok(txt("mode-pill")==="Drill complete","drill complete, got "+txt("mode-pill"));
   const sv=JSON.parse(localStorage.getItem("knightly-course3-"+CID));
   ok(sv.drills===1&&sv.lastDrill>0,"drill recorded "+sv.drills);

@@ -4,7 +4,6 @@
    Not taken from any paid course. Notes and explanations: my own words. */
 module.exports = {
  "id": "caro-kann-bonus",
- "mergedInto": "caro-kann",
  "title": "Caro-Kann Bonus Lines",
  "catalog": "Caro-Kann Bonus Lines",
  "side": "black",

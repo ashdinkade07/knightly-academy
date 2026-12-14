@@ -77,10 +77,10 @@ D.chapters.forEach((ch,ci)=>{
     ok(txt("mode-pill")==="Skill","skill mode "+st.id);
     st.runs.forEach((r,ri)=>{
       if(firstStudy&&ri===0){drag("a2","a3");ok(txt("coach-sub").startsWith("That is not the move"),"off-book rejected");click("btn-hint");ok(txt("coach-sub").startsWith("Hint: the highlighted")&&!txt("coach-sub").includes("d4"),"hint lights piece")}
-      for(let q=r.prelude;q<r.line.length;q+=2) mv(r.line[q].m);
+      for(let q=r.prelude%2;q<r.line.length;q+=2) mv(r.line[q].m);
       if(ri<st.runs.length-1){ok(txt("btn-primary")==="Next variation","manual next run");click("btn-primary")}
     });
-    if(firstStudy){ok(txt("btn-primary")==="Review misses","misses replayed");click("btn-primary");const r=st.runs[0];for(let q=r.prelude;q<r.line.length;q+=2)mv(r.line[q].m)}
+    if(firstStudy){ok(txt("btn-primary")==="Review misses","misses replayed");click("btn-primary");const r=st.runs[0];for(let q=r.prelude%2;q<r.line.length;q+=2)mv(r.line[q].m)}
     ok(txt("mode-pill")==="Skill complete","skill complete "+st.id+" got "+txt("mode-pill"));
     xpExpected+=firstStudy?15:25;ok(xp()===xpExpected,"xp after skill "+st.id+" "+xp()+" vs "+xpExpected);
     firstStudy=false;
@@ -102,12 +102,12 @@ D.chapters.forEach((ch,ci)=>{
     rnd=0.3;click("btn-primary");
     const p2=shuffleLike(ch.quiz.pool).slice(0,Math.min(ch.quiz.count,ch.quiz.pool.length));
     drag("a2","a3");
-    p2.forEach(v=>{for(let k=v.prelude;k<v.line.length;k+=2)mv(v.line[k].m)});
+    p2.forEach(v=>{for(let k=0;k<v.line.length;k+=2)mv(v.line[k].m)});
     ok(txt("coach-text").includes("missed"),"missed position returns");
-    mv(p2[0].line[p2[0].prelude].m);
+    mv(p2[0].line[0].m);
   } else {
     click("btn-primary");
-    picks.forEach(v=>{for(let k=v.prelude;k<v.line.length;k+=2)mv(v.line[k].m)});
+    picks.forEach(v=>{for(let k=0;k<v.line.length;k+=2)mv(v.line[k].m)});
   }
   ok(txt("mode-pill")==="Test passed","test passed "+ch.id+" got "+txt("mode-pill"));
   xpExpected+=30;ok(xp()===xpExpected,"xp after test "+ch.id);

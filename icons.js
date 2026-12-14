@@ -50,6 +50,7 @@ const COURSE_ICONS = {
   "Larsen's Opening (1.b3)":{"p":"P","t":"1.b3"},
   "Bird Opening":{"p":"P","t":"1.f4"},
   "English Opening":{"p":"P","t":"1.c4"},
+  "Attacking the Caro-Kann":{"p":"P","t":"1.e4"},
   "Hillbilly Attack":{"p":"B","t":"2.Bc4"},
   "1.e4 Repertoire: Open Games":{"p":"P","t":"1.e4"},
   "1.e4 Repertoire: Other Defenses":{"p":"P","t":"1.e4"},
