@@ -4,6 +4,7 @@
 const D = "e4 c6 d4 d5";
 module.exports = {
   id: "caro-kann",
+  merge: ["caro-kann-bonus"],
   title: "Defending with the Caro-Kann",
   catalog: "Defending with the Caro-Kann",
   side: "black",

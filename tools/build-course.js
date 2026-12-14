@@ -106,7 +106,7 @@ function describe(mv) {
   return s;
 }
 
-function build(spec) {
+function build(spec, opts) {
   const SIDE = spec.side === "black" ? 1 : 0, ME = SIDE ? "Black" : "White", OPP = SIDE ? "White" : "Black";
   const mine = i => i % 2 === SIDE;
   const norm = o => { const r = {}; Object.keys(o || {}).forEach(k => { r[k.trim().split(/\s+/).map(clean).join(" ")] = o[k]; }); return r; };
@@ -336,9 +336,31 @@ function build(spec) {
     return s;
   }).join(",\n");
   out += "\n    ]\n  };\n})();\n";
-  fs.writeFileSync(path.join(ROOT, "course-" + spec.id + ".js"), out);
+  /* A spec can absorb other courses: "merge: ['other-id']" appends their chapters (marked "Bonus: ") to this course,
+     and the absorbed spec sets "mergedInto" so it no longer gets a course file of its own. */
+  if (opts && opts.capture) opts.capture.out = out;
+  else {
+    for (const mid of spec.merge || []) {
+      const cap = {}; build(require(path.join(__dirname, "specs", mid + ".js")), { capture: cap });
+      out = mergeText(out, cap.out);
+    }
+    const file = path.join(ROOT, "course-" + spec.id + ".js");
+    if (spec.mergedInto) { if (fs.existsSync(file)) fs.unlinkSync(file); } else fs.writeFileSync(file, out);
+  }
   const studies = chapters.reduce((a, c) => a + c.lessons.length, 0);
   return { id: spec.id, chapters: chapters.length, studies: studies, lines: LINES.length, dropped: dropped };
+}
+
+
+/* Joins the chapters of a second built course onto the end of the first (shifting its line numbers). */
+function mergeText(host, extra) {
+  const LRE = /^  const L = (.*);$/m, hostL = JSON.parse(host.match(LRE)[1]), extraL = JSON.parse(extra.match(LRE)[1]);
+  const body = t => t.slice(t.indexOf("    chapters: [\n") + "    chapters: [\n".length, t.lastIndexOf("\n    ]\n  };"));
+  const shifted = body(extra).replace(/\bL\[(\d+)\]/g, (a, n) => "L[" + (+n + hostL.length) + "]")
+    .replace(/^(      \{ id: "[^"]*", title: ")/gm, "$1Bonus: ");
+  let out = host.replace(LRE, () => "  const L = " + JSON.stringify(hostL.concat(extraL)) + ";");
+  const end = out.lastIndexOf("\n    ]\n  };");
+  return out.slice(0, end) + ",\n" + shifted + out.slice(end);
 }
 
 module.exports = { build, parsePgn, resolve, describe, specLines };
