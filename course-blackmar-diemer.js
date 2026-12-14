@@ -26,7 +26,7 @@
               { at: 16, text: "Black plays 8...e6. Castle queenside. Rooks to the open files, a knight to e5 and pawns forward: that is the dream Blackmar-Diemer.", lit: [], arrows: [["e1","c1"]], line: L[0], branch: "5...Bf5" }
             ] },
           { id: "blackmar-diemerc1s2", title: "5...Bg4", goal: "",
-            runs: [{ branch: "5...Bg4", title: "8...Nbd7 9.Qe2 9...e6", prelude: 2, line: L[1] }, { branch: "5...Bg4", title: "8...e6 9.Bg2 9...c6", prelude: 2, line: L[2] }, { branch: "5...Bg4", title: "6.Bc4 6...e6 7.Be3", prelude: 2, line: L[3] }],
+            runs: [{ branch: "5...Bg4", title: "6.h3 6...Bh5 7.g4 7...Bg6 8.Ne5 8...Nbd7", prelude: 2, line: L[1] }, { branch: "5...Bg4", title: "6.h3 6...Bh5 7.g4 7...Bg6 8.Ne5 8...e6", prelude: 2, line: L[2] }, { branch: "5...Bg4", title: "6.Bc4 6...e6 7.Be3", prelude: 2, line: L[3] }],
             teach: [
               { at: 10, text: "Black pins your f3 knight against your queen. It is a natural move, and you can ask the bishop a question at once. Against ...Bg4, ask the bishop with h3.", lit: [], arrows: [["h2","h3"]], line: L[1], branch: "5...Bg4" },
               { at: 12, text: "Black keeps the pin. You now have the chance to attack the bishop with a pawn. Chase it with g4.", lit: [], arrows: [["g2","g4"]], line: L[1], branch: "5...Bg4" },
@@ -51,7 +51,7 @@
             ] }
         ],
         quiz: { id: "blackmar-diemerc1q", title: "Chapter 1 test", count: 3, intro: "Play the White moves from this chapter. Black picks a random line.",
-          pool: [{ title: "5...Bf5", prelude: 2, line: L[0] }, { title: "8...Nbd7 9.Qe2 9...e6", prelude: 2, line: L[1] }, { title: "8...e6 9.Bg2 9...c6", prelude: 2, line: L[2] }, { title: "6.Bc4 6...e6 7.Be3", prelude: 2, line: L[3] }, { title: "Bogoljubow Defense", prelude: 2, line: L[4] }] } },
+          pool: [{ title: "5...Bf5", prelude: 2, line: L[0] }, { title: "6.h3 6...Bh5 7.g4 7...Bg6 8.Ne5 8...Nbd7", prelude: 2, line: L[1] }, { title: "6.h3 6...Bh5 7.g4 7...Bg6 8.Ne5 8...e6", prelude: 2, line: L[2] }, { title: "6.Bc4 6...e6 7.Be3", prelude: 2, line: L[3] }, { title: "Bogoljubow Defense", prelude: 2, line: L[4] }] } },
       { id: "blackmar-diemerc2", title: "Other tries", summary: "8 studies with 8 lines from the video, master games and Chess.com games.",
         lessons: [
           { id: "blackmar-diemerc2s1", title: "4...e3", goal: "",

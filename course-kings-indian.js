@@ -21,7 +21,7 @@
               { at: 7, text: "White recaptures and attacks your knight again. You can swap queens on d1 and then deal with the pawn on e5, which is far from home. Take the queen with check. This is not good for White.", lit: [], arrows: [["d8","d1"]], line: L[0], branch: "3.e5? dxe5" }
             ] },
           { id: "kings-indianc1s2", title: "Normal development", goal: "",
-            runs: [{ branch: "Normal development", title: "7.h3 7...Bxf3 8.Bxf3", prelude: 0, line: L[1] }, { branch: "Normal development", title: "Against 7.Be3", prelude: 0, line: L[2] }, { branch: "Normal development", title: "Against 5.Bc4", prelude: 0, line: L[3] }, { branch: "Normal development", title: "Classical Variation, Schlechter Variation", prelude: 0, line: L[4] }],
+            runs: [{ branch: "Normal development", title: "5.Be2 5...O-O 6.O-O 6...Bg4 7.h3 7...Bxf3", prelude: 0, line: L[1] }, { branch: "Normal development", title: "Against 7.Be3", prelude: 0, line: L[2] }, { branch: "Normal development", title: "Against 5.Bc4", prelude: 0, line: L[3] }, { branch: "Normal development", title: "Classical Variation, Schlechter Variation", prelude: 0, line: L[4] }],
             teach: [
               { at: 7, text: "White develops the knight and guards the centre. You will develop the bishop and castle before choosing a central break. Fianchetto the bishop.", lit: [], arrows: [["f8","g7"]], line: L[1], branch: "Normal development" },
               { at: 9, text: "White develops the bishop and prepares to castle. Castle too, and then you can choose between ...e5 and ...c5 to challenge the centre. Castle.", lit: [], arrows: [["e8","g8"]], line: L[1], branch: "Normal development" },
@@ -81,7 +81,7 @@
             ] }
         ],
         quiz: { id: "kings-indianc1q", title: "Chapter 1 test", count: 3, intro: "Play the Black moves from this chapter. White picks a random line.",
-          pool: [{ title: "3.e5? dxe5", prelude: 0, line: L[0] }, { title: "7.h3 7...Bxf3 8.Bxf3", prelude: 0, line: L[1] }, { title: "Against 7.Be3", prelude: 0, line: L[2] }, { title: "Against 5.Bc4", prelude: 0, line: L[3] }, { title: "Classical Variation, Schlechter Variation", prelude: 0, line: L[4] }, { title: "5.Qd2 5...b5 6.Bd3", prelude: 0, line: L[5] }, { title: "150 Attack, Sveshnikov-Jansa Attack", prelude: 0, line: L[6] }, { title: "Austrian Attack", prelude: 0, line: L[7] }, { title: "Against 3.Bd3", prelude: 0, line: L[8] }, { title: "Against 2.Nf3", prelude: 0, line: L[9] }] } },
+          pool: [{ title: "3.e5? dxe5", prelude: 0, line: L[0] }, { title: "5.Be2 5...O-O 6.O-O 6...Bg4 7.h3 7...Bxf3", prelude: 0, line: L[1] }, { title: "Against 7.Be3", prelude: 0, line: L[2] }, { title: "Against 5.Bc4", prelude: 0, line: L[3] }, { title: "Classical Variation, Schlechter Variation", prelude: 0, line: L[4] }, { title: "5.Qd2 5...b5 6.Bd3", prelude: 0, line: L[5] }, { title: "150 Attack, Sveshnikov-Jansa Attack", prelude: 0, line: L[6] }, { title: "Austrian Attack", prelude: 0, line: L[7] }, { title: "Against 3.Bd3", prelude: 0, line: L[8] }, { title: "Against 2.Nf3", prelude: 0, line: L[9] }] } },
       { id: "kings-indianc2", title: "White plays 1.d4", summary: "2 studies with 4 lines from the video, master games and Chess.com games.",
         lessons: [
           { id: "kings-indianc2s1", title: "White plays 2.c4", goal: "",

@@ -12,7 +12,7 @@
       { id: "stonewall-dutchc1", title: "White plays 1.d4", summary: "3 studies with 6 lines from the video, master games and Chess.com games.",
         lessons: [
           { id: "stonewall-dutchc1s1", title: "White plays 2.c4", goal: "",
-            runs: [{ branch: "White plays 2.c4", title: "4.e3 4...f5 5.Bd3", prelude: 0, line: L[0] }, { branch: "White plays 2.c4", title: "Against 4.Qc2", prelude: 0, line: L[1] }, { branch: "White plays 2.c4", title: "Against 4.Nc3", prelude: 0, line: L[2] }, { branch: "White plays 2.c4", title: "Queen's Knight Variation", prelude: 0, line: L[3] }],
+            runs: [{ branch: "White plays 2.c4", title: "Against the Queen's Gambit", prelude: 0, line: L[0] }, { branch: "White plays 2.c4", title: "Against 4.Qc2", prelude: 0, line: L[1] }, { branch: "White plays 2.c4", title: "Against 4.Nc3", prelude: 0, line: L[2] }, { branch: "White plays 2.c4", title: "Queen's Knight Variation", prelude: 0, line: L[3] }],
             teach: [
               { at: 0, text: "The Stonewall works with Black too, but only against d4, c4 and Nf3 openings. Against 1.e4 there is no Stonewall. Put the pawns on c6, d5, e6 and f5 first, then ...Nf6, ...Bd6 and castle. Some White moves here are filler: the video only names Black's setup.", lit: [], arrows: [], line: L[0], branch: "White plays 2.c4" },
               { at: 1, text: "White takes space in the centre and opens lines for the queen and the c1 bishop. You answer by claiming a central square of your own. Against d4, play ...d5.", lit: [], arrows: [["d7","d5"]], line: L[0], branch: "White plays 2.c4" },
@@ -55,7 +55,7 @@
             ] }
         ],
         quiz: { id: "stonewall-dutchc1q", title: "Chapter 1 test", count: 3, intro: "Play the Black moves from this chapter. White picks a random line.",
-          pool: [{ title: "4.e3 4...f5 5.Bd3", prelude: 0, line: L[0] }, { title: "Against 4.Qc2", prelude: 0, line: L[1] }, { title: "Against 4.Nc3", prelude: 0, line: L[2] }, { title: "Queen's Knight Variation", prelude: 0, line: L[3] }, { title: "Accelerated London System", prelude: 0, line: L[4] }, { title: "Zukertort Variation", prelude: 0, line: L[5] }] } },
+          pool: [{ title: "Against the Queen's Gambit", prelude: 0, line: L[0] }, { title: "Against 4.Qc2", prelude: 0, line: L[1] }, { title: "Against 4.Nc3", prelude: 0, line: L[2] }, { title: "Queen's Knight Variation", prelude: 0, line: L[3] }, { title: "Accelerated London System", prelude: 0, line: L[4] }, { title: "Zukertort Variation", prelude: 0, line: L[5] }] } },
       { id: "stonewall-dutchc2", title: "White plays 1.c4", summary: "3 studies with 3 lines from the video, master games and Chess.com games.",
         lessons: [
           { id: "stonewall-dutchc2s1", title: "White plays 2.Nc3", goal: "",

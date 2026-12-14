@@ -77,7 +77,7 @@
       { id: "prisonerc3", title: "2...Nf6", summary: "4 studies with 6 lines from the video, master games and Chess.com games.",
         lessons: [
           { id: "prisonerc3s1", title: "Black plays 3...c5", goal: "",
-            runs: [{ branch: "Black plays 3...c5", title: "4.e4 4...Nxe4 5.Nc3", prelude: 0, line: L[5] }, { branch: "Black plays 3...c5", title: "4...Nc6 5.Bb5 5...Bd7", prelude: 0, line: L[6] }, { branch: "Black plays 3...c5", title: "Against 4...e6", prelude: 0, line: L[7] }],
+            runs: [{ branch: "Black plays 3...c5", title: "4.e4 4...Nxe4 5.Nc3", prelude: 0, line: L[5] }, { branch: "Black plays 3...c5", title: "4.e3 4...Nc6 5.Bb5", prelude: 0, line: L[6] }, { branch: "Black plays 3...c5", title: "Against 4...e6", prelude: 0, line: L[7] }],
             teach: [
               { at: 6, text: "Black grabs more space and prepares to build a centre. Play e3 to open the f1 bishop and support the centre. Your plan is to develop Be2 and castle, then strike with d4 or c4. e4 is also possible here.", lit: [], arrows: [["e2","e4"]], line: L[5], branch: "Black plays 3...c5" },
               { at: 8, text: "Black takes the pawn with the knight. You can play Nc3, which attacks the knight, and if Black trades on c3, dxc3 opens the d-file towards the d5 pawn. Challenge the knight.", lit: [], arrows: [["b1","c3"]], line: L[5], branch: "Black plays 3...c5" },
@@ -118,7 +118,7 @@
             ] }
         ],
         quiz: { id: "prisonerc3q", title: "Chapter 3 test", count: 3, intro: "Play the White moves from this chapter. Black picks a random line.",
-          pool: [{ title: "4.e4 4...Nxe4 5.Nc3", prelude: 0, line: L[5] }, { title: "4...Nc6 5.Bb5 5...Bd7", prelude: 0, line: L[6] }, { title: "Against 4...e6", prelude: 0, line: L[7] }, { title: "Against 3...e6", prelude: 0, line: L[8] }, { title: "Against 3...Bf5", prelude: 0, line: L[9] }, { title: "Against 3...Bg4", prelude: 0, line: L[10] }] } },
+          pool: [{ title: "4.e4 4...Nxe4 5.Nc3", prelude: 0, line: L[5] }, { title: "4.e3 4...Nc6 5.Bb5", prelude: 0, line: L[6] }, { title: "Against 4...e6", prelude: 0, line: L[7] }, { title: "Against 3...e6", prelude: 0, line: L[8] }, { title: "Against 3...Bf5", prelude: 0, line: L[9] }, { title: "Against 3...Bg4", prelude: 0, line: L[10] }] } },
       { id: "prisonerc4", title: "Other tries", summary: "2 studies with 2 lines from the video, master games and Chess.com games.",
         lessons: [
           { id: "prisonerc4s1", title: "Against 2...Bg4", goal: "",

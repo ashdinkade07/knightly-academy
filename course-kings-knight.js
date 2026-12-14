@@ -96,7 +96,7 @@
       { id: "kings-knightc3", title: "Black plays 2...Nf6", summary: "2 studies with 5 lines from master games and Chess.com games.",
         lessons: [
           { id: "kings-knightc3s1", title: "Black plays 3...Nxe4", goal: "",
-            runs: [{ branch: "Black plays 3...Nxe4", title: "Black plays 5...Nd7", prelude: 0, line: L[10] }, { branch: "Black plays 3...Nxe4", title: "7...Bxe5 8.dxe5 8...Nc6", prelude: 0, line: L[11] }, { branch: "Black plays 3...Nxe4", title: "Against 7...c6", prelude: 0, line: L[12] }, { branch: "Black plays 3...Nxe4", title: "Modern Attack, Murrey Variation", prelude: 0, line: L[13] }],
+            runs: [{ branch: "Black plays 3...Nxe4", title: "Black plays 5...Nd7", prelude: 0, line: L[10] }, { branch: "Black plays 3...Nxe4", title: "Black plays 5...Bd6", prelude: 0, line: L[11] }, { branch: "Black plays 3...Nxe4", title: "Against 7...c6", prelude: 0, line: L[12] }, { branch: "Black plays 3...Nxe4", title: "Modern Attack, Murrey Variation", prelude: 0, line: L[13] }],
             teach: [
               { at: 6, text: "Black takes the pawn. The knight on e4 is exposed, and you can use it to gain time. Black most often plays 3...Nxe4 (93% of 6,744 master games). On Chess.com (1000-2200) it is 42% of 609 games. Attack the knight on e4 and support your own centre. It develops with a purpose and gains time. Masters play 4.Bd3 in 85% of 6,263 games here, and White scores 58%. On Chess.com (1000-2200) it is 17% of 256 games.", lit: [], arrows: [["f1","d3"]], line: L[10], branch: "Black plays 3...Nxe4" },
               { at: 8, text: "Black defends the knight with ...d5. This is the most natural reply, and it keeps the extra pawn for now. Black most often plays 4...d5 (91% of 5,338 master games). Win the pawn back. The e5 pawn was no longer defended, so material is level again and you have the more active position. Masters play 5.Nxe5 in 88% of 4,831 games here, and White scores 58%.", lit: [], arrows: [["f3","e5"]], line: L[10], branch: "Black plays 3...Nxe4" },
@@ -132,7 +132,7 @@
             ] }
         ],
         quiz: { id: "kings-knightc3q", title: "Chapter 3 test", count: 3, intro: "Play the White moves from this chapter. Black picks a random line.",
-          pool: [{ title: "Black plays 5...Nd7", prelude: 0, line: L[10] }, { title: "7...Bxe5 8.dxe5 8...Nc6", prelude: 0, line: L[11] }, { title: "Against 7...c6", prelude: 0, line: L[12] }, { title: "Modern Attack, Murrey Variation", prelude: 0, line: L[13] }, { title: "Modern Attack", prelude: 0, line: L[14] }] } },
+          pool: [{ title: "Black plays 5...Nd7", prelude: 0, line: L[10] }, { title: "Black plays 5...Bd6", prelude: 0, line: L[11] }, { title: "Against 7...c6", prelude: 0, line: L[12] }, { title: "Modern Attack, Murrey Variation", prelude: 0, line: L[13] }, { title: "Modern Attack", prelude: 0, line: L[14] }] } },
       { id: "kings-knightc4", title: "Punish common mistakes", summary: "6 mistakes club players often make against this course, and how to punish them. Found in Chess.com games and checked with the Stockfish engine.",
         lessons: [
           { id: "kings-knightc4s1", title: "After 4...h6", goal: "",

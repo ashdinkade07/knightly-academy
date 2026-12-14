@@ -12,7 +12,7 @@
       { id: "evansc1", title: "4...Bxb4 5.c3", summary: "3 studies with 8 lines from the video, master games and Chess.com games.",
         lessons: [
           { id: "evansc1s1", title: "6.d4 and Qb3", goal: "",
-            runs: [{ branch: "6.d4 and Qb3", title: "7...dxc3 8.Qb3", prelude: 4, line: L[0] }, { branch: "6.d4 and Qb3", title: "Evans Gambit, Mieses Defense", prelude: 4, line: L[1] }, { branch: "6.d4 and Qb3", title: "6...Nf6 7.O-O", prelude: 4, line: L[2] }, { branch: "6.d4 and Qb3", title: "Evans Gambit, Bronstein Defense", prelude: 4, line: L[3] }],
+            runs: [{ branch: "6.d4 and Qb3", title: "6...exd4 7.O-O 7...dxc3 8.Qb3", prelude: 4, line: L[0] }, { branch: "6.d4 and Qb3", title: "Evans Gambit, Mieses Defense", prelude: 4, line: L[1] }, { branch: "6.d4 and Qb3", title: "6...Nf6 7.O-O", prelude: 4, line: L[2] }, { branch: "6.d4 and Qb3", title: "Evans Gambit, Bronstein Defense", prelude: 4, line: L[3] }],
             teach: [
               { at: 0, text: "The Evans Gambit: after 3.Bc4 Bc5, 4.b4 gives a pawn to win time with c3 and d4, take the centre and attack. Players who meet 1.e4 e5 a lot almost never face it. Remember two things: has Black taken the pawn, and where did the bishop go?", lit: [], arrows: [], line: L[0], branch: "6.d4 and Qb3" },
               { at: 0, text: "You take the centre with the e-pawn and open lines for the queen and the f1 bishop.", lit: [], arrows: [["e2","e4"]], line: L[0], branch: "6.d4 and Qb3" },
@@ -58,7 +58,7 @@
             ] }
         ],
         quiz: { id: "evansc1q", title: "Chapter 1 test", count: 3, intro: "Play the White moves from this chapter. Black picks a random line.",
-          pool: [{ title: "7...dxc3 8.Qb3", prelude: 4, line: L[0] }, { title: "Evans Gambit, Mieses Defense", prelude: 4, line: L[1] }, { title: "6...Nf6 7.O-O", prelude: 4, line: L[2] }, { title: "Evans Gambit, Bronstein Defense", prelude: 4, line: L[3] }, { title: "8...d5 9.exf6 9...dxc4", prelude: 4, line: L[4] }, { title: "8...Ne4 9.Re1", prelude: 4, line: L[5] }, { title: "7...exd4 8.Qxd4 8...Nf6", prelude: 2, line: L[6] }, { title: "Against 7...d6", prelude: 2, line: L[7] }] } },
+          pool: [{ title: "6...exd4 7.O-O 7...dxc3 8.Qb3", prelude: 4, line: L[0] }, { title: "Evans Gambit, Mieses Defense", prelude: 4, line: L[1] }, { title: "6...Nf6 7.O-O", prelude: 4, line: L[2] }, { title: "Evans Gambit, Bronstein Defense", prelude: 4, line: L[3] }, { title: "8...d5 9.exf6 9...dxc4", prelude: 4, line: L[4] }, { title: "8...Ne4 9.Re1", prelude: 4, line: L[5] }, { title: "7...exd4 8.Qxd4 8...Nf6", prelude: 2, line: L[6] }, { title: "Against 7...d6", prelude: 2, line: L[7] }] } },
       { id: "evansc2", title: "Declined and the Petrov", summary: "2 studies with 2 lines from the video, master games and Chess.com games.",
         lessons: [
           { id: "evansc2s1", title: "4...Nxb4", goal: "",

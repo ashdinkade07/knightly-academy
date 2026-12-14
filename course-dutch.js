@@ -22,7 +22,7 @@
               { at: 7, text: "White develops the bishop to eye your knight on f6. You can play ...g6 and ...Bg7, or ...c6 to prepare ...d5. ...c6 is another way: the queen can come out to b6 or a5, and ...d5 reinforces the centre.", lit: [], arrows: [["c7","c6"]], line: L[1], branch: "2.e4: the Staunton Gambit" }
             ] },
           { id: "dutchc1s2", title: "The Leningrad setup", goal: "",
-            runs: [{ branch: "The Leningrad setup", title: "6.c4 6...d6 7.Nc3", prelude: 0, line: L[2] }, { branch: "The Leningrad setup", title: "Against 6.b3", prelude: 0, line: L[3] }, { branch: "The Leningrad setup", title: "Against 4.Nh3", prelude: 0, line: L[4] }],
+            runs: [{ branch: "The Leningrad setup", title: "4.Nf3 4...Bg7 5.O-O 5...O-O 6.c4 6...d6", prelude: 0, line: L[2] }, { branch: "The Leningrad setup", title: "Against 6.b3", prelude: 0, line: L[3] }, { branch: "The Leningrad setup", title: "Against 4.Nh3", prelude: 0, line: L[4] }],
             teach: [
               { at: 3, text: "White prepares to put the bishop on g2. You can develop the knight and aim for the Leningrad set-up. Develop the knight.", lit: [], arrows: [["g8","f6"]], line: L[2], branch: "The Leningrad setup" },
               { at: 5, text: "White develops the bishop to the long diagonal. Now you can play ...g6 and reach the Leningrad set-up. ...g6: the Leningrad Dutch, GothamChess's favourite.", lit: [], arrows: [["g7","g6"]], line: L[2], branch: "The Leningrad setup" },
@@ -58,7 +58,7 @@
             ] }
         ],
         quiz: { id: "dutchc1q", title: "Chapter 1 test", count: 3, intro: "Play the Black moves from this chapter. White picks a random line.",
-          pool: [{ title: "4...g6", prelude: 0, line: L[0] }, { title: "4...c6", prelude: 0, line: L[1] }, { title: "6.c4 6...d6 7.Nc3", prelude: 0, line: L[2] }, { title: "Against 6.b3", prelude: 0, line: L[3] }, { title: "Against 4.Nh3", prelude: 0, line: L[4] }, { title: "Against 2.Nf3", prelude: 0, line: L[5] }, { title: "Against 2.c4", prelude: 0, line: L[6] }] } },
+          pool: [{ title: "4...g6", prelude: 0, line: L[0] }, { title: "4...c6", prelude: 0, line: L[1] }, { title: "4.Nf3 4...Bg7 5.O-O 5...O-O 6.c4 6...d6", prelude: 0, line: L[2] }, { title: "Against 6.b3", prelude: 0, line: L[3] }, { title: "Against 4.Nh3", prelude: 0, line: L[4] }, { title: "Against 2.Nf3", prelude: 0, line: L[5] }, { title: "Against 2.c4", prelude: 0, line: L[6] }] } },
       { id: "dutchc2", title: "White plays 1.Nf3", summary: "3 studies with 3 lines from the video, master games and Chess.com games.",
         lessons: [
           { id: "dutchc2s1", title: "White plays 2.e4", goal: "",

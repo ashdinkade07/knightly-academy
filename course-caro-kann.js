@@ -24,7 +24,7 @@
               { at: 13, text: "White plays 7.O-O. The knight cannot go to f6, so it goes to e7 and later to f5, pressuring d4.", lit: [], arrows: [["g8","e7"]], line: L[0], branch: "White plays 4.c3" }
             ] },
           { id: "caro-kannc1s2", title: "White plays 4.dxc5", goal: "",
-            runs: [{ branch: "White plays 4.dxc5", title: "4...Nc6 5.Nf3 5...Bg4", prelude: 0, line: L[1] }, { branch: "White plays 4.dxc5", title: "5.Be3 5...Nd7 6.Bb5", prelude: 0, line: L[2] }, { branch: "White plays 4.dxc5", title: "Against 5.a3", prelude: 0, line: L[3] }],
+            runs: [{ branch: "White plays 4.dxc5", title: "4...Nc6 5.Nf3 5...Bg4", prelude: 0, line: L[1] }, { branch: "White plays 4.dxc5", title: "4...e6 5.Be3 5...Nd7", prelude: 0, line: L[2] }, { branch: "White plays 4.dxc5", title: "Against 5.a3", prelude: 0, line: L[3] }],
             teach: [
               { at: 7, text: "White takes the pawn on c5. You can regain it with ...e6 and ...Nc6, then ...Bxc5 once the f8 bishop has room to reach c5. If White takes on c5, stay patient: jump the knight out to c6. The pawn on c5 can be won back later.", lit: [], arrows: [["b8","c6"]], line: L[1], branch: "White plays 4.dxc5" },
               { at: 9, text: "White plays 5.Nf3. Same plan as before: pin the knight once it reaches f3.", lit: [], arrows: [["c8","g4"]], line: L[1], branch: "White plays 4.dxc5" },
@@ -46,7 +46,7 @@
               { at: 11, text: "White most often answers 6.Nxc6 (77% of 830 master games). Capture on c6 with the pawn. Masters choose 6...bxc6 here in 100% of 638 master games, and it scores 43% for Black.", lit: [], arrows: [["b7","c6"]], line: L[4], branch: "White plays 4.Nf3" }
             ] },
           { id: "caro-kannc1s4", title: "White plays 4.Nf3", goal: "",
-            runs: [{ branch: "White plays 4.Nf3", title: "6.O-O 6...Nc6 7.c3", prelude: 0, line: L[5] }, { branch: "White plays 4.Nf3", title: "Against 6.Be3", prelude: 0, line: L[6] }, { branch: "White plays 4.Nf3", title: "Against 5.Bd3", prelude: 0, line: L[7] }],
+            runs: [{ branch: "White plays 4.Nf3", title: "5.Be2 5...c5 6.O-O 6...Nc6", prelude: 0, line: L[5] }, { branch: "White plays 4.Nf3", title: "Against 6.Be3", prelude: 0, line: L[6] }, { branch: "White plays 4.Nf3", title: "Against 5.Bd3", prelude: 0, line: L[7] }],
             teach: [
               { at: 7, text: "White develops and supports d4 and e5. The f1 bishop comes out next. You continue with ...e6, a solid pawn move that prepares ...c5. With the bishop out, play ...e6.", lit: [], arrows: [["e7","e6"]], line: L[5], branch: "White plays 4.Nf3" },
               { at: 9, text: "White develops the bishop and prepares to castle. It also defends the knight on f3, so d4 is safe for now. You can continue with your plan of ...c5. Now attack the centre with ...c5.", lit: [], arrows: [["c6","c5"]], line: L[5], branch: "White plays 4.Nf3" },
@@ -93,11 +93,11 @@
             ] }
         ],
         quiz: { id: "caro-kannc1q", title: "Chapter 1 test", count: 3, intro: "Play the Black moves from this chapter. White picks a random line.",
-          pool: [{ title: "4.c3 4...Nc6 5.Nf3", prelude: 0, line: L[0] }, { title: "4...Nc6 5.Nf3 5...Bg4", prelude: 0, line: L[1] }, { title: "5.Be3 5...Nd7 6.Bb5", prelude: 0, line: L[2] }, { title: "Against 5.a3", prelude: 0, line: L[3] }, { title: "4.Nf3 4...cxd4 5.Nxd4", prelude: 0, line: L[4] }, { title: "6.O-O 6...Nc6 7.c3", prelude: 0, line: L[5] }, { title: "Against 6.Be3", prelude: 0, line: L[6] }, { title: "Against 5.Bd3", prelude: 0, line: L[7] }, { title: "4.c4 4...e6 5.Nc3", prelude: 0, line: L[8] }, { title: "4.Nc3 4...e6 5.g4", prelude: 0, line: L[9] }, { title: "4.h4 4...h5 5.Bd3", prelude: 0, line: L[10] }, { title: "Against 4.Bd3", prelude: 0, line: L[11] }] } },
+          pool: [{ title: "4.c3 4...Nc6 5.Nf3", prelude: 0, line: L[0] }, { title: "4...Nc6 5.Nf3 5...Bg4", prelude: 0, line: L[1] }, { title: "4...e6 5.Be3 5...Nd7", prelude: 0, line: L[2] }, { title: "Against 5.a3", prelude: 0, line: L[3] }, { title: "4.Nf3 4...cxd4 5.Nxd4", prelude: 0, line: L[4] }, { title: "5.Be2 5...c5 6.O-O 6...Nc6", prelude: 0, line: L[5] }, { title: "Against 6.Be3", prelude: 0, line: L[6] }, { title: "Against 5.Bd3", prelude: 0, line: L[7] }, { title: "4.c4 4...e6 5.Nc3", prelude: 0, line: L[8] }, { title: "4.Nc3 4...e6 5.g4", prelude: 0, line: L[9] }, { title: "4.h4 4...h5 5.Bd3", prelude: 0, line: L[10] }, { title: "Against 4.Bd3", prelude: 0, line: L[11] }] } },
       { id: "caro-kannc2", title: "Classical (3.Nc3)", summary: "3 studies with 8 lines from the video, master games and Chess.com games.",
         lessons: [
           { id: "caro-kannc2s1", title: "4...Nf6 Tartakower", goal: "",
-            runs: [{ branch: "4...Nf6 Tartakower", title: "6.Nf3 6...Bd6 7.Bd3", prelude: 1, line: L[12] }, { branch: "4...Nf6 Tartakower", title: "Against 6.c3", prelude: 1, line: L[13] }, { branch: "4...Nf6 Tartakower", title: "5...gxf6 6.c3 6...Bf5", prelude: 1, line: L[14] }, { branch: "4...Nf6 Tartakower", title: "Against 5.Ng5", prelude: 1, line: L[15] }],
+            runs: [{ branch: "4...Nf6 Tartakower", title: "5.Nxf6+ 5...exf6 6.Nf3 6...Bd6", prelude: 1, line: L[12] }, { branch: "4...Nf6 Tartakower", title: "Against 6.c3", prelude: 1, line: L[13] }, { branch: "4...Nf6 Tartakower", title: "5.Nxf6+ 5...gxf6 6.c3", prelude: 1, line: L[14] }, { branch: "4...Nf6 Tartakower", title: "Against 5.Ng5", prelude: 1, line: L[15] }],
             teach: [
               { at: 7, text: "White recaptures, and the knight on e4 eyes d6, f6 and g5. You want to develop with tempo, so challenge the knight at once. ...Nf6 challenges the knight at once. GothamChess finds this very simple to play.", lit: [], arrows: [["g8","f6"]], line: L[12], branch: "4...Nf6 Tartakower" },
               { at: 9, text: "White trades knights, and the capture comes with check. You recapture with a pawn, since the e7 pawn blocks the queen. Take back with the e-pawn: the Tartakower. The doubled pawns keep enemy pieces away from your king.", lit: [], arrows: [["e7","f6"]], line: L[12], branch: "4...Nf6 Tartakower" },
@@ -118,7 +118,7 @@
               { at: 15, text: "White's bishop gives check along the diagonal to f7. You can block with ...e6, which also frees your f8 bishop. White most often answers 8.Bc4+ (40% of 150 Chess.com games between 1000 and 2200 players). Block the check and open the f8 bishop. You are up a knight for a pawn, so the plan is to complete development and keep the king safe.", lit: [], arrows: [["e7","e6"]], line: L[15], branch: "4...Nf6 Tartakower" }
             ] },
           { id: "caro-kannc2s2", title: "4...Bf5 classical", goal: "",
-            runs: [{ branch: "4...Bf5 classical", title: "7.h5 7...Bh7 8.Nf3", prelude: 1, line: L[16] }, { branch: "4...Bf5 classical", title: "Against 7.Nf3", prelude: 1, line: L[17] }, { branch: "4...Bf5 classical", title: "Against 6.Nf3", prelude: 1, line: L[18] }],
+            runs: [{ branch: "4...Bf5 classical", title: "6.h4 6...h6 7.h5 7...Bh7", prelude: 1, line: L[16] }, { branch: "4...Bf5 classical", title: "Against 7.Nf3", prelude: 1, line: L[17] }, { branch: "4...Bf5 classical", title: "Against 6.Nf3", prelude: 1, line: L[18] }],
             teach: [
               { at: 7, text: "White recaptures, and the knight on e4 eyes d6, f6 and g5. You want to develop with tempo, so challenge the knight at once. ...Bf5 is the classical main line, attacking the knight.", lit: [], arrows: [["c8","f5"]], line: L[16], branch: "4...Bf5 classical" },
               { at: 9, text: "White moves the knight away with a threat to the bishop. You can retreat to g6, keeping the bishop on the diagonal and out of reach of the knight. Step back to g6 and stay on the diagonal.", lit: [], arrows: [["f5","g6"]], line: L[16], branch: "4...Bf5 classical" },
@@ -143,7 +143,7 @@
             ] }
         ],
         quiz: { id: "caro-kannc2q", title: "Chapter 2 test", count: 3, intro: "Play the Black moves from this chapter. White picks a random line.",
-          pool: [{ title: "6.Nf3 6...Bd6 7.Bd3", prelude: 1, line: L[12] }, { title: "Against 6.c3", prelude: 1, line: L[13] }, { title: "5...gxf6 6.c3 6...Bf5", prelude: 1, line: L[14] }, { title: "Against 5.Ng5", prelude: 1, line: L[15] }, { title: "7.h5 7...Bh7 8.Nf3", prelude: 1, line: L[16] }, { title: "Against 7.Nf3", prelude: 1, line: L[17] }, { title: "Against 6.Nf3", prelude: 1, line: L[18] }, { title: "4.f3 gambit try", prelude: 0, line: L[19] }] } },
+          pool: [{ title: "5.Nxf6+ 5...exf6 6.Nf3 6...Bd6", prelude: 1, line: L[12] }, { title: "Against 6.c3", prelude: 1, line: L[13] }, { title: "5.Nxf6+ 5...gxf6 6.c3", prelude: 1, line: L[14] }, { title: "Against 5.Ng5", prelude: 1, line: L[15] }, { title: "6.h4 6...h6 7.h5 7...Bh7", prelude: 1, line: L[16] }, { title: "Against 7.Nf3", prelude: 1, line: L[17] }, { title: "Against 6.Nf3", prelude: 1, line: L[18] }, { title: "4.f3 gambit try", prelude: 0, line: L[19] }] } },
       { id: "caro-kannc3", title: "Exchange and Panov (3.exd5)", summary: "3 studies with 5 lines from the video, master games and Chess.com games.",
         lessons: [
           { id: "caro-kannc3s1", title: "4.Nf3", goal: "",

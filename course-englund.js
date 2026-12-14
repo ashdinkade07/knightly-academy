@@ -12,7 +12,7 @@
       { id: "englundc1", title: "4.Bf4 and the ...Qb4+ trap", summary: "8 studies with 13 lines from the video.",
         lessons: [
           { id: "englundc1s1", title: "6.Bc3: the 8-move mate", goal: "",
-            runs: [{ branch: "6.Bc3: the 8-move mate", title: "8.Qxc3 8...Qc1#", prelude: 3, line: L[0] }, { branch: "6.Bc3: the 8-move mate", title: "8.Nxc3 8...Qxa1+", prelude: 3, line: L[1] }, { branch: "6.Bc3: the 8-move mate", title: "7.Bxb4 7...Nxb4", prelude: 3, line: L[2] }],
+            runs: [{ branch: "6.Bc3: the 8-move mate", title: "7.Qd2 7...Bxc3 8.Qxc3 8...Qc1#", prelude: 3, line: L[0] }, { branch: "6.Bc3: the 8-move mate", title: "7.Qd2 7...Bxc3 8.Nxc3 8...Qxa1+", prelude: 3, line: L[1] }, { branch: "6.Bc3: the 8-move mate", title: "7.Bxb4 7...Nxb4", prelude: 3, line: L[2] }],
             teach: [
               { at: 0, text: "The Englund Gambit: 1.d4 e5. With perfect preparation White is better, but in practice the traps are deadly: tens of thousands of players in the database fall into an eight-move mate.", lit: [], arrows: [], line: L[0], branch: "6.Bc3: the 8-move mate" },
               { at: 1, text: "White takes the centre with the d-pawn and opens the diagonal for the c1 bishop. You are going to offer a pawn at once. 1...e5!? The Englund Gambit. You offer the pawn straight away.", lit: [], arrows: [["e7","e5"]], line: L[0], branch: "6.Bc3: the 8-move mate" },
@@ -27,7 +27,7 @@
               { at: 13, text: "White takes your bishop. Recapture with the knight, which now threatens ...Nxc2+, forking the king and the rook on a1. Stockfish at depth 16 rates this as very good for Black. If White trades bishops, take back with the knight. You hit c2.", lit: [], arrows: [["c6","b4"]], line: L[2], branch: "6.Bc3: the 8-move mate" }
             ] },
           { id: "englundc1s2", title: "You play 7...Qa3", goal: "",
-            runs: [{ branch: "You play 7...Qa3", title: "9.a3 9...Bxc3 10.Bxc3", prelude: 7, line: L[3] }, { branch: "You play 7...Qa3", title: "9.e3 9...Nge7 10.Bd3", prelude: 7, line: L[4] }, { branch: "You play 7...Qa3", title: "8...Ba5 9.Rb5 9...Bxd2+", prelude: 7, line: L[5] }, { branch: "You play 7...Qa3", title: "8...Bxd2+ 9.Qxd2 9...Qxa2", prelude: 7, line: L[6] }],
+            runs: [{ branch: "You play 7...Qa3", title: "8.Rb3 8...Qa5 9.a3 9...Bxc3", prelude: 7, line: L[3] }, { branch: "You play 7...Qa3", title: "8.Rb3 8...Qa5 9.e3 9...Nge7", prelude: 7, line: L[4] }, { branch: "You play 7...Qa3", title: "8.Nd5 8...Ba5 9.Rb5", prelude: 7, line: L[5] }, { branch: "You play 7...Qa3", title: "8.Nd5 8...Bxd2+ 9.Qxd2", prelude: 7, line: L[6] }],
             teach: [
               { at: 13, text: "The rook attacks your queen. It has to move, and a3 is a good square because it keeps the pressure on the knight on c3. Rb1 is the important move for White. Drop the queen back to a3.", lit: [], arrows: [["b2","a3"]], line: L[3], branch: "You play 7...Qa3" },
               { at: 15, text: "The rook attacks your queen again, and you have to move it. The queen goes to a5, keeping the pin.", lit: [], arrows: [["a3","a5"]], line: L[3], branch: "You play 7...Qa3" },
@@ -82,7 +82,7 @@
             ] }
         ],
         quiz: { id: "englundc1q", title: "Chapter 1 test", count: 3, intro: "Play the Black moves from this chapter. White picks a random line.",
-          pool: [{ title: "8.Qxc3 8...Qc1#", prelude: 3, line: L[0] }, { title: "8.Nxc3 8...Qxa1+", prelude: 3, line: L[1] }, { title: "7.Bxb4 7...Nxb4", prelude: 3, line: L[2] }, { title: "9.a3 9...Bxc3 10.Bxc3", prelude: 7, line: L[3] }, { title: "9.e3 9...Nge7 10.Bd3", prelude: 7, line: L[4] }, { title: "8...Ba5 9.Rb5 9...Bxd2+", prelude: 7, line: L[5] }, { title: "8...Bxd2+ 9.Qxd2 9...Qxa2", prelude: 7, line: L[6] }, { title: "7...Qxc3 8.Bxc3 8...Bxc3+", prelude: 7, line: L[7] }, { title: "6...Nb4 7.Nd4", prelude: 5, line: L[8] }, { title: "5.Nc3", prelude: 1, line: L[9] }, { title: "5.Qd2", prelude: 1, line: L[10] }, { title: "4...d6", prelude: 1, line: L[11] }, { title: "4...f6", prelude: 1, line: L[12] }] } },
+          pool: [{ title: "7.Qd2 7...Bxc3 8.Qxc3 8...Qc1#", prelude: 3, line: L[0] }, { title: "7.Qd2 7...Bxc3 8.Nxc3 8...Qxa1+", prelude: 3, line: L[1] }, { title: "7.Bxb4 7...Nxb4", prelude: 3, line: L[2] }, { title: "8.Rb3 8...Qa5 9.a3 9...Bxc3", prelude: 7, line: L[3] }, { title: "8.Rb3 8...Qa5 9.e3 9...Nge7", prelude: 7, line: L[4] }, { title: "8.Nd5 8...Ba5 9.Rb5", prelude: 7, line: L[5] }, { title: "8.Nd5 8...Bxd2+ 9.Qxd2", prelude: 7, line: L[6] }, { title: "7...Qxc3 8.Bxc3 8...Bxc3+", prelude: 7, line: L[7] }, { title: "6...Nb4 7.Nd4", prelude: 5, line: L[8] }, { title: "5.Nc3", prelude: 1, line: L[9] }, { title: "5.Qd2", prelude: 1, line: L[10] }, { title: "4...d6", prelude: 1, line: L[11] }, { title: "4...f6", prelude: 1, line: L[12] }] } },
       { id: "englundc2", title: "4.Nc3", summary: "2 studies with 2 lines from the video.",
         lessons: [
           { id: "englundc2s1", title: "White plays 5.Nd5", goal: "",

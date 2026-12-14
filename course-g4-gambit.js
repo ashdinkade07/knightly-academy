@@ -12,7 +12,7 @@
       { id: "g4-gambitc1", title: "3...Nxg4 4.e4", summary: "3 studies with 7 lines from the video, master games and Chess.com games.",
         lessons: [
           { id: "g4-gambitc1s1", title: "4...Qh4", goal: "",
-            runs: [{ branch: "4...Qh4", title: "6...O-O 7.Nf3 7...Qh5", prelude: 0, line: L[0] }, { branch: "4...Qh4", title: "7...Ne4 8.Nf3 8...Nxc3", prelude: 0, line: L[1] }, { branch: "4...Qh4", title: "7...Qxd4 8.Bd2", prelude: 0, line: L[2] }],
+            runs: [{ branch: "4...Qh4", title: "6...O-O 7.Nf3 7...Qh5", prelude: 0, line: L[0] }, { branch: "4...Qh4", title: "6...Nf6 7.e5 7...Ne4 8.Nf3", prelude: 0, line: L[1] }, { branch: "4...Qh4", title: "6...Nf6 7.e5 7...Qxd4 8.Bd2", prelude: 0, line: L[2] }],
             teach: [
               { at: 0, text: "3.g4 is a new, very rare idea. It has two points: if the knight takes g4 it is pulled to the edge, and you take the whole centre with e4 and later use the open g-file. If Black leaves the pawn, g5 kicks the knight. It is a short-term investment: you want results in the next five to ten moves.", lit: [], arrows: [], line: L[0], branch: "4...Qh4" },
               { at: 0, text: "White takes the centre with the d-pawn and opens the diagonal for the c1 bishop. It starts a plan that leads to a sharp gambit.", lit: [], arrows: [["d2","d4"]], line: L[0], branch: "4...Qh4" },
@@ -36,7 +36,7 @@
               { at: 14, text: "Black plays 7...Qxd4. If Black grabs d4, Bd2 and develop.", lit: [], arrows: [["c1","d2"]], line: L[2], branch: "4...Qh4" }
             ] },
           { id: "g4-gambitc1s2", title: "4...f5, the engine's move", goal: "",
-            runs: [{ branch: "4...f5, the engine's move", title: "6.exf5 6...exf5 7.Nf3", prelude: 0, line: L[3] }, { branch: "4...f5, the engine's move", title: "8...Bxh4 9.Qe2+ 9...Kf7", prelude: 0, line: L[4] }, { branch: "4...f5, the engine's move", title: "8...Bf6 9.Qe2+ 9...Kf7", prelude: 0, line: L[5] }],
+            runs: [{ branch: "4...f5, the engine's move", title: "6.exf5 6...exf5 7.Nf3", prelude: 0, line: L[3] }, { branch: "4...f5, the engine's move", title: "6.h4 6...Be7 7.exf5 7...exf5 8.Bf4 8...Bxh4", prelude: 0, line: L[4] }, { branch: "4...f5, the engine's move", title: "6.h4 6...Be7 7.exf5 7...exf5 8.Bf4 8...Bf6", prelude: 0, line: L[5] }],
             teach: [
               { at: 8, text: "Black defends the knight with a pawn and attacks e4. It weakens the king's side and the e8 to h5 diagonal, but it holds the extra pawn for now. ...f5 is the top engine move. Don't play f3 (it allows ...Qh4+) and don't take yet: develop.", lit: [], arrows: [["b1","c3"]], line: L[3], branch: "4...f5, the engine's move" },
               { at: 10, text: "Black develops and attacks the d4 pawn. You should keep the centre protected and think about how to open the position. Now take on f5.", lit: [], arrows: [["e4","f5"]], line: L[3], branch: "4...f5, the engine's move" },
@@ -60,7 +60,7 @@
             ] }
         ],
         quiz: { id: "g4-gambitc1q", title: "Chapter 1 test", count: 3, intro: "Play the White moves from this chapter. Black picks a random line.",
-          pool: [{ title: "6...O-O 7.Nf3 7...Qh5", prelude: 0, line: L[0] }, { title: "7...Ne4 8.Nf3 8...Nxc3", prelude: 0, line: L[1] }, { title: "7...Qxd4 8.Bd2", prelude: 0, line: L[2] }, { title: "6.exf5 6...exf5 7.Nf3", prelude: 0, line: L[3] }, { title: "8...Bxh4 9.Qe2+ 9...Kf7", prelude: 0, line: L[4] }, { title: "8...Bf6 9.Qe2+ 9...Kf7", prelude: 0, line: L[5] }, { title: "4...Nf6", prelude: 0, line: L[6] }] } },
+          pool: [{ title: "6...O-O 7.Nf3 7...Qh5", prelude: 0, line: L[0] }, { title: "6...Nf6 7.e5 7...Ne4 8.Nf3", prelude: 0, line: L[1] }, { title: "6...Nf6 7.e5 7...Qxd4 8.Bd2", prelude: 0, line: L[2] }, { title: "6.exf5 6...exf5 7.Nf3", prelude: 0, line: L[3] }, { title: "6.h4 6...Be7 7.exf5 7...exf5 8.Bf4 8...Bxh4", prelude: 0, line: L[4] }, { title: "6.h4 6...Be7 7.exf5 7...exf5 8.Bf4 8...Bf6", prelude: 0, line: L[5] }, { title: "4...Nf6", prelude: 0, line: L[6] }] } },
       { id: "g4-gambitc2", title: "3...h6", summary: "1 study with 1 line from the video, master games and Chess.com games.",
         lessons: [
           { id: "g4-gambitc2s1", title: "3...h6", goal: "",
@@ -74,7 +74,7 @@
       { id: "g4-gambitc3", title: "3...d5, the principled reply", summary: "2 studies with 4 lines from the video, master games and Chess.com games.",
         lessons: [
           { id: "g4-gambitc3s1", title: "Black plays 4...Ne4", goal: "",
-            runs: [{ branch: "Black plays 4...Ne4", title: "8.Nh3", prelude: 0, line: L[8] }, { branch: "Black plays 4...Ne4", title: "8.Bxe4 8...dxe4 9.Nc3", prelude: 0, line: L[9] }, { branch: "Black plays 4...Ne4", title: "6...O-O 7.h4", prelude: 0, line: L[10] }],
+            runs: [{ branch: "Black plays 4...Ne4", title: "6...Be7 7.h4 7...O-O 8.Nh3", prelude: 0, line: L[8] }, { branch: "Black plays 4...Ne4", title: "6...Be7 7.h4 7...O-O 8.Bxe4 8...dxe4", prelude: 0, line: L[9] }, { branch: "Black plays 4...Ne4", title: "6...O-O 7.h4", prelude: 0, line: L[10] }],
             teach: [
               { at: 8, text: "The knight jumps into the centre. It attacks your g5 pawn and eyes f2 and c3. The g5 pawn is defended by the bishop on c1. The bishop still goes to g2.", lit: [], arrows: [["f1","g2"]], line: L[8], branch: "Black plays 4...Ne4" },
               { at: 10, text: "Black gives check with the bishop. You can block with a piece or step aside with the king. Instead of blocking, step the king aside.", lit: [], arrows: [["e1","f1"]], line: L[8], branch: "Black plays 4...Ne4" },
@@ -91,7 +91,7 @@
             ] }
         ],
         quiz: { id: "g4-gambitc3q", title: "Chapter 3 test", count: 3, intro: "Play the White moves from this chapter. Black picks a random line.",
-          pool: [{ title: "8.Nh3", prelude: 0, line: L[8] }, { title: "8.Bxe4 8...dxe4 9.Nc3", prelude: 0, line: L[9] }, { title: "6...O-O 7.h4", prelude: 0, line: L[10] }, { title: "4...Nfd7 5.Nf3", prelude: 0, line: L[11] }] } },
+          pool: [{ title: "6...Be7 7.h4 7...O-O 8.Nh3", prelude: 0, line: L[8] }, { title: "6...Be7 7.h4 7...O-O 8.Bxe4 8...dxe4", prelude: 0, line: L[9] }, { title: "6...O-O 7.h4", prelude: 0, line: L[10] }, { title: "4...Nfd7 5.Nf3", prelude: 0, line: L[11] }] } },
       { id: "g4-gambitc4", title: "g4 in the Nimzo-Indian", summary: "2 studies with 3 lines from the video, master games and Chess.com games.",
         lessons: [
           { id: "g4-gambitc4s1", title: "Black plays 3...Bb4", goal: "",

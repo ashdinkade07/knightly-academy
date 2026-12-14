@@ -12,7 +12,7 @@
       { id: "slavc1", title: "4.Nc3: the main position", summary: "4 studies with 6 lines from the video, master games and Chess.com games.",
         lessons: [
           { id: "slavc1s1", title: "4...e6: the Semi-Slav", goal: "",
-            runs: [{ branch: "4...e6: the Semi-Slav", title: "6.e3 6...Bd6 7.Bd3", prelude: 1, line: L[0] }, { branch: "4...e6: the Semi-Slav", title: "6.cxd5 6...exd5 7.e3", prelude: 1, line: L[1] }, { branch: "4...e6: the Semi-Slav", title: "Main Line", prelude: 1, line: L[2] }],
+            runs: [{ branch: "4...e6: the Semi-Slav", title: "5.Bg5 5...Nbd7 6.e3 6...Bd6", prelude: 1, line: L[0] }, { branch: "4...e6: the Semi-Slav", title: "5.Bg5 5...Nbd7 6.cxd5 6...exd5", prelude: 1, line: L[1] }, { branch: "4...e6: the Semi-Slav", title: "Main Line", prelude: 1, line: L[2] }],
             teach: [
               { at: 0, text: "The Slav is the d5 and c6 setup against everything except 1.e4 (where it is the Caro-Kann). After 3.Nf3 Nf6 4.Nc3 you choose: the open Slav with ...dxc4, the Semi-Slav triangle with ...e6, the Chebanenko with ...a6 or the Schlechter with ...g6.", lit: [], arrows: [], line: L[0], branch: "4...e6: the Semi-Slav" },
               { at: 1, text: "White takes the centre with the d-pawn and opens lines for the queen and the c1 bishop. ...d5.", lit: [], arrows: [["d7","d5"]], line: L[0], branch: "4...e6: the Semi-Slav" },
@@ -57,7 +57,7 @@
             ] }
         ],
         quiz: { id: "slavc1q", title: "Chapter 1 test", count: 3, intro: "Play the Black moves from this chapter. White picks a random line.",
-          pool: [{ title: "6.e3 6...Bd6 7.Bd3", prelude: 1, line: L[0] }, { title: "6.cxd5 6...exd5 7.e3", prelude: 1, line: L[1] }, { title: "Main Line", prelude: 1, line: L[2] }, { title: "4...dxc4: the open Slav", prelude: 1, line: L[3] }, { title: "4...a6: the Chebanenko", prelude: 1, line: L[4] }, { title: "4...g6: the Schlechter", prelude: 1, line: L[5] }] } },
+          pool: [{ title: "5.Bg5 5...Nbd7 6.e3 6...Bd6", prelude: 1, line: L[0] }, { title: "5.Bg5 5...Nbd7 6.cxd5 6...exd5", prelude: 1, line: L[1] }, { title: "Main Line", prelude: 1, line: L[2] }, { title: "4...dxc4: the open Slav", prelude: 1, line: L[3] }, { title: "4...a6: the Chebanenko", prelude: 1, line: L[4] }, { title: "4...g6: the Schlechter", prelude: 1, line: L[5] }] } },
       { id: "slavc2", title: "Other tries", summary: "4 studies with 4 lines from the video, master games and Chess.com games.",
         lessons: [
           { id: "slavc2s1", title: "4.e3: ...Bf5", goal: "",

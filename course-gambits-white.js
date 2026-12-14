@@ -12,7 +12,7 @@
       { id: "gambits-whitec1", title: "Against 1...e5", summary: "5 studies with 16 lines from the video, master games and Chess.com games.",
         lessons: [
           { id: "gambits-whitec1s1", title: "You play 2.f4", goal: "",
-            runs: [{ branch: "You play 2.f4", title: "3...d6 4.d4 4...Nf6", prelude: 0, line: L[0] }, { branch: "You play 2.f4", title: "The Muzio Gambit", prelude: 0, line: L[1] }, { branch: "You play 2.f4", title: "Queen's Knight Defense", prelude: 0, line: L[2] }, { branch: "You play 2.f4", title: "Falkbeer Countergambit", prelude: 0, line: L[3] }],
+            runs: [{ branch: "You play 2.f4", title: "The King's Gambit", prelude: 0, line: L[0] }, { branch: "You play 2.f4", title: "The Muzio Gambit", prelude: 0, line: L[1] }, { branch: "You play 2.f4", title: "Queen's Knight Defense", prelude: 0, line: L[2] }, { branch: "You play 2.f4", title: "Falkbeer Countergambit", prelude: 0, line: L[3] }],
             teach: [
               { at: 0, text: "A quick tour of White's gambits, from the classics to the silly ones. If you want to be a gambit player, Levy's advice is to play 1.e4: open positions give the most chances. With 1.d4 and 1.c4 the options are more limited.", lit: [], arrows: [], line: L[0], branch: "You play 2.f4" },
               { at: 0, text: "You take the centre with the e-pawn and open lines for the queen and the f1 bishop. Open positions suit gambit players best.", lit: [], arrows: [["e2","e4"]], line: L[0], branch: "You play 2.f4" },
@@ -32,7 +32,7 @@
               { at: 10, text: "Black most often answers 5...Nxd5 (77% of 330 master games). Castle kingside to bring your king to safety. Masters choose 6.O-O here in 65% of 298 master games, and it scores 51% for White.", lit: [], arrows: [["e1","g1"]], line: L[3], branch: "You play 2.f4" }
             ] },
           { id: "gambits-whitec1s2", title: "The Vienna Gambit", goal: "",
-            runs: [{ branch: "The Vienna Gambit", title: "3...exf4 4.e5 4...Ng8", prelude: 0, line: L[4] }, { branch: "The Vienna Gambit", title: "Vienna Gambit, Main Line", prelude: 0, line: L[5] }, { branch: "The Vienna Gambit", title: "Against 3...d6", prelude: 0, line: L[6] }, { branch: "The Vienna Gambit", title: "2...Nc6 3.f4 3...exf4", prelude: 0, line: L[7] }],
+            runs: [{ branch: "The Vienna Gambit", title: "2...Nf6 3.f4 3...exf4 4.e5", prelude: 0, line: L[4] }, { branch: "The Vienna Gambit", title: "Vienna Gambit, Main Line", prelude: 0, line: L[5] }, { branch: "The Vienna Gambit", title: "Against 3...d6", prelude: 0, line: L[6] }, { branch: "The Vienna Gambit", title: "2...Nc6 3.f4 3...exf4", prelude: 0, line: L[7] }],
             teach: [
               { at: 2, text: "Black copies you and takes a share of the centre. You can now choose between many gambits that open the position quickly. The Vienna. Nc3 first, delaying Nf3.", lit: [], arrows: [["b1","c3"]], line: L[4], branch: "The Vienna Gambit" },
               { at: 4, text: "Black develops and attacks the e4 pawn. You can now play f4 and offer a gambit with the knight already developed. Against ...Nf6, the Vienna Gambit.", lit: [], arrows: [["f2","f4"]], line: L[4], branch: "The Vienna Gambit" },
@@ -51,7 +51,7 @@
               { at: 10, text: "Black most often answers 5...g4 (59% of 76 master games). Bring the knight to h4. Masters choose 6.Nh4 here in 100% of 45 master games, and it scores 44% for White.", lit: [], arrows: [["f3","h4"]], line: L[7], branch: "The Vienna Gambit" }
             ] },
           { id: "gambits-whitec1s3", title: "You play 2.d4", goal: "",
-            runs: [{ branch: "You play 2.d4", title: "4.Nxc3", prelude: 0, line: L[8] }, { branch: "You play 2.d4", title: "4.Bc4 4...cxb2 5.Bxb2", prelude: 0, line: L[9] }, { branch: "You play 2.d4", title: "3...d5 4.exd5 4...Qxd5", prelude: 0, line: L[10] }],
+            runs: [{ branch: "You play 2.d4", title: "3...dxc3 4.Nxc3", prelude: 0, line: L[8] }, { branch: "You play 2.d4", title: "3...dxc3 4.Bc4 4...cxb2", prelude: 0, line: L[9] }, { branch: "You play 2.d4", title: "3...d5 4.exd5 4...Qxd5", prelude: 0, line: L[10] }],
             teach: [
               { at: 2, text: "Black copies you and takes a share of the centre. You can now choose between many gambits that open the position quickly. Give the central pawn instead.", lit: [], arrows: [["d2","d4"]], line: L[8], branch: "You play 2.d4" },
               { at: 4, text: "Black takes the pawn. You can play c3, the Danish Gambit, to open lines for the bishops and develop quickly. The Danish: a second pawn.", lit: [], arrows: [["c2","c3"]], line: L[8], branch: "You play 2.d4" },
@@ -96,7 +96,7 @@
             ] }
         ],
         quiz: { id: "gambits-whitec1q", title: "Chapter 1 test", count: 3, intro: "Play the White moves from this chapter. Black picks a random line.",
-          pool: [{ title: "3...d6 4.d4 4...Nf6", prelude: 0, line: L[0] }, { title: "The Muzio Gambit", prelude: 0, line: L[1] }, { title: "Queen's Knight Defense", prelude: 0, line: L[2] }, { title: "Falkbeer Countergambit", prelude: 0, line: L[3] }, { title: "3...exf4 4.e5 4...Ng8", prelude: 0, line: L[4] }, { title: "Vienna Gambit, Main Line", prelude: 0, line: L[5] }, { title: "Against 3...d6", prelude: 0, line: L[6] }, { title: "2...Nc6 3.f4 3...exf4", prelude: 0, line: L[7] }, { title: "4.Nxc3", prelude: 0, line: L[8] }, { title: "4.Bc4 4...cxb2 5.Bxb2", prelude: 0, line: L[9] }, { title: "3...d5 4.exd5 4...Qxd5", prelude: 0, line: L[10] }, { title: "4...Bc5 5.c3 5...dxc3", prelude: 0, line: L[11] }, { title: "Scotch Gambit, Dubois Réti Defense", prelude: 0, line: L[12] }, { title: "The Jerome Gambit", prelude: 0, line: L[13] }, { title: "The Evans Gambit", prelude: 0, line: L[14] }, { title: "Two Knights Defense", prelude: 0, line: L[15] }] } },
+          pool: [{ title: "The King's Gambit", prelude: 0, line: L[0] }, { title: "The Muzio Gambit", prelude: 0, line: L[1] }, { title: "Queen's Knight Defense", prelude: 0, line: L[2] }, { title: "Falkbeer Countergambit", prelude: 0, line: L[3] }, { title: "2...Nf6 3.f4 3...exf4 4.e5", prelude: 0, line: L[4] }, { title: "Vienna Gambit, Main Line", prelude: 0, line: L[5] }, { title: "Against 3...d6", prelude: 0, line: L[6] }, { title: "2...Nc6 3.f4 3...exf4", prelude: 0, line: L[7] }, { title: "3...dxc3 4.Nxc3", prelude: 0, line: L[8] }, { title: "3...dxc3 4.Bc4 4...cxb2", prelude: 0, line: L[9] }, { title: "3...d5 4.exd5 4...Qxd5", prelude: 0, line: L[10] }, { title: "4...Bc5 5.c3 5...dxc3", prelude: 0, line: L[11] }, { title: "Scotch Gambit, Dubois Réti Defense", prelude: 0, line: L[12] }, { title: "The Jerome Gambit", prelude: 0, line: L[13] }, { title: "The Evans Gambit", prelude: 0, line: L[14] }, { title: "Two Knights Defense", prelude: 0, line: L[15] }] } },
       { id: "gambits-whitec2", title: "Against the Sicilian", summary: "3 studies with 5 lines from the video, master games and Chess.com games.",
         lessons: [
           { id: "gambits-whitec2s1", title: "The Wing Gambit", goal: "",
@@ -120,7 +120,7 @@
               { at: 18, text: "Black plays 9...Qd8. If the queen just goes back, d5 wins: the c6 knight is hit and Nc7+ is coming.", lit: [], arrows: [["d4","d5"]], line: L[17], branch: "The delayed Wing Gambit" }
             ] },
           { id: "gambits-whitec2s3", title: "The Smith-Morra Gambit", goal: "",
-            runs: [{ branch: "The Smith-Morra Gambit", title: "4...e6 5.Nf3 5...a6", prelude: 0, line: L[18] }, { branch: "The Smith-Morra Gambit", title: "Against 4...Nc6", prelude: 0, line: L[19] }, { branch: "The Smith-Morra Gambit", title: "Smith-Morra Gambit Declined, Alapin Formation", prelude: 0, line: L[20] }],
+            runs: [{ branch: "The Smith-Morra Gambit", title: "3...dxc3 4.Nxc3 4...e6 5.Nf3", prelude: 0, line: L[18] }, { branch: "The Smith-Morra Gambit", title: "Against 4...Nc6", prelude: 0, line: L[19] }, { branch: "The Smith-Morra Gambit", title: "Smith-Morra Gambit Declined, Alapin Formation", prelude: 0, line: L[20] }],
             teach: [
               { at: 2, text: "Black plays the Sicilian. You can offer a pawn with d4, the Smith-Morra Gambit, or with the queenside gambit b4, and there is also a3, which prepares b4. The Smith-Morra.", lit: [], arrows: [["d2","d4"]], line: L[18], branch: "The Smith-Morra Gambit" },
               { at: 4, text: "Black takes the pawn. You can play c3, the Smith-Morra Gambit, to give up a second pawn for a lead in development. Offer the c-pawn too.", lit: [], arrows: [["c2","c3"]], line: L[18], branch: "The Smith-Morra Gambit" },
@@ -140,7 +140,7 @@
             ] }
         ],
         quiz: { id: "gambits-whitec2q", title: "Chapter 2 test", count: 3, intro: "Play the White moves from this chapter. Black picks a random line.",
-          pool: [{ title: "The Wing Gambit", prelude: 0, line: L[16] }, { title: "The delayed Wing Gambit", prelude: 0, line: L[17] }, { title: "4...e6 5.Nf3 5...a6", prelude: 0, line: L[18] }, { title: "Against 4...Nc6", prelude: 0, line: L[19] }, { title: "Smith-Morra Gambit Declined, Alapin Formation", prelude: 0, line: L[20] }] } },
+          pool: [{ title: "The Wing Gambit", prelude: 0, line: L[16] }, { title: "The delayed Wing Gambit", prelude: 0, line: L[17] }, { title: "3...dxc3 4.Nxc3 4...e6 5.Nf3", prelude: 0, line: L[18] }, { title: "Against 4...Nc6", prelude: 0, line: L[19] }, { title: "Smith-Morra Gambit Declined, Alapin Formation", prelude: 0, line: L[20] }] } },
       { id: "gambits-whitec3", title: "Against the French", summary: "2 studies with 2 lines from the video, master games and Chess.com games.",
         lessons: [
           { id: "gambits-whitec3s1", title: "The Orthoschnapp", goal: "",

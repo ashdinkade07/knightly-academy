@@ -85,7 +85,7 @@
       { id: "annoying-blackc4", title: "The Catalan", summary: "5 studies with 10 lines from the video, master games and Chess.com games.",
         lessons: [
           { id: "annoying-blackc4s1", title: "Open Catalan: ...Bb4+", goal: "",
-            runs: [{ branch: "Open Catalan: ...Bb4+", title: "6...a5 7.Qc2 7...Bxd2+", prelude: 1, line: L[8] }, { branch: "Open Catalan: ...Bb4+", title: "6...Be7 7.Qa4+ 7...Bd7", prelude: 1, line: L[9] }, { branch: "Open Catalan: ...Bb4+", title: "6...c5 7.Bxb4 7...cxb4", prelude: 1, line: L[10] }, { branch: "Open Catalan: ...Bb4+", title: "6.Nbd2 6...b5 7.O-O", prelude: 1, line: L[11] }],
+            runs: [{ branch: "Open Catalan: ...Bb4+", title: "6.Bd2 6...a5 7.Qc2", prelude: 1, line: L[8] }, { branch: "Open Catalan: ...Bb4+", title: "6.Bd2 6...Be7 7.Qa4+", prelude: 1, line: L[9] }, { branch: "Open Catalan: ...Bb4+", title: "6.Bd2 6...c5 7.Bxb4", prelude: 1, line: L[10] }, { branch: "Open Catalan: ...Bb4+", title: "6.Nbd2 6...b5 7.O-O", prelude: 1, line: L[11] }],
             teach: [
               { at: 7, text: "The Catalan. White prepares to put the bishop on the long diagonal to hit the d5 pawn and the queenside. You have two good set ups, ...Be7 or ...dxc4. Take the pawn. Levy calls taking it the critical test of the Catalan.", lit: [], arrows: [["d5","c4"]], line: L[8], branch: "Open Catalan: ...Bb4+" },
               { at: 9, text: "White develops the bishop and will look to regain the c4 pawn soon. You can develop with check before White gets the chance. Check first. After the bishop trade or a retreat to e7, White's g2 bishop is a little off-target.", lit: [], arrows: [["f8","b4"]], line: L[8], branch: "Open Catalan: ...Bb4+" },
@@ -106,7 +106,7 @@
               { at: 17, text: "White most often answers 9.Ne1 (46% of 177 master games). Bring the knight to d5. Masters choose 9...Nd5 here in 69% of 83 master games, and it scores 48% for Black.", lit: [], arrows: [["f6","d5"]], line: L[11], branch: "Open Catalan: ...Bb4+" }
             ] },
           { id: "annoying-blackc4s2", title: "Closed Catalan", goal: "",
-            runs: [{ branch: "Closed Catalan", title: "8.a4 8...Bd7 9.Qxc4", prelude: 1, line: L[12] }, { branch: "Closed Catalan", title: "Against 8.Qxc4", prelude: 1, line: L[13] }, { branch: "Closed Catalan", title: "The Stonewall idea", prelude: 1, line: L[14] }],
+            runs: [{ branch: "Closed Catalan", title: "6...dxc4 7.Qc2 7...a6 8.a4 8...Bd7", prelude: 1, line: L[12] }, { branch: "Closed Catalan", title: "Against 8.Qxc4", prelude: 1, line: L[13] }, { branch: "Closed Catalan", title: "The Stonewall idea", prelude: 1, line: L[14] }],
             teach: [
               { at: 7, text: "The Catalan. White prepares to put the bishop on the long diagonal to hit the d5 pawn and the queenside. You have two good set ups, ...Be7 or ...dxc4. The closed way: decline the pawn for now.", lit: [], arrows: [["f8","e7"]], line: L[12], branch: "Closed Catalan" },
               { at: 9, text: "White completes the fianchetto and aims at the d5 pawn. You can castle and then decide whether to take on c4. Castle to safety and finish your development. After that, ...dxc4 becomes an option once White has castled.", lit: [], arrows: [["e8","g8"]], line: L[12], branch: "Closed Catalan" },
@@ -148,7 +148,7 @@
             ] }
         ],
         quiz: { id: "annoying-blackc4q", title: "Chapter 4 test", count: 3, intro: "Play the Black moves from this chapter. White picks a random line.",
-          pool: [{ title: "6...a5 7.Qc2 7...Bxd2+", prelude: 1, line: L[8] }, { title: "6...Be7 7.Qa4+ 7...Bd7", prelude: 1, line: L[9] }, { title: "6...c5 7.Bxb4 7...cxb4", prelude: 1, line: L[10] }, { title: "6.Nbd2 6...b5 7.O-O", prelude: 1, line: L[11] }, { title: "8.a4 8...Bd7 9.Qxc4", prelude: 1, line: L[12] }, { title: "Against 8.Qxc4", prelude: 1, line: L[13] }, { title: "The Stonewall idea", prelude: 1, line: L[14] }, { title: "Three Knights Variation", prelude: 0, line: L[15] }, { title: "Against 3.Nc3", prelude: 0, line: L[16] }, { title: "Against 3.g3", prelude: 0, line: L[17] }] } }
+          pool: [{ title: "6.Bd2 6...a5 7.Qc2", prelude: 1, line: L[8] }, { title: "6.Bd2 6...Be7 7.Qa4+", prelude: 1, line: L[9] }, { title: "6.Bd2 6...c5 7.Bxb4", prelude: 1, line: L[10] }, { title: "6.Nbd2 6...b5 7.O-O", prelude: 1, line: L[11] }, { title: "6...dxc4 7.Qc2 7...a6 8.a4 8...Bd7", prelude: 1, line: L[12] }, { title: "Against 8.Qxc4", prelude: 1, line: L[13] }, { title: "The Stonewall idea", prelude: 1, line: L[14] }, { title: "Three Knights Variation", prelude: 0, line: L[15] }, { title: "Against 3.Nc3", prelude: 0, line: L[16] }, { title: "Against 3.g3", prelude: 0, line: L[17] }] } }
     ]
   };
 })();

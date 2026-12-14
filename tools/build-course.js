@@ -150,8 +150,8 @@ function build(spec, opts) {
   });
   (function up(n) { n.kids.forEach(up); n.all = n.leafs.concat(...n.kids.map(k => k.all)); })(trie);
   /* the ply where a leaf splits from its nearest neighbour */
-  const branchPly = lines.map(() => 0);
-  (function walk(n, depth) { if (n.kids.length > 1 || (n.kids.length && n.leafs.length)) n.all.forEach(li => { branchPly[li] = Math.max(branchPly[li], depth); }); n.kids.forEach(k => walk(k, depth + 1)); })(trie, 0);
+  const branchPly = lines.map(() => 0), forks = lines.map(() => []);
+  (function walk(n, depth) { if (n.kids.length > 1 || (n.kids.length && n.leafs.length)) n.all.forEach(li => { branchPly[li] = Math.max(branchPly[li], depth); forks[li].push(depth); }); n.kids.forEach(k => walk(k, depth + 1)); })(trie, 0);
   /* drop lines where the student never moves after the split (the video only mentions them) */
   const dropped = [];
   const keep = lines.map((L, li) => { const ok = L.mv.some((_, i) => i >= branchPly[li] && mine(i)); if (!ok) dropped.push(L.sans.join(" ")); return ok; });
@@ -220,7 +220,13 @@ function build(spec, opts) {
   }
   const nameFor = (p, fallback) => names[keyOf(p)] || fallback;
   const autoName = (p) => { const i = p.length - 1; return (mine(i) ? "You play " : OPP + " plays ") + fmt(i, p[i]); };
-  const runTitle = (li, from) => { const s = lines[li].sans; let best = null; for (let k = s.length; k > 0; k--) if (names[keyOf(s.slice(0, k))] && k > from) { best = names[keyOf(s.slice(0, k))]; break; } return best || s.slice(from, from + 3).map((x, j) => fmt(from + j, x)).join(" "); };
+  const runTitle = (li, from, to) => { const s = lines[li].sans; let best = null; for (let k = s.length; k > 0; k--) if (names[keyOf(s.slice(0, k))] && k > from) { best = names[keyOf(s.slice(0, k))]; break; } return best || s.slice(from, Math.max(from + 3, Math.min(to + 2, from + 6))).map((x, j) => fmt(from + j, x)).join(" "); };
+  /* a variation's name starts at its first fork inside the study (so the moves that tell it from its siblings are shown) */
+  const titleFor = (li, divPly) => {
+    const inside = forks[li].filter(d => d > divPly).sort((a, b) => a - b);
+    const from = inside.length ? inside[0] : Math.max(branchPly[li], divPly);
+    return runTitle(li, from, inside.length ? inside[inside.length - 1] : from);
+  };
 
   let firstStudy = true, chNo = 0;
   const chapters = groups.map(g => {
@@ -233,7 +239,16 @@ function build(spec, opts) {
     const lessons = studies.map((st, si) => {
       const stPath = st.path, divPly = stPath.length - 1;
       const sTitle = st.stub ? "Main idea" : nameFor(stPath, autoName(stPath));
-      const runs = st.all.map(li => ({ branch: sTitle, title: runTitle(li, Math.max(branchPly[li], divPly)), prelude: Math.max(0, Math.min(divPly, branchPly[li]) - (spec.lead || 6)), line: lineFor(li) }));
+      const runs = st.all.map(li => ({ branch: sTitle, title: titleFor(li, divPly), prelude: Math.max(0, Math.min(divPly, branchPly[li]) - (spec.lead || 6)), line: lineFor(li) }));
+      /* two variations with the same name: add the first move where they part */
+      const titles0 = runs.map(r => r.title);
+      st.all.forEach((li, a) => {
+        const same = st.all.filter((lj, b) => b !== a && titles0[b] === titles0[a]);
+        if (!same.length) return;
+        let d = Infinity;
+        same.forEach(lj => { let k = 0; const x = lines[li].sans, y = lines[lj].sans; while (k < x.length && k < y.length && x[k] === y[k]) k++; d = Math.min(d, k); });
+        if (d < lines[li].sans.length) runs[a].title += " (with " + fmt(d, lines[li].sans[d]) + ")";
+      });
       runs.forEach(r => { if (r.prelude % 2 !== SIDE && r.prelude > 0) r.prelude--; });
       const slides = [];
       const startTeach = firstStudy ? 0 : (si === 0 && !g.other ? Math.min(divPly, ...st.all.map(li => branchPly[li])) : divPly);

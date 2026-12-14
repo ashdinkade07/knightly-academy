@@ -95,7 +95,7 @@
               { at: 17, text: "White plays 9.Nxf6+. Take back. You are doing well.", lit: [], arrows: [["d4","f6"]], line: L[11], branch: "White plays 5.Bxc6" }
             ] },
           { id: "schliemannc2s2", title: "White plays 5.Qe2", goal: "",
-            runs: [{ branch: "White plays 5.Qe2", title: "7...Nf6 8.O-O", prelude: 1, line: L[12] }, { branch: "White plays 5.Qe2", title: "7...Nh6", prelude: 1, line: L[13] }, { branch: "White plays 5.Qe2", title: "7.Qh5+ 7...Kd8 8.Ba4", prelude: 1, line: L[14] }, { branch: "White plays 5.Qe2", title: "7.Qc4 7...Qe5 8.Ba4", prelude: 1, line: L[15] }],
+            runs: [{ branch: "White plays 5.Qe2", title: "6.Bxc6 6...bxc6 7.Nd4 7...Nf6 8.O-O", prelude: 1, line: L[12] }, { branch: "White plays 5.Qe2", title: "6.Bxc6 6...bxc6 7.Nd4 7...Nh6", prelude: 1, line: L[13] }, { branch: "White plays 5.Qe2", title: "6.Ng1 6...Nd4 7.Qh5+ 7...Kd8", prelude: 1, line: L[14] }, { branch: "White plays 5.Qe2", title: "6.Ng1 6...Nd4 7.Qc4 7...Qe5", prelude: 1, line: L[15] }],
             teach: [
               { at: 9, text: "White attacks the pawn on e4 and keeps the knight on f3 protected. Your e4 pawn now needs support, and your queen can give it. When White pins the pawn, unpin it with the same queen move: ...Qe7.", lit: [], arrows: [["d8","e7"]], line: L[12], branch: "White plays 5.Qe2" },
               { at: 11, text: "White takes on c6. Recapture with the b-pawn, which keeps your d-pawn and half-opens the b-file for your rook. White had to take the knight. Even ...bxc6 is fine.", lit: [], arrows: [["b7","c6"]], line: L[12], branch: "White plays 5.Qe2" },
@@ -116,7 +116,7 @@
             ] }
         ],
         quiz: { id: "schliemannc2q", title: "Chapter 2 test", count: 3, intro: "Play the Black moves from this chapter. White picks a random line.",
-          pool: [{ title: "5.Bxc6 5...dxc6 6.Ne5", prelude: 1, line: L[11] }, { title: "7...Nf6 8.O-O", prelude: 1, line: L[12] }, { title: "7...Nh6", prelude: 1, line: L[13] }, { title: "7.Qh5+ 7...Kd8 8.Ba4", prelude: 1, line: L[14] }, { title: "7.Qc4 7...Qe5 8.Ba4", prelude: 1, line: L[15] }, { title: "5.Ng1 5...Qg5 6.g3", prelude: 1, line: L[16] }] } },
+          pool: [{ title: "5.Bxc6 5...dxc6 6.Ne5", prelude: 1, line: L[11] }, { title: "6.Bxc6 6...bxc6 7.Nd4 7...Nf6 8.O-O", prelude: 1, line: L[12] }, { title: "6.Bxc6 6...bxc6 7.Nd4 7...Nh6", prelude: 1, line: L[13] }, { title: "6.Ng1 6...Nd4 7.Qh5+ 7...Kd8", prelude: 1, line: L[14] }, { title: "6.Ng1 6...Nd4 7.Qc4 7...Qe5", prelude: 1, line: L[15] }, { title: "5.Ng1 5...Qg5 6.g3", prelude: 1, line: L[16] }] } },
       { id: "schliemannc3", title: "4.Nc3", summary: "2 studies with 3 lines from the video, master games and Chess.com games.",
         lessons: [
           { id: "schliemannc3s1", title: "White plays 6.Nxf6+", goal: "",
@@ -146,7 +146,7 @@
       { id: "schliemannc4", title: "4.d3", summary: "2 studies with 5 lines from the video, master games and Chess.com games.",
         lessons: [
           { id: "schliemannc4s1", title: "White plays 6.Nc3", goal: "",
-            runs: [{ branch: "White plays 6.Nc3", title: "7...O-O", prelude: 3, line: L[20] }, { branch: "White plays 6.Nc3", title: "7...Bxc3 8.bxc3 8...d6", prelude: 3, line: L[21] }],
+            runs: [{ branch: "White plays 6.Nc3", title: "7.O-O 7...O-O", prelude: 3, line: L[20] }, { branch: "White plays 6.Nc3", title: "7.O-O 7...Bxc3 8.bxc3", prelude: 3, line: L[21] }],
             teach: [
               { at: 11, text: "Nc3 defends the e4 pawn. ...Bb4 pins the knight to the king, because d2 is empty, and adds to the pressure on e4. Against Nc3, pin it.", lit: [], arrows: [["f8","b4"]], line: L[20], branch: "White plays 6.Nc3" },
               { at: 13, text: "White castles and ends the pin. You can castle too, or take on c3 with ...Bxc3 and double White's pawns after bxc3. Castle.", lit: [], arrows: [["e8","g8"]], line: L[20], branch: "White plays 6.Nc3" },
@@ -157,7 +157,7 @@
               { at: 21, text: "White plays 11.Bxc6. 11...bxc6. Capture on c6 with the pawn.", lit: [], arrows: [["b7","c6"]], line: L[21], branch: "White plays 6.Nc3" }
             ] },
           { id: "schliemannc4s2", title: "White plays 6.O-O", goal: "",
-            runs: [{ branch: "White plays 6.O-O", title: "7.Nc3 7...Be7 8.Bg5", prelude: 3, line: L[22] }, { branch: "White plays 6.O-O", title: "Against 7.Bc4", prelude: 3, line: L[23] }, { branch: "White plays 6.O-O", title: "6...Nxe4 7.Qe2", prelude: 3, line: L[24] }],
+            runs: [{ branch: "White plays 6.O-O", title: "6...d6 7.Nc3 7...Be7", prelude: 3, line: L[22] }, { branch: "White plays 6.O-O", title: "Against 7.Bc4", prelude: 3, line: L[23] }, { branch: "White plays 6.O-O", title: "6...Nxe4 7.Qe2", prelude: 3, line: L[24] }],
             teach: [
               { at: 11, text: "White castles, and the e4 pawn has no defender. You can take it with ...Nxe4, or play the solid ...d6, which supports e5 and opens the c8 bishop. If White castles, ...d6, then ...Be7 and castle.", lit: [], arrows: [["d7","d6"]], line: L[22], branch: "White plays 6.O-O" },
               { at: 13, text: "White plays 7.Nc3. Develop the bishop.", lit: [], arrows: [["f8","e7"]], line: L[22], branch: "White plays 6.O-O" },
@@ -172,7 +172,7 @@
             ] }
         ],
         quiz: { id: "schliemannc4q", title: "Chapter 4 test", count: 3, intro: "Play the Black moves from this chapter. White picks a random line.",
-          pool: [{ title: "7...O-O", prelude: 3, line: L[20] }, { title: "7...Bxc3 8.bxc3 8...d6", prelude: 3, line: L[21] }, { title: "7.Nc3 7...Be7 8.Bg5", prelude: 3, line: L[22] }, { title: "Against 7.Bc4", prelude: 3, line: L[23] }, { title: "6...Nxe4 7.Qe2", prelude: 3, line: L[24] }] } },
+          pool: [{ title: "7.O-O 7...O-O", prelude: 3, line: L[20] }, { title: "7.O-O 7...Bxc3 8.bxc3", prelude: 3, line: L[21] }, { title: "6...d6 7.Nc3 7...Be7", prelude: 3, line: L[22] }, { title: "Against 7.Bc4", prelude: 3, line: L[23] }, { title: "6...Nxe4 7.Qe2", prelude: 3, line: L[24] }] } },
       { id: "schliemannc5", title: "4.d4", summary: "2 studies with 2 lines from the video, master games and Chess.com games.",
         lessons: [
           { id: "schliemannc5s1", title: "White plays 7.Bc4", goal: "",

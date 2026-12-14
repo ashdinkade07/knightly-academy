@@ -41,7 +41,7 @@
       { id: "gambits-blackc2", title: "Blackburne Shilling and Traxler", summary: "3 studies with 6 lines from the video, master games and Chess.com games.",
         lessons: [
           { id: "gambits-blackc2s1", title: "White plays 3.Bc4", goal: "",
-            runs: [{ branch: "White plays 3.Bc4", title: "The Blackburne Shilling", prelude: 0, line: L[3] }, { branch: "White plays 3.Bc4", title: "7.Ke3 7...Qh4 8.d3", prelude: 0, line: L[4] }, { branch: "White plays 3.Bc4", title: "7.Kg1 7...Qh4", prelude: 0, line: L[5] }, { branch: "White plays 3.Bc4", title: "Two Knights Defense, Modern Bishop's Opening", prelude: 0, line: L[6] }],
+            runs: [{ branch: "White plays 3.Bc4", title: "The Blackburne Shilling", prelude: 0, line: L[3] }, { branch: "White plays 3.Bc4", title: "The Traxler (with 7.Ke3)", prelude: 0, line: L[4] }, { branch: "White plays 3.Bc4", title: "The Traxler (with 7.Kg1)", prelude: 0, line: L[5] }, { branch: "White plays 3.Bc4", title: "Two Knights Defense, Modern Bishop's Opening", prelude: 0, line: L[6] }],
             teach: [
               { at: 5, text: "White attacks f7 with the bishop. You have two gambit replies, the Blackburne Shilling with ...Nd4 and the Traxler with ...Nf6. The Blackburne Shilling: the knight jumps to d4 and leaves e5.", lit: [], arrows: [["c6","d4"]], line: L[3], branch: "White plays 3.Bc4" },
               { at: 7, text: "White takes the pawn, and the knight on e5 and bishop on c4 now both aim at f7. You have a reply that attacks the knight and the g2 pawn at the same time. If White grabs e5, the queen hits e5 and g2 at once.", lit: [], arrows: [["d8","g5"]], line: L[3], branch: "White plays 3.Bc4" },
@@ -79,7 +79,7 @@
             ] }
         ],
         quiz: { id: "gambits-blackc2q", title: "Chapter 2 test", count: 3, intro: "Play the Black moves from this chapter. White picks a random line.",
-          pool: [{ title: "The Blackburne Shilling", prelude: 0, line: L[3] }, { title: "7.Ke3 7...Qh4 8.d3", prelude: 0, line: L[4] }, { title: "7.Kg1 7...Qh4", prelude: 0, line: L[5] }, { title: "Two Knights Defense, Modern Bishop's Opening", prelude: 0, line: L[6] }, { title: "Against 3.Bb5", prelude: 0, line: L[7] }, { title: "Against 3.d4", prelude: 0, line: L[8] }] } },
+          pool: [{ title: "The Blackburne Shilling", prelude: 0, line: L[3] }, { title: "The Traxler (with 7.Ke3)", prelude: 0, line: L[4] }, { title: "The Traxler (with 7.Kg1)", prelude: 0, line: L[5] }, { title: "Two Knights Defense, Modern Bishop's Opening", prelude: 0, line: L[6] }, { title: "Against 3.Bb5", prelude: 0, line: L[7] }, { title: "Against 3.d4", prelude: 0, line: L[8] }] } },
       { id: "gambits-blackc3", title: "Other", summary: "2 studies with 2 lines from the video, master games and Chess.com games.",
         lessons: [
           { id: "gambits-blackc3s1", title: "The Latvian (not recommended)", goal: "",
@@ -162,7 +162,7 @@
               { at: 9, text: "White most often answers 5.Bg5 (47% of 29,459 master games). On Chess.com (1000-2200) it is 39% of 656 games. Push the h-pawn to h6. Masters choose 5...h6 here in 47% of 15,863 master games, and it scores 45% for Black. On Chess.com (1000-2200) it is 18% of 645 games.", lit: [], arrows: [["h7","h6"]], line: L[17], branch: "The Albin knight trick" }
             ] },
           { id: "gambits-blackc5s3", title: "The Budapest Gambit", goal: "",
-            runs: [{ branch: "The Budapest Gambit", title: "8.axb4 8...Nd3#", prelude: 0, line: L[18] }, { branch: "The Budapest Gambit", title: "8.Nxe5 8...Nxe5 9.Bxe5", prelude: 0, line: L[19] }, { branch: "The Budapest Gambit", title: "Knights Variation", prelude: 0, line: L[20] }],
+            runs: [{ branch: "The Budapest Gambit", title: "2.c4 2...e5 3.dxe5 3...Ng4 4.Bf4 4...Nc6 (with 8.axb4)", prelude: 0, line: L[18] }, { branch: "The Budapest Gambit", title: "2.c4 2...e5 3.dxe5 3...Ng4 4.Bf4 4...Nc6 (with 8.Nxe5)", prelude: 0, line: L[19] }, { branch: "The Budapest Gambit", title: "Knights Variation", prelude: 0, line: L[20] }],
             teach: [
               { at: 1, text: "White takes the centre with the d-pawn. Black has several gambits here, based on ...e5 or ...d5 followed by ...e5. Develop the knight and keep your options open. It prepares the Budapest Gambit if White plays c4.", lit: [], arrows: [["g8","f6"]], line: L[18], branch: "The Budapest Gambit" },
               { at: 3, text: "White plays the Queen's Gambit style set up and takes more of the centre. You can strike back with ...e5. The Budapest Gambit.", lit: [], arrows: [["e7","e5"]], line: L[18], branch: "The Budapest Gambit" },
@@ -182,7 +182,7 @@
             ] }
         ],
         quiz: { id: "gambits-blackc5q", title: "Chapter 5 test", count: 3, intro: "Play the Black moves from this chapter. White picks a random line.",
-          pool: [{ title: "The Englund mate in eight", prelude: 0, line: L[14] }, { title: "2.c4 2...e5 3.dxe5", prelude: 0, line: L[15] }, { title: "Accelerated London System", prelude: 0, line: L[16] }, { title: "Zukertort Variation", prelude: 0, line: L[17] }, { title: "8.axb4 8...Nd3#", prelude: 0, line: L[18] }, { title: "8.Nxe5 8...Nxe5 9.Bxe5", prelude: 0, line: L[19] }, { title: "Knights Variation", prelude: 0, line: L[20] }] } },
+          pool: [{ title: "The Englund mate in eight", prelude: 0, line: L[14] }, { title: "2.c4 2...e5 3.dxe5", prelude: 0, line: L[15] }, { title: "Accelerated London System", prelude: 0, line: L[16] }, { title: "Zukertort Variation", prelude: 0, line: L[17] }, { title: "2.c4 2...e5 3.dxe5 3...Ng4 4.Bf4 4...Nc6 (with 8.axb4)", prelude: 0, line: L[18] }, { title: "2.c4 2...e5 3.dxe5 3...Ng4 4.Bf4 4...Nc6 (with 8.Nxe5)", prelude: 0, line: L[19] }, { title: "Knights Variation", prelude: 0, line: L[20] }] } },
       { id: "gambits-blackc6", title: "Against 1.c4", summary: "2 studies with 3 lines from the video, master games and Chess.com games.",
         lessons: [
           { id: "gambits-blackc6s1", title: "A reverse Smith-Morra", goal: "",

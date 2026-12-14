@@ -12,7 +12,7 @@
       { id: "anti-sicilians-blackc1", title: "White plays 2.c3", summary: "4 studies with 9 lines from master games and Chess.com games.",
         lessons: [
           { id: "anti-sicilians-blackc1s1", title: "White plays 5.Qxd4", goal: "",
-            runs: [{ branch: "White plays 5.Qxd4", title: "White plays 6.Bc4", prelude: 1, line: L[0] }, { branch: "White plays 5.Qxd4", title: "8.Qe2 8...Qc7 9.g3", prelude: 1, line: L[1] }, { branch: "White plays 5.Qxd4", title: "Against 8.exf6", prelude: 1, line: L[2] }],
+            runs: [{ branch: "White plays 5.Qxd4", title: "White plays 6.Bc4", prelude: 1, line: L[0] }, { branch: "White plays 5.Qxd4", title: "White plays 6.Nf3", prelude: 1, line: L[1] }, { branch: "White plays 5.Qxd4", title: "Against 8.exf6", prelude: 1, line: L[2] }],
             teach: [
               { at: 0, text: "Many players avoid the Open Sicilian. This course gives you a plan against each side line: ...Nf6 or ...d5 against the Alapin, taking the pawn against the Smith-Morra, and quick development against the Rossolimo, the Closed Sicilian and the Grand Prix.", lit: [], arrows: [], line: L[0], branch: "White plays 5.Qxd4" },
               { at: 1, text: "White takes the centre with the e-pawn and opens lines for the queen and the f1 bishop. Black now has several good ways to answer. The Sicilian Defence. You fight for the d4 square with a flank pawn, rather than copying White. The game becomes uneven, which gives you real chances to play for the initiative with Black.", lit: [], arrows: [["c7","c5"]], line: L[0], branch: "White plays 5.Qxd4" },
@@ -77,7 +77,7 @@
             ] }
         ],
         quiz: { id: "anti-sicilians-blackc1q", title: "Chapter 1 test", count: 3, intro: "Play the Black moves from this chapter. White picks a random line.",
-          pool: [{ title: "White plays 6.Bc4", prelude: 1, line: L[0] }, { title: "8.Qe2 8...Qc7 9.g3", prelude: 1, line: L[1] }, { title: "Against 8.exf6", prelude: 1, line: L[2] }, { title: "White plays 6.cxd4", prelude: 1, line: L[3] }, { title: "White plays 6.Bc4", prelude: 1, line: L[4] }, { title: "White plays 5.cxd4", prelude: 1, line: L[5] }, { title: "White plays 6.d4", prelude: 0, line: L[6] }, { title: "White plays 6.O-O", prelude: 0, line: L[7] }, { title: "White plays 6.cxd4", prelude: 0, line: L[8] }] } },
+          pool: [{ title: "White plays 6.Bc4", prelude: 1, line: L[0] }, { title: "White plays 6.Nf3", prelude: 1, line: L[1] }, { title: "Against 8.exf6", prelude: 1, line: L[2] }, { title: "White plays 6.cxd4", prelude: 1, line: L[3] }, { title: "White plays 6.Bc4", prelude: 1, line: L[4] }, { title: "White plays 5.cxd4", prelude: 1, line: L[5] }, { title: "White plays 6.d4", prelude: 0, line: L[6] }, { title: "White plays 6.O-O", prelude: 0, line: L[7] }, { title: "White plays 6.cxd4", prelude: 0, line: L[8] }] } },
       { id: "anti-sicilians-blackc2", title: "White plays 2.Nf3", summary: "7 studies with 11 lines from master games and Chess.com games.",
         lessons: [
           { id: "anti-sicilians-blackc2s1", title: "White plays 5.h3", goal: "",

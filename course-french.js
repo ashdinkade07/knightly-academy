@@ -72,7 +72,7 @@
       { id: "frenchc3", title: "3.Nc3: the Classical", summary: "2 studies with 7 lines from the video, master games and Chess.com games.",
         lessons: [
           { id: "frenchc3s1", title: "3...dxe4: Rubinstein and Fort Knox", goal: "",
-            runs: [{ branch: "3...dxe4: Rubinstein and Fort Knox", title: "7.Bd3 7...b6 8.O-O", prelude: 0, line: L[6] }, { branch: "3...dxe4: Rubinstein and Fort Knox", title: "Rubinstein Variation, Kasparov Attack", prelude: 0, line: L[7] }, { branch: "3...dxe4: Rubinstein and Fort Knox", title: "Against 6.Bd3", prelude: 0, line: L[8] }, { branch: "3...dxe4: Rubinstein and Fort Knox", title: "The Fort Knox", prelude: 0, line: L[9] }],
+            runs: [{ branch: "3...dxe4: Rubinstein and Fort Knox", title: "The Rubinstein", prelude: 0, line: L[6] }, { branch: "3...dxe4: Rubinstein and Fort Knox", title: "Rubinstein Variation, Kasparov Attack", prelude: 0, line: L[7] }, { branch: "3...dxe4: Rubinstein and Fort Knox", title: "Against 6.Bd3", prelude: 0, line: L[8] }, { branch: "3...dxe4: Rubinstein and Fort Knox", title: "The Fort Knox", prelude: 0, line: L[9] }],
             teach: [
               { at: 5, text: "White defends e4 with the knight and keeps all options open. In this course you either develop with ...Nf6 or release the tension with ...dxe4. To cut down your study, take on e4 against Nc3 or Nd2. It becomes the same position either way.", lit: [], arrows: [["d5","e4"]], line: L[6], branch: "3...dxe4: Rubinstein and Fort Knox" },
               { at: 7, text: "White recaptures and has a knight on e4 eyeing f6, d6 and g5. You want to develop smoothly and not allow the knight to damage your pawns. The Rubinstein: ...Nd7 first, then ...Ngf6.", lit: [], arrows: [["b8","d7"]], line: L[6], branch: "3...dxe4: Rubinstein and Fort Knox" },
@@ -96,7 +96,7 @@
               { at: 17, text: "White plays 9.Qxf3. ...c6, then ...Bd6 and castle. Very solid.", lit: [], arrows: [["c7","c6"]], line: L[9], branch: "3...dxe4: Rubinstein and Fort Knox" }
             ] },
           { id: "frenchc3s2", title: "3...Nf6 and 5.f4", goal: "",
-            runs: [{ branch: "3...Nf6 and 5.f4", title: "5.f4 5...c5 6.Nf3", prelude: 0, line: L[10] }, { branch: "3...Nf6 and 5.f4", title: "Against 5.Nf3", prelude: 0, line: L[11] }, { branch: "3...Nf6 and 5.f4", title: "Classical, 4. Bg5", prelude: 0, line: L[12] }],
+            runs: [{ branch: "3...Nf6 and 5.f4", title: "4.e5 4...Nfd7 5.f4 5...c5", prelude: 0, line: L[10] }, { branch: "3...Nf6 and 5.f4", title: "Against 5.Nf3", prelude: 0, line: L[11] }, { branch: "3...Nf6 and 5.f4", title: "Classical, 4. Bg5", prelude: 0, line: L[12] }],
             teach: [
               { at: 5, text: "White defends e4 with the knight and keeps all options open. In this course you either develop with ...Nf6 or release the tension with ...dxe4. The Classical: ...Nf6 is the main line.", lit: [], arrows: [["g8","f6"]], line: L[10], branch: "3...Nf6 and 5.f4" },
               { at: 7, text: "White gains space and kicks the knight. It has to move, and you can answer by attacking the pawn chain with ...c5. The knight drops back.", lit: [], arrows: [["f6","d7"]], line: L[10], branch: "3...Nf6 and 5.f4" },
@@ -117,7 +117,7 @@
             ] }
         ],
         quiz: { id: "frenchc3q", title: "Chapter 3 test", count: 3, intro: "Play the Black moves from this chapter. White picks a random line.",
-          pool: [{ title: "7.Bd3 7...b6 8.O-O", prelude: 0, line: L[6] }, { title: "Rubinstein Variation, Kasparov Attack", prelude: 0, line: L[7] }, { title: "Against 6.Bd3", prelude: 0, line: L[8] }, { title: "The Fort Knox", prelude: 0, line: L[9] }, { title: "5.f4 5...c5 6.Nf3", prelude: 0, line: L[10] }, { title: "Against 5.Nf3", prelude: 0, line: L[11] }, { title: "Classical, 4. Bg5", prelude: 0, line: L[12] }] } },
+          pool: [{ title: "The Rubinstein", prelude: 0, line: L[6] }, { title: "Rubinstein Variation, Kasparov Attack", prelude: 0, line: L[7] }, { title: "Against 6.Bd3", prelude: 0, line: L[8] }, { title: "The Fort Knox", prelude: 0, line: L[9] }, { title: "4.e5 4...Nfd7 5.f4 5...c5", prelude: 0, line: L[10] }, { title: "Against 5.Nf3", prelude: 0, line: L[11] }, { title: "Classical, 4. Bg5", prelude: 0, line: L[12] }] } },
       { id: "frenchc4", title: "3.Nd2: the Tarrasch", summary: "1 study with 1 line from the video, master games and Chess.com games.",
         lessons: [
           { id: "frenchc4s1", title: "3.Nd2: the Tarrasch", goal: "",

@@ -120,7 +120,7 @@
       { id: "qgdc2", title: "White plays 3.Nf3", summary: "2 studies with 6 lines from master games and Chess.com games.",
         lessons: [
           { id: "qgdc2s1", title: "White plays 6.O-O", goal: "",
-            runs: [{ branch: "White plays 6.O-O", title: "8.a4 8...Bd7 9.Qxc4", prelude: 3, line: L[14] }, { branch: "White plays 6.O-O", title: "Against 8.Qxc4", prelude: 3, line: L[15] }, { branch: "White plays 6.O-O", title: "8.Bxc6 8...bxc6 9.Nxc6", prelude: 3, line: L[16] }, { branch: "White plays 6.O-O", title: "Against 8.Nxc6", prelude: 3, line: L[17] }],
+            runs: [{ branch: "White plays 6.O-O", title: "White plays 7.Qc2", prelude: 3, line: L[14] }, { branch: "White plays 6.O-O", title: "Against 8.Qxc4", prelude: 3, line: L[15] }, { branch: "White plays 6.O-O", title: "White plays 7.Ne5", prelude: 3, line: L[16] }, { branch: "White plays 6.O-O", title: "Against 8.Nxc6", prelude: 3, line: L[17] }],
             teach: [
               { at: 11, text: "White castles too. The tension now is over c4: Black can take the pawn, but must be ready to give it back. White most often plays 6.O-O (84% of 19,000 master games). On Chess.com (1000-2200) it is 87% of 135 games. Take the pawn. In the Catalan Black can often win a pawn, but only temporarily. The plan is to give it back at the right moment and finish developing. Masters play 6...dxc4 in 68% of 22,684 games here, and Black scores 43%. On Chess.com (1000-2200) it is 24% of 162 games.", lit: [], arrows: [["d5","c4"]], line: L[14], branch: "White plays 6.O-O" },
               { at: 13, text: "White attacks the c4 pawn along the open c-file. You hold on to it with ...a6, which prepares ...b5. White most often plays 7.Qc2 (76% of 15,737 master games). Prepare ...b5, which would defend the c4 pawn. If White takes with Qxc4, then ...b5 attacks the queen and gains time. Masters play 7...a6 in 85% of 12,013 games here, and Black scores 43%.", lit: [], arrows: [["a7","a6"]], line: L[14], branch: "White plays 6.O-O" },
@@ -161,7 +161,7 @@
             ] }
         ],
         quiz: { id: "qgdc2q", title: "Chapter 2 test", count: 3, intro: "Play the Black moves from this chapter. White picks a random line.",
-          pool: [{ title: "8.a4 8...Bd7 9.Qxc4", prelude: 3, line: L[14] }, { title: "Against 8.Qxc4", prelude: 3, line: L[15] }, { title: "8.Bxc6 8...bxc6 9.Nxc6", prelude: 3, line: L[16] }, { title: "Against 8.Nxc6", prelude: 3, line: L[17] }, { title: "White plays 7.O-O", prelude: 3, line: L[18] }, { title: "White plays 7.dxc5", prelude: 3, line: L[19] }] } }
+          pool: [{ title: "White plays 7.Qc2", prelude: 3, line: L[14] }, { title: "Against 8.Qxc4", prelude: 3, line: L[15] }, { title: "White plays 7.Ne5", prelude: 3, line: L[16] }, { title: "Against 8.Nxc6", prelude: 3, line: L[17] }, { title: "White plays 7.O-O", prelude: 3, line: L[18] }, { title: "White plays 7.dxc5", prelude: 3, line: L[19] }] } }
     ]
   };
 })();

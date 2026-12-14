@@ -30,7 +30,7 @@
               { at: 12, text: "Black most often answers 6...Bxc5 (89% of 240 master games). Bring the bishop to e2. Masters choose 7.Be2 here in 85% of 214 master games, and it scores 56% for White.", lit: [], arrows: [["f1","e2"]], line: L[1], branch: "3.e3 and the stonewall" }
             ] },
           { id: "trompowskyc1s2", title: "3.Bxf6", goal: "",
-            runs: [{ branch: "3.Bxf6", title: "4...Bd6 5.c4 5...dxc4", prelude: 0, line: L[2] }, { branch: "3.Bxf6", title: "Against 4...c6", prelude: 0, line: L[3] }, { branch: "3.Bxf6", title: "3...gxf6 4.e3 4...c5", prelude: 0, line: L[4] }],
+            runs: [{ branch: "3.Bxf6", title: "3...exf6 4.e3 4...Bd6 5.c4", prelude: 0, line: L[2] }, { branch: "3.Bxf6", title: "Against 4...c6", prelude: 0, line: L[3] }, { branch: "3.Bxf6", title: "3...gxf6 4.e3 4...c5", prelude: 0, line: L[4] }],
             teach: [
               { at: 4, text: "Black takes the centre. You can take on f6 and double the pawns, or play e3 and keep the tension. You can also take on f6 at once to damage Black's pawns.", lit: [], arrows: [["g5","f6"]], line: L[2], branch: "3.Bxf6" },
               { at: 6, text: "Black recaptures with the e-pawn, which opens the f8 bishop. Black's pawns are doubled, but Black has the bishop pair. Play e3 and develop sensibly. After ...exf6, play e3.", lit: [], arrows: [["e2","e3"]], line: L[2], branch: "3.Bxf6" },
@@ -49,7 +49,7 @@
             ] }
         ],
         quiz: { id: "trompowskyc1q", title: "Chapter 1 test", count: 3, intro: "Play the White moves from this chapter. Black picks a random line.",
-          pool: [{ title: "3...e6 4.Bd3 4...Be7", prelude: 0, line: L[0] }, { title: "Against 3...c5", prelude: 0, line: L[1] }, { title: "4...Bd6 5.c4 5...dxc4", prelude: 0, line: L[2] }, { title: "Against 4...c6", prelude: 0, line: L[3] }, { title: "3...gxf6 4.e3 4...c5", prelude: 0, line: L[4] }] } },
+          pool: [{ title: "3...e6 4.Bd3 4...Be7", prelude: 0, line: L[0] }, { title: "Against 3...c5", prelude: 0, line: L[1] }, { title: "3...exf6 4.e3 4...Bd6 5.c4", prelude: 0, line: L[2] }, { title: "Against 4...c6", prelude: 0, line: L[3] }, { title: "3...gxf6 4.e3 4...c5", prelude: 0, line: L[4] }] } },
       { id: "trompowskyc2", title: "2...e6", summary: "2 studies with 2 lines from the video, master games and Chess.com games.",
         lessons: [
           { id: "trompowskyc2s1", title: "Black plays 3...c5", goal: "",
@@ -83,7 +83,7 @@
               { at: 12, text: "Black most often answers 6...h6 (89% of 53 master games). Bring the bishop to f4. Masters choose 7.Bf4 here in 72% of 47 master games, and it scores 60% for White.", lit: [], arrows: [["g5","f4"]], line: L[8], branch: "3.h4, the Raptor" }
             ] },
           { id: "trompowskyc3s2", title: "3.Bf4", goal: "",
-            runs: [{ branch: "3.Bf4", title: "3...c5 4.d5 4...Qb6", prelude: 0, line: L[9] }, { branch: "3.Bf4", title: "4...e6 5.Bd3 5...Bd6", prelude: 0, line: L[10] }, { branch: "3.Bf4", title: "Against 4...c5", prelude: 0, line: L[11] }, { branch: "3.Bf4", title: "Against 4...Bf5", prelude: 0, line: L[12] }],
+            runs: [{ branch: "3.Bf4", title: "3...c5 4.d5 4...Qb6", prelude: 0, line: L[9] }, { branch: "3.Bf4", title: "3...d5 4.e3 4...e6 5.Bd3", prelude: 0, line: L[10] }, { branch: "3.Bf4", title: "Against 4...c5", prelude: 0, line: L[11] }, { branch: "3.Bf4", title: "Against 4...Bf5", prelude: 0, line: L[12] }],
             teach: [
               { at: 4, text: "Black's knight attacks your bishop and the f2 pawn. Keep your bishop on the board by retreating to f4, or support it with h4. The calmer answer: retreat to f4.", lit: [], arrows: [["g5","f4"]], line: L[9], branch: "3.Bf4" },
               { at: 6, text: "Black hits the d4 pawn straight away. Your bishop on f4 stays active, and you can push d5 to gain space. Against ...c5, push d5.", lit: [], arrows: [["d4","d5"]], line: L[9], branch: "3.Bf4" },
@@ -102,7 +102,7 @@
             ] }
         ],
         quiz: { id: "trompowskyc3q", title: "Chapter 3 test", count: 3, intro: "Play the White moves from this chapter. Black picks a random line.",
-          pool: [{ title: "3...c5 4.d5 4...Nxg5", prelude: 0, line: L[7] }, { title: "Against 3...d5", prelude: 0, line: L[8] }, { title: "3...c5 4.d5 4...Qb6", prelude: 0, line: L[9] }, { title: "4...e6 5.Bd3 5...Bd6", prelude: 0, line: L[10] }, { title: "Against 4...c5", prelude: 0, line: L[11] }, { title: "Against 4...Bf5", prelude: 0, line: L[12] }] } },
+          pool: [{ title: "3...c5 4.d5 4...Nxg5", prelude: 0, line: L[7] }, { title: "Against 3...d5", prelude: 0, line: L[8] }, { title: "3...c5 4.d5 4...Qb6", prelude: 0, line: L[9] }, { title: "3...d5 4.e3 4...e6 5.Bd3", prelude: 0, line: L[10] }, { title: "Against 4...c5", prelude: 0, line: L[11] }, { title: "Against 4...Bf5", prelude: 0, line: L[12] }] } },
       { id: "trompowskyc4", title: "2...c5 (the Vaganian Gambit)", summary: "2 studies with 2 lines from the video, master games and Chess.com games.",
         lessons: [
           { id: "trompowskyc4s1", title: "Black plays 3...Qb6", goal: "",

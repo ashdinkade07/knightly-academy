@@ -56,7 +56,7 @@
       { id: "wing-gambitc2", title: "Against the Sicilian", summary: "3 studies with 5 lines from the video, master games and Chess.com games.",
         lessons: [
           { id: "wing-gambitc2s1", title: "2...d6 3.b4", goal: "",
-            runs: [{ branch: "2...d6 3.b4", title: "10...Bg4 11.Re1 11...Nc6", prelude: 0, line: L[5] }, { branch: "2...d6 3.b4", title: "10...h6 11.Bh4", prelude: 0, line: L[6] }, { branch: "2...d6 3.b4", title: "4.a3 4...bxa3 5.Nxa3", prelude: 0, line: L[7] }],
+            runs: [{ branch: "2...d6 3.b4", title: "4.d4 4...Nf6 5.Bd3 5...g6 6.a3 6...bxa3 (with 10...Bg4)", prelude: 0, line: L[5] }, { branch: "2...d6 3.b4", title: "4.d4 4...Nf6 5.Bd3 5...g6 6.a3 6...bxa3 (with 10...h6)", prelude: 0, line: L[6] }, { branch: "2...d6 3.b4", title: "4.a3 4...bxa3 5.Nxa3", prelude: 0, line: L[7] }],
             teach: [
               { at: 4, text: "Black supports the e5 square and prepares to develop. Now you can play b4, because the c5 pawn is the only pawn that can take it. b4! Against ...d6 the gambit is on.", lit: [], arrows: [["b2","b4"]], line: L[5], branch: "2...d6 3.b4" },
               { at: 6, text: "Black accepts the pawn, and the c-pawn leaves the centre. Now you can take the centre with d4. Take the full centre first. a3 can wait.", lit: [], arrows: [["d2","d4"]], line: L[5], branch: "2...d6 3.b4" },
@@ -94,7 +94,7 @@
             ] }
         ],
         quiz: { id: "wing-gambitc2q", title: "Chapter 2 test", count: 3, intro: "Play the White moves from this chapter. Black picks a random line.",
-          pool: [{ title: "10...Bg4 11.Re1 11...Nc6", prelude: 0, line: L[5] }, { title: "10...h6 11.Bh4", prelude: 0, line: L[6] }, { title: "4.a3 4...bxa3 5.Nxa3", prelude: 0, line: L[7] }, { title: "2...e6 3.b4", prelude: 0, line: L[8] }, { title: "Old Sicilian", prelude: 0, line: L[9] }] } }
+          pool: [{ title: "4.d4 4...Nf6 5.Bd3 5...g6 6.a3 6...bxa3 (with 10...Bg4)", prelude: 0, line: L[5] }, { title: "4.d4 4...Nf6 5.Bd3 5...g6 6.a3 6...bxa3 (with 10...h6)", prelude: 0, line: L[6] }, { title: "4.a3 4...bxa3 5.Nxa3", prelude: 0, line: L[7] }, { title: "2...e6 3.b4", prelude: 0, line: L[8] }, { title: "Old Sicilian", prelude: 0, line: L[9] }] } }
     ]
   };
 })();

@@ -42,7 +42,7 @@
               { at: 14, text: "Black plays 7...Bxc6. d3, and Qe1 is coming.", lit: [], arrows: [["d2","d3"]], line: L[1], branch: "4...Nf6" }
             ] },
           { id: "grand-prixc1s3", title: "4...g6", goal: "",
-            runs: [{ branch: "4...g6", title: "7...Nf6 8.Qe1 8...O-O", prelude: 0, line: L[2] }, { branch: "4...g6", title: "7...Nge7 8.Qe1 8...O-O", prelude: 0, line: L[3] }, { branch: "4...g6", title: "7.f5 7...gxf5 8.d3", prelude: 0, line: L[4] }, { branch: "4...g6", title: "5.Bb5 5...Bd7 6.O-O", prelude: 0, line: L[5] }],
+            runs: [{ branch: "4...g6", title: "5.Bc4 5...Bg7 6.O-O 6...e6 7.d3 7...Nf6", prelude: 0, line: L[2] }, { branch: "4...g6", title: "5.Bc4 5...Bg7 6.O-O 6...e6 7.d3 7...Nge7", prelude: 0, line: L[3] }, { branch: "4...g6", title: "5.Bc4 5...Bg7 6.O-O 6...e6 7.f5 7...gxf5", prelude: 0, line: L[4] }, { branch: "4...g6", title: "5.Bb5 5...Bd7 6.O-O", prelude: 0, line: L[5] }],
             teach: [
               { at: 8, text: "Black prepares ...Bg7. You can place the bishop on c4 and prepare to castle. Against ...g6 the bishop can still go to c4.", lit: [], arrows: [["f1","c4"]], line: L[2], branch: "4...g6" },
               { at: 10, text: "Black develops the bishop. You can castle now and keep your attacking set-up. Castle and get the king safe before opening the position. Your pieces are developed, and you can build up with d3 and Qe1.", lit: [], arrows: [["e1","g1"]], line: L[2], branch: "4...g6" },
@@ -72,11 +72,11 @@
             ] }
         ],
         quiz: { id: "grand-prixc1q", title: "Chapter 1 test", count: 3, intro: "Play the White moves from this chapter. Black picks a random line.",
-          pool: [{ title: "4...a6: Carlsen's model attack", prelude: 0, line: L[0] }, { title: "4...Nf6", prelude: 0, line: L[1] }, { title: "7...Nf6 8.Qe1 8...O-O", prelude: 0, line: L[2] }, { title: "7...Nge7 8.Qe1 8...O-O", prelude: 0, line: L[3] }, { title: "7.f5 7...gxf5 8.d3", prelude: 0, line: L[4] }, { title: "5.Bb5 5...Bd7 6.O-O", prelude: 0, line: L[5] }, { title: "4...Bg4", prelude: 0, line: L[6] }] } },
+          pool: [{ title: "4...a6: Carlsen's model attack", prelude: 0, line: L[0] }, { title: "4...Nf6", prelude: 0, line: L[1] }, { title: "5.Bc4 5...Bg7 6.O-O 6...e6 7.d3 7...Nf6", prelude: 0, line: L[2] }, { title: "5.Bc4 5...Bg7 6.O-O 6...e6 7.d3 7...Nge7", prelude: 0, line: L[3] }, { title: "5.Bc4 5...Bg7 6.O-O 6...e6 7.f5 7...gxf5", prelude: 0, line: L[4] }, { title: "5.Bb5 5...Bd7 6.O-O", prelude: 0, line: L[5] }, { title: "4...Bg4", prelude: 0, line: L[6] }] } },
       { id: "grand-prixc2", title: "3...g6", summary: "3 studies with 7 lines from the video, master games and Chess.com games.",
         lessons: [
           { id: "grand-prixc2s1", title: "You play 5.Bc4", goal: "",
-            runs: [{ branch: "You play 5.Bc4", title: "6...gxf5 7.d3 7...Nge7", prelude: 2, line: L[7] }, { branch: "You play 5.Bc4", title: "Against 6...Nge7", prelude: 2, line: L[8] }, { branch: "You play 5.Bc4", title: "6.O-O 6...Nge7 7.d3", prelude: 2, line: L[9] }],
+            runs: [{ branch: "You play 5.Bc4", title: "6.f5 6...gxf5 7.d3", prelude: 2, line: L[7] }, { branch: "You play 5.Bc4", title: "Against 6...Nge7", prelude: 2, line: L[8] }, { branch: "You play 5.Bc4", title: "6.O-O 6...Nge7 7.d3", prelude: 2, line: L[9] }],
             teach: [
               { at: 8, text: "Black develops the bishop to the long diagonal. You can now choose between putting a bishop on c4 or b5. The bishop goes to c4.", lit: [], arrows: [["f1","c4"]], line: L[7], branch: "You play 5.Bc4" },
               { at: 10, text: "Black blocks the diagonal and prepares to castle. You can push the f-pawn and open lines against the pawns on e6 and g6. f5 out of nowhere! If Black takes, this gets very dangerous for Black.", lit: [], arrows: [["f4","f5"]], line: L[7], branch: "You play 5.Bc4" },
@@ -94,7 +94,7 @@
               { at: 16, text: "Black plays 8...d4. If Black closes the centre with ...d4, great: now you can attack on the kingside.", lit: [], arrows: [["c3","e2"]], line: L[9], branch: "You play 5.Bc4" }
             ] },
           { id: "grand-prixc2s2", title: "You play 5.Bb5", goal: "",
-            runs: [{ branch: "You play 5.Bb5", title: "7...d6 8.d3 8...Nf6", prelude: 2, line: L[10] }, { branch: "You play 5.Bb5", title: "Against 7...d5", prelude: 2, line: L[11] }, { branch: "You play 5.Bb5", title: "Against 6...a6", prelude: 2, line: L[12] }],
+            runs: [{ branch: "You play 5.Bb5", title: "6...Nxb5 7.Nxb5 7...d6 8.d3", prelude: 2, line: L[10] }, { branch: "You play 5.Bb5", title: "Against 7...d5", prelude: 2, line: L[11] }, { branch: "You play 5.Bb5", title: "Against 6...a6", prelude: 2, line: L[12] }],
             teach: [
               { at: 8, text: "Black develops the bishop to the long diagonal. You can now choose between putting a bishop on c4 or b5. Bb5 is the more professional choice: trade for the knight.", lit: [], arrows: [["f1","b5"]], line: L[10], branch: "You play 5.Bb5" },
               { at: 10, text: "Black attacks the bishop with the knight and takes the d4 square. You can simply castle and recapture on b5 if the knight takes the bishop. If the knight jumps into the middle, just castle and give up the bishop.", lit: [], arrows: [["e1","g1"]], line: L[10], branch: "You play 5.Bb5" },
@@ -118,7 +118,7 @@
             ] }
         ],
         quiz: { id: "grand-prixc2q", title: "Chapter 2 test", count: 3, intro: "Play the White moves from this chapter. Black picks a random line.",
-          pool: [{ title: "6...gxf5 7.d3 7...Nge7", prelude: 2, line: L[7] }, { title: "Against 6...Nge7", prelude: 2, line: L[8] }, { title: "6.O-O 6...Nge7 7.d3", prelude: 2, line: L[9] }, { title: "7...d6 8.d3 8...Nf6", prelude: 2, line: L[10] }, { title: "Against 7...d5", prelude: 2, line: L[11] }, { title: "Against 6...a6", prelude: 2, line: L[12] }, { title: "4...d6 5.Bc4 5...Bg7", prelude: 0, line: L[13] }] } },
+          pool: [{ title: "6.f5 6...gxf5 7.d3", prelude: 2, line: L[7] }, { title: "Against 6...Nge7", prelude: 2, line: L[8] }, { title: "6.O-O 6...Nge7 7.d3", prelude: 2, line: L[9] }, { title: "6...Nxb5 7.Nxb5 7...d6 8.d3", prelude: 2, line: L[10] }, { title: "Against 7...d5", prelude: 2, line: L[11] }, { title: "Against 6...a6", prelude: 2, line: L[12] }, { title: "4...d6 5.Bc4 5...Bg7", prelude: 0, line: L[13] }] } },
       { id: "grand-prixc3", title: "3...e6", summary: "3 studies with 5 lines from the video, master games and Chess.com games.",
         lessons: [
           { id: "grand-prixc3s1", title: "Black plays 4...d5", goal: "",
@@ -190,7 +190,7 @@
       { id: "grand-prixc5", title: "2...e6", summary: "2 studies with 4 lines from the video, master games and Chess.com games.",
         lessons: [
           { id: "grand-prixc5s1", title: "Black plays 3...d5", goal: "",
-            runs: [{ branch: "Black plays 3...d5", title: "5.Bb5+ 5...Bd7 6.Qe2", prelude: 0, line: L[22] }, { branch: "Black plays 3...d5", title: "5.e5 5...Nfd7 6.g3", prelude: 0, line: L[23] }, { branch: "Black plays 3...d5", title: "Against 4...dxe4", prelude: 0, line: L[24] }],
+            runs: [{ branch: "Black plays 3...d5", title: "4...Nf6 5.Bb5+ 5...Bd7", prelude: 0, line: L[22] }, { branch: "Black plays 3...d5", title: "4...Nf6 5.e5 5...Nfd7", prelude: 0, line: L[23] }, { branch: "Black plays 3...d5", title: "Against 4...dxe4", prelude: 0, line: L[24] }],
             teach: [
               { at: 6, text: "Black strikes in the centre at once. You develop the knight and keep your pieces ready to react. Develop the knight.", lit: [], arrows: [["g1","f3"]], line: L[22], branch: "Black plays 3...d5" },
               { at: 8, text: "Black develops and keeps the centre tension. You can choose a pawn break or a quiet move, and then you will complete development. Your bishop wants to come out with check before Black plays ...d4.", lit: [], arrows: [["f1","b5"]], line: L[22], branch: "Black plays 3...d5" },
@@ -213,7 +213,7 @@
             ] }
         ],
         quiz: { id: "grand-prixc5q", title: "Chapter 5 test", count: 3, intro: "Play the White moves from this chapter. Black picks a random line.",
-          pool: [{ title: "5.Bb5+ 5...Bd7 6.Qe2", prelude: 0, line: L[22] }, { title: "5.e5 5...Nfd7 6.g3", prelude: 0, line: L[23] }, { title: "Against 4...dxe4", prelude: 0, line: L[24] }, { title: "3...a6 4.g3 4...b5", prelude: 0, line: L[25] }] } },
+          pool: [{ title: "4...Nf6 5.Bb5+ 5...Bd7", prelude: 0, line: L[22] }, { title: "4...Nf6 5.e5 5...Nfd7", prelude: 0, line: L[23] }, { title: "Against 4...dxe4", prelude: 0, line: L[24] }, { title: "3...a6 4.g3 4...b5", prelude: 0, line: L[25] }] } },
       { id: "grand-prixc6", title: "Punish common mistakes", summary: "1 mistake club players often make against this course, and how to punish it. Found in Chess.com games and checked with the Stockfish engine.",
         lessons: [
           { id: "grand-prixc6s1", title: "After 5...e6", goal: "",

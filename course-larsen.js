@@ -12,7 +12,7 @@
       { id: "larsenc1", title: "Modern Variation", summary: "4 studies with 7 lines from master games and Chess.com games.",
         lessons: [
           { id: "larsenc1s1", title: "Black plays 3...Nf6", goal: "",
-            runs: [{ branch: "Black plays 3...Nf6", title: "5...Na5 6.Be2 6...a6", prelude: 0, line: L[0] }, { branch: "Black plays 3...Nf6", title: "Against 5...a6", prelude: 0, line: L[1] }, { branch: "Black plays 3...Nf6", title: "Black plays 4...d6", prelude: 0, line: L[2] }],
+            runs: [{ branch: "Black plays 3...Nf6", title: "Black plays 4...Bd6", prelude: 0, line: L[0] }, { branch: "Black plays 3...Nf6", title: "Against 5...a6", prelude: 0, line: L[1] }, { branch: "Black plays 3...Nf6", title: "Black plays 4...d6", prelude: 0, line: L[2] }],
             teach: [
               { at: 0, text: "Larsen's Opening: 1.b3 puts the bishop on b2, where it aims at e5 and Black's kingside. You play e3, Nf3 and a light setup and react to Black's centre.", lit: [], arrows: [], line: L[0], branch: "Black plays 3...Nf6" },
               { at: 0, text: "Larsen's Opening. The b-pawn makes room for the bishop on b2, which will look down the long diagonal at the centre and at Black's kingside.", lit: [], arrows: [["b2","b3"]], line: L[0], branch: "Black plays 3...Nf6" },
@@ -57,7 +57,7 @@
             ] }
         ],
         quiz: { id: "larsenc1q", title: "Chapter 1 test", count: 3, intro: "Play the White moves from this chapter. Black picks a random line.",
-          pool: [{ title: "5...Na5 6.Be2 6...a6", prelude: 0, line: L[0] }, { title: "Against 5...a6", prelude: 0, line: L[1] }, { title: "Black plays 4...d6", prelude: 0, line: L[2] }, { title: "Black plays 3...g6", prelude: 0, line: L[3] }, { title: "5...Qh4+ 6.g3 6...Qe7", prelude: 0, line: L[4] }, { title: "Against 5...f6", prelude: 0, line: L[5] }, { title: "Black plays 2...d6", prelude: 0, line: L[6] }] } },
+          pool: [{ title: "Black plays 4...Bd6", prelude: 0, line: L[0] }, { title: "Against 5...a6", prelude: 0, line: L[1] }, { title: "Black plays 4...d6", prelude: 0, line: L[2] }, { title: "Black plays 3...g6", prelude: 0, line: L[3] }, { title: "5...Qh4+ 6.g3 6...Qe7", prelude: 0, line: L[4] }, { title: "Against 5...f6", prelude: 0, line: L[5] }, { title: "Black plays 2...d6", prelude: 0, line: L[6] }] } },
       { id: "larsenc2", title: "Classical Variation", summary: "7 studies with 13 lines from master games and Chess.com games.",
         lessons: [
           { id: "larsenc2s1", title: "Black plays 2...Nf6", goal: "",

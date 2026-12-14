@@ -12,7 +12,7 @@
       { id: "london-attackc1", title: "The Ne5 clamp", summary: "3 studies with 5 lines from the video, master games and Chess.com games.",
         lessons: [
           { id: "london-attackc1s1", title: "Black plays 3...e6", goal: "",
-            runs: [{ branch: "Black plays 3...e6", title: "5...O-O 6.Bd3 6...Nc6", prelude: 0, line: L[0] }, { branch: "Black plays 3...e6", title: "Against 5...c5", prelude: 0, line: L[1] }, { branch: "Black plays 3...e6", title: "Against 4...c5", prelude: 0, line: L[2] }],
+            runs: [{ branch: "Black plays 3...e6", title: "4...Bd6 5.Bg3 5...O-O 6.Bd3", prelude: 0, line: L[0] }, { branch: "Black plays 3...e6", title: "Against 5...c5", prelude: 0, line: L[1] }, { branch: "Black plays 3...e6", title: "Against 4...c5", prelude: 0, line: L[2] }],
             teach: [
               { at: 0, text: "The London has a lazy reputation, but you can put real pressure on your opponent. Watch how Black sets up: does ...c5 come, does the light-squared bishop come out early, does Black fianchetto? Each one has an aggressive answer.", lit: [], arrows: [], line: L[0], branch: "Black plays 3...e6" },
               { at: 0, text: "You take space in the centre and open lines for your queen and the c1 bishop. The London starts with this pawn.", lit: [], arrows: [["d2","d4"]], line: L[0], branch: "Black plays 3...e6" },
@@ -51,7 +51,7 @@
             ] }
         ],
         quiz: { id: "london-attackc1q", title: "Chapter 1 test", count: 3, intro: "Play the White moves from this chapter. Black picks a random line.",
-          pool: [{ title: "5...O-O 6.Bd3 6...Nc6", prelude: 0, line: L[0] }, { title: "Against 5...c5", prelude: 0, line: L[1] }, { title: "Against 4...c5", prelude: 0, line: L[2] }, { title: "Against 3...c5", prelude: 0, line: L[3] }, { title: "Against 3...Bf5", prelude: 0, line: L[4] }] } },
+          pool: [{ title: "4...Bd6 5.Bg3 5...O-O 6.Bd3", prelude: 0, line: L[0] }, { title: "Against 5...c5", prelude: 0, line: L[1] }, { title: "Against 4...c5", prelude: 0, line: L[2] }, { title: "Against 3...c5", prelude: 0, line: L[3] }, { title: "Against 3...Bf5", prelude: 0, line: L[4] }] } },
       { id: "london-attackc2", title: "...c5 and ...Qb6: the Nc3 trick", summary: "3 studies with 3 lines from the video, master games and Chess.com games.",
         lessons: [
           { id: "london-attackc2s1", title: "Black plays 3...Qb6", goal: "",

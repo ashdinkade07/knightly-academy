@@ -52,7 +52,7 @@
               { at: 10, text: "Black plays 5...Nc6. Take the centre. Later Na3 heading for b5 and c7 is vicious.", lit: [], arrows: [["d2","d4"]], line: L[5], branch: "The a3 Sicilian" }
             ] },
           { id: "e4-repertoirec2s2", title: "2.Nc3 and 3.Bb5", goal: "",
-            runs: [{ branch: "2.Nc3 and 3.Bb5", title: "3...Nd4 4.Nf3 4...Nxb5", prelude: 0, line: L[6] }, { branch: "2.Nc3 and 3.Bb5", title: "Against 3...g6", prelude: 0, line: L[7] }, { branch: "2.Nc3 and 3.Bb5", title: "Against 2...d6", prelude: 0, line: L[8] }, { branch: "2.Nc3 and 3.Bb5", title: "Closed", prelude: 0, line: L[9] }],
+            runs: [{ branch: "2.Nc3 and 3.Bb5", title: "2...Nc6 3.Bb5 3...Nd4 4.Nf3", prelude: 0, line: L[6] }, { branch: "2.Nc3 and 3.Bb5", title: "Against 3...g6", prelude: 0, line: L[7] }, { branch: "2.Nc3 and 3.Bb5", title: "Against 2...d6", prelude: 0, line: L[8] }, { branch: "2.Nc3 and 3.Bb5", title: "Closed", prelude: 0, line: L[9] }],
             teach: [
               { at: 2, text: "The Sicilian Defence. Black fights for the centre with a flank pawn and avoids a mirror reply. You choose a quieter set-up that avoids the long theory of the open lines. Against the Sicilian, Nc3 lines are tricky.", lit: [], arrows: [["b1","c3"]], line: L[6], branch: "2.Nc3 and 3.Bb5" },
               { at: 4, text: "Black develops the knight and watches d4. Bring the bishop to b5 next, where it puts pressure on the c6 knight and may double Black's pawns. Bb5: take on c6 and damage Black's structure, then d3, h3 and expand.", lit: [], arrows: [["f1","b5"]], line: L[6], branch: "2.Nc3 and 3.Bb5" },
@@ -77,7 +77,7 @@
             ] }
         ],
         quiz: { id: "e4-repertoirec2q", title: "Chapter 2 test", count: 3, intro: "Play the White moves from this chapter. Black picks a random line.",
-          pool: [{ title: "The a3 Sicilian", prelude: 0, line: L[5] }, { title: "3...Nd4 4.Nf3 4...Nxb5", prelude: 0, line: L[6] }, { title: "Against 3...g6", prelude: 0, line: L[7] }, { title: "Against 2...d6", prelude: 0, line: L[8] }, { title: "Closed", prelude: 0, line: L[9] }] } },
+          pool: [{ title: "The a3 Sicilian", prelude: 0, line: L[5] }, { title: "2...Nc6 3.Bb5 3...Nd4 4.Nf3", prelude: 0, line: L[6] }, { title: "Against 3...g6", prelude: 0, line: L[7] }, { title: "Against 2...d6", prelude: 0, line: L[8] }, { title: "Closed", prelude: 0, line: L[9] }] } },
       { id: "e4-repertoirec3", title: "1...c6: the Caro-Kann", summary: "2 studies with 4 lines from the video, master games and Chess.com games.",
         lessons: [
           { id: "e4-repertoirec3s1", title: "2.Nc3 d5 3.Qe2!?", goal: "",

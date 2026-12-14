@@ -39,7 +39,7 @@
       { id: "traps-whitec2", title: "The Ponziani knight trap", summary: "3 studies with 6 lines from the video, master games and Chess.com games.",
         lessons: [
           { id: "traps-whitec2s1", title: "Black plays 3...Nf6", goal: "",
-            runs: [{ branch: "Black plays 3...Nf6", title: "5...Na5 6.b4", prelude: 0, line: L[4] }, { branch: "Black plays 3...Nf6", title: "7...c6 8.dxc6 8...dxe5", prelude: 0, line: L[5] }, { branch: "Black plays 3...Nf6", title: "7...Nd7 8.Nxd7 8...Bxd7", prelude: 0, line: L[6] }, { branch: "Black plays 3...Nf6", title: "Against 5...Ne7", prelude: 0, line: L[7] }],
+            runs: [{ branch: "Black plays 3...Nf6", title: "5...Na5 6.b4", prelude: 0, line: L[4] }, { branch: "Black plays 3...Nf6", title: "5...Nb8 and Bb5+ (with 7...c6)", prelude: 0, line: L[5] }, { branch: "Black plays 3...Nf6", title: "5...Nb8 and Bb5+ (with 7...Nd7)", prelude: 0, line: L[6] }, { branch: "Black plays 3...Nf6", title: "Against 5...Ne7", prelude: 0, line: L[7] }],
             teach: [
               { at: 6, text: "Black attacks the e4 pawn. Play d4, offering it as bait. If Black takes on e4, the pawn on d5 attacks the knight on c6, which is the only guard of e5. Push d4 and ignore your e-pawn.", lit: [], arrows: [["d2","d4"]], line: L[4], branch: "Black plays 3...Nf6" },
               { at: 8, text: "Black takes the pawn, which is the sharp choice. You can answer with d5, attacking the knight that guards e5. Black grabbed e4. Don't take back: d5 hits the knight.", lit: [], arrows: [["d4","d5"]], line: L[4], branch: "Black plays 3...Nf6" },
@@ -70,7 +70,7 @@
             ] }
         ],
         quiz: { id: "traps-whitec2q", title: "Chapter 2 test", count: 3, intro: "Play the White moves from this chapter. Black picks a random line.",
-          pool: [{ title: "5...Na5 6.b4", prelude: 0, line: L[4] }, { title: "7...c6 8.dxc6 8...dxe5", prelude: 0, line: L[5] }, { title: "7...Nd7 8.Nxd7 8...Bxd7", prelude: 0, line: L[6] }, { title: "Against 5...Ne7", prelude: 0, line: L[7] }, { title: "Against 3...d5", prelude: 0, line: L[8] }, { title: "Against 3...Bc5", prelude: 0, line: L[9] }] } },
+          pool: [{ title: "5...Na5 6.b4", prelude: 0, line: L[4] }, { title: "5...Nb8 and Bb5+ (with 7...c6)", prelude: 0, line: L[5] }, { title: "5...Nb8 and Bb5+ (with 7...Nd7)", prelude: 0, line: L[6] }, { title: "Against 5...Ne7", prelude: 0, line: L[7] }, { title: "Against 3...d5", prelude: 0, line: L[8] }, { title: "Against 3...Bc5", prelude: 0, line: L[9] }] } },
       { id: "traps-whitec3", title: "The Fried Liver", summary: "2 studies with 4 lines from the video, master games and Chess.com games.",
         lessons: [
           { id: "traps-whitec3s1", title: "Black plays 3...Nf6", goal: "",
@@ -112,7 +112,7 @@
               { at: 8, text: "Black develops the knight and walks into a mating pattern. Jump to d6 with check, because the king has no escape. Nd6 is a smothered mate. The e-pawn cannot take: it is pinned to the king by your queen.", lit: [], arrows: [["e4","d6"]], line: L[14], branch: "In five moves" }
             ] },
           { id: "traps-whitec4s2", title: "In six moves", goal: "",
-            runs: [{ branch: "In six moves", title: "5...Nbd7 6.Nd6#", prelude: 0, line: L[15] }, { branch: "In six moves", title: "Against 5...Nxe4", prelude: 0, line: L[16] }, { branch: "In six moves", title: "Against 4...Bf5", prelude: 0, line: L[17] }, { branch: "In six moves", title: "Two Knights Attack, Mindeno Variation", prelude: 0, line: L[18] }],
+            runs: [{ branch: "In six moves", title: "3...dxe4 4.Nxe4 4...Nf6 5.Qe2 5...Nbd7 6.Nd6#", prelude: 0, line: L[15] }, { branch: "In six moves", title: "Against 5...Nxe4", prelude: 0, line: L[16] }, { branch: "In six moves", title: "Against 4...Bf5", prelude: 0, line: L[17] }, { branch: "In six moves", title: "Two Knights Attack, Mindeno Variation", prelude: 0, line: L[18] }],
             teach: [
               { at: 4, text: "Black challenges the e4 pawn. After ...dxe4 you recapture with the knight, which then eyes both d6 and f6. The Two Knights Caro-Kann sets the same trap.", lit: [], arrows: [["g1","f3"]], line: L[15], branch: "In six moves" },
               { at: 6, text: "Black takes the pawn. Recapture with the knight, which stands well in the centre and eyes d6 and f6. A later Qe2 lines the queen up on the e-file. Take back.", lit: [], arrows: [["c3","e4"]], line: L[15], branch: "In six moves" },
@@ -131,7 +131,7 @@
             ] }
         ],
         quiz: { id: "traps-whitec4q", title: "Chapter 4 test", count: 3, intro: "Play the White moves from this chapter. Black picks a random line.",
-          pool: [{ title: "In five moves", prelude: 0, line: L[14] }, { title: "5...Nbd7 6.Nd6#", prelude: 0, line: L[15] }, { title: "Against 5...Nxe4", prelude: 0, line: L[16] }, { title: "Against 4...Bf5", prelude: 0, line: L[17] }, { title: "Two Knights Attack, Mindeno Variation", prelude: 0, line: L[18] }] } },
+          pool: [{ title: "In five moves", prelude: 0, line: L[14] }, { title: "3...dxe4 4.Nxe4 4...Nf6 5.Qe2 5...Nbd7 6.Nd6#", prelude: 0, line: L[15] }, { title: "Against 5...Nxe4", prelude: 0, line: L[16] }, { title: "Against 4...Bf5", prelude: 0, line: L[17] }, { title: "Two Knights Attack, Mindeno Variation", prelude: 0, line: L[18] }] } },
       { id: "traps-whitec5", title: "Punish common mistakes", summary: "6 mistakes club players often make against this course, and how to punish them. Found in Chess.com games and checked with the Stockfish engine.",
         lessons: [
           { id: "traps-whitec5s1", title: "After 4...h6", goal: "",

@@ -32,7 +32,7 @@
               { at: 12, text: "Black most often answers 6...d6 (59% of 3,226 master games). Bring the knight to d2. Masters choose 7.Nbd2 here in 48% of 2,283 master games, and it scores 54% for White.", lit: [], arrows: [["b1","d2"]], line: L[1], branch: "The Berlin" }
             ] },
           { id: "annoying-whitec1s2", title: "Black plays 4...Nf6", goal: "",
-            runs: [{ branch: "Black plays 4...Nf6", title: "The Marshall Attack", prelude: 0, line: L[2] }, { branch: "Black plays 4...Nf6", title: "9...Nb8 10.d4 10...Nbd7", prelude: 0, line: L[3] }, { branch: "Black plays 4...Nf6", title: "9...Na5 10.Bc2 10...c5", prelude: 0, line: L[4] }, { branch: "Black plays 4...Nf6", title: "Against 5...b5", prelude: 0, line: L[5] }],
+            runs: [{ branch: "Black plays 4...Nf6", title: "The Marshall Attack", prelude: 0, line: L[2] }, { branch: "Black plays 4...Nf6", title: "Closed: Breyer and Chigorin (with 9...Nb8)", prelude: 0, line: L[3] }, { branch: "Black plays 4...Nf6", title: "Closed: Breyer and Chigorin (with 9...Na5)", prelude: 0, line: L[4] }, { branch: "Black plays 4...Nf6", title: "Against 5...b5", prelude: 0, line: L[5] }],
             teach: [
               { at: 8, text: "Black develops and attacks the e4 pawn. Castle next. If Black takes the pawn, the central break d4 gives you quick, active play. Castle. If Black takes on e4, Re1 and d4 win it back.", lit: [], arrows: [["e1","g1"]], line: L[2], branch: "Black plays 4...Nf6" },
               { at: 10, text: "Black develops the bishop and prepares to castle. This is the Closed Ruy Lopez. Guard the e4 pawn with the rook before you build the centre. The rook defends e4.", lit: [], arrows: [["f1","e1"]], line: L[2], branch: "Black plays 4...Nf6" },
@@ -106,7 +106,7 @@
             ] }
         ],
         quiz: { id: "annoying-whitec1q", title: "Chapter 1 test", count: 3, intro: "Play the White moves from this chapter. Black picks a random line.",
-          pool: [{ title: "4.O-O 4...Nxe4 5.d4", prelude: 0, line: L[0] }, { title: "4.d3 4...Bc5 5.c3", prelude: 0, line: L[1] }, { title: "The Marshall Attack", prelude: 0, line: L[2] }, { title: "9...Nb8 10.d4 10...Nbd7", prelude: 0, line: L[3] }, { title: "9...Na5 10.Bc2 10...c5", prelude: 0, line: L[4] }, { title: "Against 5...b5", prelude: 0, line: L[5] }, { title: "Morphy Defense, Caro Variation", prelude: 0, line: L[6] }, { title: "The Exchange Variation", prelude: 0, line: L[7] }, { title: "Sidelines", prelude: 0, line: L[8] }, { title: "3...Nd4 4.Nxd4 4...exd4", prelude: 0, line: L[9] }, { title: "3...f5 4.Nc3 4...fxe4", prelude: 0, line: L[10] }, { title: "3...d6 4.d4 4...Bd7", prelude: 0, line: L[11] }] } },
+          pool: [{ title: "4.O-O 4...Nxe4 5.d4", prelude: 0, line: L[0] }, { title: "4.d3 4...Bc5 5.c3", prelude: 0, line: L[1] }, { title: "The Marshall Attack", prelude: 0, line: L[2] }, { title: "Closed: Breyer and Chigorin (with 9...Nb8)", prelude: 0, line: L[3] }, { title: "Closed: Breyer and Chigorin (with 9...Na5)", prelude: 0, line: L[4] }, { title: "Against 5...b5", prelude: 0, line: L[5] }, { title: "Morphy Defense, Caro Variation", prelude: 0, line: L[6] }, { title: "The Exchange Variation", prelude: 0, line: L[7] }, { title: "Sidelines", prelude: 0, line: L[8] }, { title: "3...Nd4 4.Nxd4 4...exd4", prelude: 0, line: L[9] }, { title: "3...f5 4.Nc3 4...fxe4", prelude: 0, line: L[10] }, { title: "3...d6 4.d4 4...Bd7", prelude: 0, line: L[11] }] } },
       { id: "annoying-whitec2", title: "The Benko Gambit", summary: "2 studies with 5 lines from the video, master games and Chess.com games.",
         lessons: [
           { id: "annoying-whitec2s1", title: "You play 3.d5", goal: "",
@@ -239,7 +239,7 @@
               { at: 18, text: "Black most often answers 9...b4 (55% of 184 master games). Bring the knight to a4. Masters choose 10.Na4 here in 61% of 101 master games, and it scores 53% for White.", lit: [], arrows: [["c3","a4"]], line: L[25], branch: "The g3 gambit" }
             ] },
           { id: "annoying-whitec4s3", title: "The Botvinnik", goal: "",
-            runs: [{ branch: "The Botvinnik", title: "11.exf6 11...Bb7 12.g3", prelude: 2, line: L[26] }, { branch: "The Botvinnik", title: "11.g3 11...Bb7 12.Bg2", prelude: 2, line: L[27] }, { branch: "The Botvinnik", title: "Against 5...Be7", prelude: 2, line: L[28] }, { branch: "The Botvinnik", title: "Against 5...h6", prelude: 2, line: L[29] }],
+            runs: [{ branch: "The Botvinnik", title: "5...dxc4 6.e4 6...b5 7.e5 7...h6 8.Bh4 (with 11.exf6)", prelude: 2, line: L[26] }, { branch: "The Botvinnik", title: "5...dxc4 6.e4 6...b5 7.e5 7...h6 8.Bh4 (with 11.g3)", prelude: 2, line: L[27] }, { branch: "The Botvinnik", title: "Against 5...Be7", prelude: 2, line: L[28] }, { branch: "The Botvinnik", title: "Against 5...h6", prelude: 2, line: L[29] }],
             teach: [
               { at: 8, text: "Black supports d5 and prepares ...Nbd7 and ...dxc4. This is the Semi-Slav set-up, which is solid but a bit passive for the c8 bishop. Bg5, pinning the knight.", lit: [], arrows: [["c1","g5"]], line: L[26], branch: "The Botvinnik" },
               { at: 10, text: "Black accepts the gambit and takes the pawn. Take the centre with e4, so that you get a big pawn centre and a lead in development. Black took on c4, so take the whole centre.", lit: [], arrows: [["e2","e4"]], line: L[26], branch: "The Botvinnik" },
@@ -266,7 +266,7 @@
             ] }
         ],
         quiz: { id: "annoying-whitec4q", title: "Chapter 4 test", count: 3, intro: "Play the White moves from this chapter. Black picks a random line.",
-          pool: [{ title: "6.Bd3 6...dxc4 7.Bxc4", prelude: 2, line: L[23] }, { title: "6.b3 6...Bd6 7.Bb2", prelude: 2, line: L[24] }, { title: "The g3 gambit", prelude: 2, line: L[25] }, { title: "11.exf6 11...Bb7 12.g3", prelude: 2, line: L[26] }, { title: "11.g3 11...Bb7 12.Bg2", prelude: 2, line: L[27] }, { title: "Against 5...Be7", prelude: 2, line: L[28] }, { title: "Against 5...h6", prelude: 2, line: L[29] }] } },
+          pool: [{ title: "6.Bd3 6...dxc4 7.Bxc4", prelude: 2, line: L[23] }, { title: "6.b3 6...Bd6 7.Bb2", prelude: 2, line: L[24] }, { title: "The g3 gambit", prelude: 2, line: L[25] }, { title: "5...dxc4 6.e4 6...b5 7.e5 7...h6 8.Bh4 (with 11.exf6)", prelude: 2, line: L[26] }, { title: "5...dxc4 6.e4 6...b5 7.e5 7...h6 8.Bh4 (with 11.g3)", prelude: 2, line: L[27] }, { title: "Against 5...Be7", prelude: 2, line: L[28] }, { title: "Against 5...h6", prelude: 2, line: L[29] }] } },
       { id: "annoying-whitec5", title: "Punish common mistakes", summary: "6 mistakes club players often make against this course, and how to punish them. Found in Chess.com games and checked with the Stockfish engine.",
         lessons: [
           { id: "annoying-whitec5s1", title: "After 1...e5", goal: "",

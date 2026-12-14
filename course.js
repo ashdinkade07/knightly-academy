@@ -672,6 +672,8 @@
     setText(s.text, "", "");
     $("moves-line").textContent = "";
     const metaParts = s.branch ? [{ text: "Branch: " + s.branch, cls: "branch" }] : [];
+    const vi = st.runs.findIndex(r => r.line === s.line);
+    if (st.runs.length > 1 && vi >= 0) metaParts.push({ text: "Variation " + (vi + 1) + " of " + st.runs.length + ": " + st.runs[vi].title, cls: "meta-text" });
     metaParts.push({ text: "Step " + (slideIdx + 1) + " of " + st.slides.length, cls: "meta-text" });
     setMeta(metaParts);
     setVariationSteps(st.slides, slideIdx);
@@ -754,6 +756,19 @@
   }
 
   /* Called by the board when the player makes a legal move. Return false to reject it. */
+  /* The title of another variation in this study that has the same moves so far and plays this move here, if any */
+  function siblingVariation(uci) {
+    const st = item().study;
+    for (let i = 0; i < st.runs.length; i++) {
+      const r = st.runs[i];
+      if (i === runIdx || !r.line[ply] || r.line[ply].m !== uci) continue;
+      let same = true;
+      for (let k = 0; k < ply; k++) if (!r.line[k] || r.line[k].m !== line[k].m) { same = false; break; }
+      if (same) return r.title;
+    }
+    return null;
+  }
+
   function tryMove(from, to, promo) {
     if (phase === "learn") return learnTry(from, to, promo);
     if (finished || !mine(ply) || (phase !== "practice" && phase !== "quiz")) return false;
@@ -778,6 +793,9 @@
     if (phase === "quiz") { const r = quizMiss(it); if (phase === "quiz" && !finished) explainWrong(from + to + (promo || ""), it); return r; }
     usedAssist = true;
     runMisses.add(runIdx);
+    const other = siblingVariation(from + to + (promo || ""));
+    if (other) setText($("coach-text").textContent, "That is a real move, but it belongs to another variation (" + other + "). You are practising: " + item().study.runs[runIdx].title + ". Try again, or press Hint.", "bad");
+    else
     setText($("coach-text").textContent, "That is not the move this lesson teaches. Try again, or press Hint.", "bad");
     explainWrong(from + to + (promo || ""), it);
     return false;

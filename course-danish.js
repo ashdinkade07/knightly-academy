@@ -37,7 +37,7 @@
               { at: 22, text: "Black plays 11...Ke7. Do not trade queens. Qb3 keeps the queen and bishop together, and the king is stuck.", lit: [], arrows: [["d1","b3"]], line: L[2], branch: "4...Nc6" }
             ] },
           { id: "danishc1s2", title: "4...Bc5", goal: "",
-            runs: [{ branch: "4...Bc5", title: "6.Nf3 6...Nf6 7.e5", prelude: 0, line: L[3] }, { branch: "4...Bc5", title: "8...Bxe3 9.fxe3 9...Kd8", prelude: 0, line: L[4] }],
+            runs: [{ branch: "4...Bc5", title: "6.Nf3 6...Nf6 7.e5", prelude: 0, line: L[3] }, { branch: "4...Bc5", title: "6.Qb3 6...Qe7 7.Nd5 7...Qxe4+ 8.Be3 8...Bxe3", prelude: 0, line: L[4] }],
             teach: [
               { at: 8, text: "Black develops the bishop towards f2 and keeps its extra pawn. You carry on with development and fight for the f7 and f2 squares. Bishop to c4 again.", lit: [], arrows: [["f1","c4"]], line: L[3], branch: "4...Bc5" },
               { at: 10, text: "Black shuts the e5 square and opens the c8 bishop, so the extra pawns are held for now. Keep developing with Nf3, or play Qb3 to line the queen up behind the bishop on c4, aiming at f7, and eye b7. Develop the knight.", lit: [], arrows: [["g1","f3"]], line: L[3], branch: "4...Bc5" },
@@ -68,7 +68,7 @@
             ] }
         ],
         quiz: { id: "danishc1q", title: "Chapter 1 test", count: 3, intro: "Play the White moves from this chapter. Black picks a random line.",
-          pool: [{ title: "6...Bc5 7.e5 7...Ng4", prelude: 0, line: L[0] }, { title: "6...Bb4 7.e5 7...d5", prelude: 0, line: L[1] }, { title: "6...d6 7.Ng5 7...Ne5", prelude: 0, line: L[2] }, { title: "6.Nf3 6...Nf6 7.e5", prelude: 0, line: L[3] }, { title: "8...Bxe3 9.fxe3 9...Kd8", prelude: 0, line: L[4] }, { title: "6.e5 6...d5 7.exf6", prelude: 0, line: L[5] }, { title: "6.Bxf7+", prelude: 0, line: L[6] }, { title: "4...d6", prelude: 0, line: L[7] }] } },
+          pool: [{ title: "6...Bc5 7.e5 7...Ng4", prelude: 0, line: L[0] }, { title: "6...Bb4 7.e5 7...d5", prelude: 0, line: L[1] }, { title: "6...d6 7.Ng5 7...Ne5", prelude: 0, line: L[2] }, { title: "6.Nf3 6...Nf6 7.e5", prelude: 0, line: L[3] }, { title: "6.Qb3 6...Qe7 7.Nd5 7...Qxe4+ 8.Be3 8...Bxe3", prelude: 0, line: L[4] }, { title: "6.e5 6...d5 7.exf6", prelude: 0, line: L[5] }, { title: "6.Bxf7+", prelude: 0, line: L[6] }, { title: "4...d6", prelude: 0, line: L[7] }] } },
       { id: "danishc2", title: "The triple gambit: 4.Bc4", summary: "2 studies with 3 lines from the video, master games and Chess.com games.",
         lessons: [
           { id: "danishc2s1", title: "5...Bb4+", goal: "",

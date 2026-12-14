@@ -12,7 +12,7 @@
       { id: "dark-knightc1", title: "5.Nxf7: the ...Qh4 attack", summary: "4 studies with 8 lines from the video, master games and Chess.com games.",
         lessons: [
           { id: "dark-knightc1s1", title: "6.g3", goal: "",
-            runs: [{ branch: "6.g3", title: "8.Kf2 8...Bc5+", prelude: 3, line: L[0] }, { branch: "6.g3", title: "11.Bxd5 11...Bh3+", prelude: 3, line: L[1] }, { branch: "6.g3", title: "11.Nxh8 11...dxc4", prelude: 3, line: L[2] }, { branch: "6.g3", title: "10...Rg8", prelude: 3, line: L[3] }],
+            runs: [{ branch: "6.g3", title: "8.Kf2 8...Bc5+", prelude: 3, line: L[0] }, { branch: "6.g3", title: "8.Qe2 8...Qxh1+ 9.Qf1 9...Qxf1+ 10.Kxf1 10...d5 (with 11.Bxd5)", prelude: 3, line: L[1] }, { branch: "6.g3", title: "8.Qe2 8...Qxh1+ 9.Qf1 9...Qxf1+ 10.Kxf1 10...d5 (with 11.Nxh8)", prelude: 3, line: L[2] }, { branch: "6.g3", title: "8.Qe2 8...Qxh1+ 9.Qf1 9...Qxf1+ 10.Kxf1 10...Rg8", prelude: 3, line: L[3] }],
             teach: [
               { at: 0, text: "The Dark Knight Gambit: in the Two Knights, when White jumps 4.Ng5 aiming at f7, you take the e4 pawn instead of defending. It looks idiotic, but many natural White moves lose. Bxf7+ is White's best reply.", lit: [], arrows: [], line: L[0], branch: "6.g3" },
               { at: 1, text: "White takes the centre with the e-pawn and opens lines for the queen and the f1 bishop. Claim the centre yourself. You mirror White and open your own lines, so that the knights and bishops can come out.", lit: [], arrows: [["e7","e5"]], line: L[0], branch: "6.g3" },
@@ -55,7 +55,7 @@
             ] }
         ],
         quiz: { id: "dark-knightc1q", title: "Chapter 1 test", count: 3, intro: "Play the Black moves from this chapter. White picks a random line.",
-          pool: [{ title: "8.Kf2 8...Bc5+", prelude: 3, line: L[0] }, { title: "11.Bxd5 11...Bh3+", prelude: 3, line: L[1] }, { title: "11.Nxh8 11...dxc4", prelude: 3, line: L[2] }, { title: "10...Rg8", prelude: 3, line: L[3] }, { title: "6.O-O", prelude: 3, line: L[4] }, { title: "6.Qf3", prelude: 3, line: L[5] }, { title: "7.Qf1 7...Nxc2+ 8.Kd1", prelude: 3, line: L[6] }, { title: "7.Qd3 7...Qxf2+ 8.Kd1", prelude: 3, line: L[7] }] } },
+          pool: [{ title: "8.Kf2 8...Bc5+", prelude: 3, line: L[0] }, { title: "8.Qe2 8...Qxh1+ 9.Qf1 9...Qxf1+ 10.Kxf1 10...d5 (with 11.Bxd5)", prelude: 3, line: L[1] }, { title: "8.Qe2 8...Qxh1+ 9.Qf1 9...Qxf1+ 10.Kxf1 10...d5 (with 11.Nxh8)", prelude: 3, line: L[2] }, { title: "8.Qe2 8...Qxh1+ 9.Qf1 9...Qxf1+ 10.Kxf1 10...Rg8", prelude: 3, line: L[3] }, { title: "6.O-O", prelude: 3, line: L[4] }, { title: "6.Qf3", prelude: 3, line: L[5] }, { title: "7.Qf1 7...Nxc2+ 8.Kd1", prelude: 3, line: L[6] }, { title: "7.Qd3 7...Qxf2+ 8.Kd1", prelude: 3, line: L[7] }] } },
       { id: "dark-knightc2", title: "5.Nxe4: the knight is taken", summary: "3 studies with 4 lines from the video, master games and Chess.com games.",
         lessons: [
           { id: "dark-knightc2s1", title: "White plays 6.Bxd5", goal: "",
@@ -100,7 +100,7 @@
               { at: 21, text: "White plays 11.Qxf6. Take back. You have the big centre.", lit: [], arrows: [["g7","f6"]], line: L[12], branch: "White plays 6.Nxe4" }
             ] },
           { id: "dark-knightc3s2", title: "White plays 6.d4", goal: "",
-            runs: [{ branch: "White plays 6.d4", title: "8.dxe5 8...d5 9.exd6", prelude: 3, line: L[13] }, { branch: "White plays 6.d4", title: "10.a4 10...Nd6 11.Nxd6+", prelude: 3, line: L[14] }, { branch: "White plays 6.d4", title: "6...Nxg5 7.Bxg5+", prelude: 3, line: L[15] }],
+            runs: [{ branch: "White plays 6.d4", title: "6...h6 7.Nxe4 7...Kxf7 8.dxe5 8...d5", prelude: 3, line: L[13] }, { branch: "White plays 6.d4", title: "6...h6 7.Nxe4 7...Kxf7 8.d5 8...Nd4 9.c3", prelude: 3, line: L[14] }, { branch: "White plays 6.d4", title: "6...Nxg5 7.Bxg5+", prelude: 3, line: L[15] }],
             teach: [
               { at: 11, text: "White hits the e5 pawn and opens the bishop on c1. Do not take on g5, which allows Bxg5 with check and then an attack on your queen. A quiet ...h6 is safer. Against d4, kick the knight.", lit: [], arrows: [["h7","h6"]], line: L[13], branch: "White plays 6.d4" },
               { at: 13, text: "White's knight takes your knight on e4, so the bishop on f7 is no longer protected. Retake with ...Kxf7, which captures the unprotected bishop. Take the bishop.", lit: [], arrows: [["e7","f7"]], line: L[13], branch: "White plays 6.d4" },
@@ -116,7 +116,7 @@
               { at: 11, text: "White hits the e5 pawn and opens the bishop on c1. Do not take on g5, which allows Bxg5 with check and then an attack on your queen. A quiet ...h6 is safer. ...Nxg5 is also possible.", lit: [], arrows: [["e4","g5"]], line: L[15], branch: "White plays 6.d4" }
             ] },
           { id: "dark-knightc3s3", title: "White plays 6.d3", goal: "",
-            runs: [{ branch: "White plays 6.d3", title: "10.h3 10...Bxf3 11.Qxf3", prelude: 3, line: L[16] }, { branch: "White plays 6.d3", title: "10.Nc3 10...Kf7 11.Nb1", prelude: 3, line: L[17] }, { branch: "White plays 6.d3", title: "7.O-O 7...h6", prelude: 3, line: L[18] }],
+            runs: [{ branch: "White plays 6.d3", title: "7.Bb3 7...d5 8.O-O 8...h6 9.Nf3 9...Bg4 (with 10.h3)", prelude: 3, line: L[16] }, { branch: "White plays 6.d3", title: "7.Bb3 7...d5 8.O-O 8...h6 9.Nf3 9...Bg4 (with 10.Nc3)", prelude: 3, line: L[17] }, { branch: "White plays 6.d3", title: "7.O-O 7...h6", prelude: 3, line: L[18] }],
             teach: [
               { at: 11, text: "White kicks your knight and keeps the position calm. Go back to f6 and find a way to bring your king to safety. Against d3, retreat the knight.", lit: [], arrows: [["e4","f6"]], line: L[16], branch: "White plays 6.d3" },
               { at: 13, text: "White's bishop retreats to b3, where it is safe and still watches the e6 and f7 squares. The knight on g5 still points at h7 and f7. Take the centre with ...d5, which also frees your c8 bishop. Take the centre.", lit: [], arrows: [["d7","d5"]], line: L[16], branch: "White plays 6.d3" },
@@ -139,7 +139,7 @@
             ] }
         ],
         quiz: { id: "dark-knightc3q", title: "Chapter 3 test", count: 3, intro: "Play the Black moves from this chapter. White picks a random line.",
-          pool: [{ title: "6.Nxe4 6...Kxf7 7.Qf3+", prelude: 3, line: L[12] }, { title: "8.dxe5 8...d5 9.exd6", prelude: 3, line: L[13] }, { title: "10.a4 10...Nd6 11.Nxd6+", prelude: 3, line: L[14] }, { title: "6...Nxg5 7.Bxg5+", prelude: 3, line: L[15] }, { title: "10.h3 10...Bxf3 11.Qxf3", prelude: 3, line: L[16] }, { title: "10.Nc3 10...Kf7 11.Nb1", prelude: 3, line: L[17] }, { title: "7.O-O 7...h6", prelude: 3, line: L[18] }, { title: "6.Qh5 6...Nxg5 7.Qxg5+", prelude: 3, line: L[19] }] } },
+          pool: [{ title: "6.Nxe4 6...Kxf7 7.Qf3+", prelude: 3, line: L[12] }, { title: "6...h6 7.Nxe4 7...Kxf7 8.dxe5 8...d5", prelude: 3, line: L[13] }, { title: "6...h6 7.Nxe4 7...Kxf7 8.d5 8...Nd4 9.c3", prelude: 3, line: L[14] }, { title: "6...Nxg5 7.Bxg5+", prelude: 3, line: L[15] }, { title: "7.Bb3 7...d5 8.O-O 8...h6 9.Nf3 9...Bg4 (with 10.h3)", prelude: 3, line: L[16] }, { title: "7.Bb3 7...d5 8.O-O 8...h6 9.Nf3 9...Bg4 (with 10.Nc3)", prelude: 3, line: L[17] }, { title: "7.O-O 7...h6", prelude: 3, line: L[18] }, { title: "6.Qh5 6...Nxg5 7.Qxg5+", prelude: 3, line: L[19] }] } },
       { id: "dark-knightc4", title: "You play 4...Bc5", summary: "1 study with 1 line from the video, master games and Chess.com games.",
         lessons: [
           { id: "dark-knightc4s1", title: "You play 4...Bc5", goal: "",
